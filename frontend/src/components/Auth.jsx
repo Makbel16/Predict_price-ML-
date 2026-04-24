@@ -2,6 +2,26 @@ import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Eye, EyeOff, Mail, Lock, User } from 'lucide-react';
 
+const STORAGE_KEY = 'ethioPriceUsers';
+
+const getStoredUsers = () => {
+  const stored = localStorage.getItem(STORAGE_KEY);
+  try {
+    return stored ? JSON.parse(stored) : [];
+  } catch {
+    return [];
+  }
+};
+
+const saveStoredUsers = (users) => {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(users));
+};
+
+const findUserByEmail = (email) => {
+  const users = getStoredUsers();
+  return users.find((user) => user.email.toLowerCase() === email.toLowerCase());
+};
+
 const Auth = ({ onLogin }) => {
   const { t } = useTranslation();
   const [isLogin, setIsLogin] = useState(true);
@@ -22,42 +42,76 @@ const Auth = ({ onLogin }) => {
     });
   };
 
+  const handleSignup = () => {
+    const existingUser = findUserByEmail(formData.email);
+    if (existingUser) {
+      setError('An account with this email already exists. Please log in.');
+      return null;
+    }
+
+    const newUser = {
+      id: Date.now(),
+      name: formData.name.trim(),
+      email: formData.email.trim().toLowerCase(),
+      password: formData.password
+    };
+
+    const users = getStoredUsers();
+    saveStoredUsers([...users, newUser]);
+    return newUser;
+  };
+
+  const handleLoginAttempt = () => {
+    const existingUser = findUserByEmail(formData.email);
+    if (!existingUser) {
+      setError('Account not found. Please sign up first.');
+      return null;
+    }
+    if (existingUser.password !== formData.password) {
+      setError('Incorrect password. Please try again.');
+      return null;
+    }
+    return existingUser;
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
     setLoading(true);
 
-    // Basic validation
     if (!formData.email || !formData.password) {
-      setError('Please fill in all required fields');
+      setError('Please fill in all required fields.');
       setLoading(false);
       return;
     }
 
     if (!isLogin) {
       if (!formData.name) {
-        setError('Name is required');
+        setError('Name is required.');
         setLoading(false);
         return;
       }
       if (formData.password !== formData.confirmPassword) {
-        setError('Passwords do not match');
+        setError('Passwords do not match.');
         setLoading(false);
         return;
       }
     }
 
-    // Simulate API call
     setTimeout(() => {
-      // Mock successful authentication
-      const userData = {
-        id: 1,
-        name: formData.name || 'User',
-        email: formData.email
-      };
-      onLogin(userData);
+      let userData;
+      if (isLogin) {
+        userData = handleLoginAttempt();
+      } else {
+        userData = handleSignup();
+      }
+
+      if (userData) {
+        onLogin({ id: userData.id, name: userData.name, email: userData.email });
+      }
+
       setLoading(false);
-    }, 1000);
+    }, 500);
   };
 
   return (
@@ -71,7 +125,7 @@ const Auth = ({ onLogin }) => {
             {isLogin ? t('auth.login') : t('auth.signup')}
           </h2>
           <p className="mt-2 text-center text-sm text-gray-600">
-            {isLogin ? 'Welcome back!' : 'Create your account'}
+            {isLogin ? 'Welcome back! Please sign in to continue.' : 'Create your account below.'}
           </p>
         </div>
 
@@ -188,7 +242,10 @@ const Auth = ({ onLogin }) => {
           <div className="text-center">
             <button
               type="button"
-              onClick={() => setIsLogin(!isLogin)}
+              onClick={() => {
+                setIsLogin(!isLogin);
+                setError('');
+              }}
               className="text-sm text-blue-600 hover:text-blue-500"
             >
               {isLogin ? t('auth.switchToSignup') : t('auth.switchToLogin')}
