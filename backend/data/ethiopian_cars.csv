@@ -1,0 +1,2001 @@
+brand,model,year,mileage,engine_size,fuel_type,transmission,condition,location,price_birr
+Mitsubishi,ASX,2022,259178,2.5,Petrol,Manual,Excellent,Addis Ababa,2987000.0
+Kia,Rio,2015,64820,1.2,Diesel,Automatic,Excellent,Shashamane,3526000.0
+Honda,City,2021,156730,3.5,Petrol,Automatic,Good,Addis Ababa,4523000.0
+Mitsubishi,ASX,2018,273538,1.6,Petrol,Manual,Excellent,Shashamane,1786000.0
+Nissan,Patrol,2018,68148,1.2,Petrol,Manual,Excellent,Dire Dawa,3401000.0
+Toyota,Land Cruiser,2011,200551,1.5,Petrol,Manual,Good,Addis Ababa,3540000.0
+Nissan,Patrol,2023,99299,2.5,Petrol,Manual,Poor,Jimma,1570000.0
+Suzuki,Vitara,2018,217851,3.0,Petrol,Manual,Excellent,Dire Dawa,2759000.0
+Ford,Focus,2012,164231,1.4,Diesel,Automatic,Poor,Bahir Dar,1896000.0
+Volkswagen,Passat,2011,297366,2.5,Petrol,Manual,Good,Mekelle,1966000.0
+Hyundai,Tucson,2014,98806,2.0,Petrol,Automatic,Excellent,Dire Dawa,4023000.0
+Mitsubishi,Pajero,2013,185340,1.5,Diesel,Manual,Good,Gondar,2436000.0
+Mitsubishi,Outlander,2012,43585,3.5,Diesel,Automatic,Fair,Dessie,3236000.0
+Mitsubishi,ASX,2018,44262,1.0,Petrol,Automatic,Excellent,Addis Ababa,5120000.0
+Honda,Accord,2018,265892,1.0,Petrol,Manual,Poor,Addis Ababa,1195000.0
+Volkswagen,Passat,2010,39353,1.5,Petrol,Automatic,Fair,Addis Ababa,4428000.0
+Toyota,Vitz,2011,112859,1.8,Petrol,Manual,Good,Bahir Dar,3089000.0
+Honda,HR-V,2016,98506,2.5,Petrol,Automatic,Good,Hawassa,3888000.0
+Toyota,Corolla,2021,86202,1.8,Petrol,Automatic,Good,Addis Ababa,4345000.0
+Hyundai,Accent,2016,214835,3.0,Petrol,Manual,Poor,Addis Ababa,1788000.0
+Volkswagen,Polo,2016,284062,3.5,Petrol,Automatic,Fair,Mekelle,1991000.0
+Nissan,Sunny,2023,283076,1.6,Diesel,Manual,Good,Bahir Dar,1432000.0
+Kia,Sportage,2017,143946,1.0,Petrol,Automatic,Good,Addis Ababa,2979000.0
+Hyundai,Tucson,2022,178047,1.2,Petrol,Manual,Poor,Addis Ababa,1250000.0
+Suzuki,Ertiga,2017,128391,2.0,Diesel,Manual,Good,Mekelle,2727000.0
+Honda,City,2012,150810,4.0,Diesel,Manual,Good,Dire Dawa,4151000.0
+Hyundai,Accent,2012,105983,1.0,Diesel,Manual,Good,Jijiga,2581000.0
+Suzuki,Ciaz,2010,131373,1.6,Petrol,Automatic,Excellent,Addis Ababa,4316000.0
+Toyota,Hilux,2011,165656,3.5,Diesel,Automatic,Good,Addis Ababa,5260000.0
+Honda,CR-V,2020,10729,1.2,Petrol,Automatic,Excellent,Bahir Dar,4357000.0
+Mitsubishi,L200,2012,29592,2.5,Diesel,Manual,Good,Dessie,3929000.0
+Hyundai,Accent,2011,142038,1.8,Petrol,Manual,Poor,Jimma,1588000.0
+Toyota,Land Cruiser,2019,184078,1.8,Petrol,Manual,Fair,Addis Ababa,2579000.0
+Mitsubishi,ASX,2015,197484,1.5,Petrol,Automatic,Excellent,Addis Ababa,4474000.0
+Hyundai,Tucson,2017,210706,3.5,Petrol,Manual,Poor,Jimma,1400000.0
+Suzuki,Swift,2019,225913,1.0,Petrol,Manual,Excellent,Addis Ababa,2487000.0
+Toyota,Camry,2016,29375,1.6,Petrol,Manual,Good,Addis Ababa,4788000.0
+Volkswagen,Touareg,2023,9435,1.6,Petrol,Manual,Poor,Addis Ababa,2195000.0
+Suzuki,Ertiga,2010,59101,1.6,Petrol,Automatic,Good,Addis Ababa,4318000.0
+Hyundai,Santa Fe,2010,9540,1.5,Petrol,Automatic,Poor,Jimma,2156000.0
+Kia,Cerato,2011,11938,1.0,Petrol,Manual,Poor,Addis Ababa,2871000.0
+Nissan,Qashqai,2012,100386,2.0,Petrol,Manual,Fair,Addis Ababa,3518000.0
+Volkswagen,Passat,2019,157164,4.0,Diesel,Automatic,Fair,Addis Ababa,3476000.0
+Volkswagen,Tiguan,2010,85999,1.5,Petrol,Automatic,Good,Shashamane,3230000.0
+Toyota,Camry,2016,112856,1.4,Petrol,Automatic,Good,Jimma,2737000.0
+Hyundai,Tucson,2013,195004,3.0,Diesel,Manual,Poor,Bahir Dar,1619000.0
+Suzuki,Ciaz,2012,102795,3.0,Petrol,Manual,Poor,Dessie,1569000.0
+Suzuki,Vitara,2019,273318,3.5,Petrol,Automatic,Good,Addis Ababa,2612000.0
+Toyota,Camry,2015,1542,2.5,Petrol,Automatic,Fair,Addis Ababa,4185000.0
+Hyundai,Creta,2010,238067,1.0,Diesel,Automatic,Fair,Addis Ababa,2300000.0
+Honda,Accord,2019,224786,2.0,Petrol,Manual,Good,Mekelle,2232000.0
+Ford,Everest,2018,39298,3.0,Petrol,Manual,Fair,Addis Ababa,4102000.0
+Suzuki,Ciaz,2020,207611,1.6,Petrol,Automatic,Excellent,Addis Ababa,2930000.0
+Toyota,Camry,2015,199938,2.0,Petrol,Manual,Poor,Jijiga,1233000.0
+Suzuki,Vitara,2021,105787,1.2,Petrol,Manual,Good,Dire Dawa,2183000.0
+Volkswagen,Golf,2014,166619,1.4,Diesel,Automatic,Fair,Hawassa,2321000.0
+Ford,Explorer,2020,226156,1.6,Petrol,Manual,Fair,Shashamane,1111000.0
+Suzuki,Vitara,2018,282453,4.0,Diesel,Automatic,Good,Dire Dawa,2611000.0
+Mitsubishi,ASX,2010,191172,1.6,Diesel,Manual,Fair,Shashamane,2085000.0
+Toyota,Camry,2023,38765,1.0,Diesel,Automatic,Good,Bahir Dar,3307000.0
+Ford,Explorer,2019,189089,1.8,Diesel,Manual,Fair,Mekelle,1896000.0
+Volkswagen,Golf,2016,44238,1.6,Petrol,Automatic,Good,Addis Ababa,4172000.0
+Honda,CR-V,2011,204625,4.0,Petrol,Automatic,Good,Dire Dawa,4498000.0
+Mitsubishi,L200,2012,43088,1.6,Diesel,Manual,Fair,Gondar,2667000.0
+Suzuki,Vitara,2015,276532,1.2,Petrol,Automatic,Good,Addis Ababa,2020000.0
+Mitsubishi,Outlander,2015,153487,2.5,Petrol,Automatic,Good,Jijiga,2792000.0
+Nissan,Qashqai,2019,57108,1.6,Petrol,Manual,Excellent,Mekelle,3615000.0
+Nissan,Sunny,2023,91865,4.0,Petrol,Automatic,Good,Addis Ababa,5043000.0
+Toyota,Vitz,2013,210176,2.5,Diesel,Manual,Good,Addis Ababa,3705000.0
+Mitsubishi,L200,2022,266765,4.0,Petrol,Automatic,Fair,Mekelle,2056000.0
+Nissan,Patrol,2015,105186,1.4,Petrol,Manual,Good,Addis Ababa,3513000.0
+Mitsubishi,L200,2023,47915,3.0,Diesel,Manual,Good,Dessie,3296000.0
+Kia,Sorento,2017,81264,1.4,Petrol,Manual,Fair,Hawassa,2071000.0
+Honda,City,2018,189728,1.6,Petrol,Manual,Good,Addis Ababa,2824000.0
+Ford,Ranger,2016,231966,2.5,Petrol,Automatic,Fair,Mekelle,2188000.0
+Honda,Civic,2023,275378,3.0,Diesel,Manual,Good,Jimma,1767000.0
+Honda,HR-V,2012,189139,1.0,Diesel,Manual,Fair,Gondar,1876000.0
+Kia,Picanto,2020,47362,1.0,Petrol,Manual,Good,Mekelle,2524000.0
+Ford,Explorer,2013,8512,1.6,Petrol,Manual,Good,Hawassa,3862000.0
+Toyota,Camry,2023,12219,1.2,Petrol,Automatic,Poor,Addis Ababa,2452000.0
+Ford,Fiesta,2022,8007,4.0,Diesel,Manual,Excellent,Addis Ababa,6871000.0
+Kia,Sportage,2022,214057,3.0,Petrol,Manual,Fair,Jijiga,1445000.0
+Toyota,Corolla,2018,67728,1.0,Petrol,Manual,Excellent,Addis Ababa,4584000.0
+Honda,Accord,2016,286663,3.5,Petrol,Automatic,Good,Mekelle,2902000.0
+Kia,Picanto,2015,32154,2.0,Petrol,Manual,Fair,Dire Dawa,3085000.0
+Honda,City,2013,202967,1.5,Petrol,Automatic,Excellent,Addis Ababa,4585000.0
+Nissan,Navara,2012,130330,1.6,Diesel,Automatic,Good,Addis Ababa,4316000.0
+Ford,Explorer,2018,146400,2.5,Diesel,Automatic,Good,Bahir Dar,3325000.0
+Ford,Explorer,2010,196382,3.5,Petrol,Manual,Excellent,Jimma,3609000.0
+Toyota,RAV4,2014,132717,1.5,Petrol,Automatic,Fair,Mekelle,2567000.0
+Suzuki,Swift,2014,57545,1.5,Diesel,Automatic,Excellent,Dire Dawa,4797000.0
+Honda,CR-V,2016,126161,4.0,Diesel,Manual,Good,Dire Dawa,4061000.0
+Ford,Ranger,2016,282100,2.5,Petrol,Automatic,Good,Addis Ababa,2662000.0
+Toyota,Corolla,2013,19816,1.0,Petrol,Automatic,Good,Addis Ababa,4829000.0
+Mitsubishi,Outlander,2020,93501,1.0,Petrol,Manual,Good,Addis Ababa,3586000.0
+Nissan,Patrol,2015,38000,1.2,Petrol,Automatic,Excellent,Addis Ababa,5031000.0
+Hyundai,Santa Fe,2019,183675,1.0,Petrol,Manual,Fair,Bahir Dar,1256000.0
+Mitsubishi,Outlander,2017,292822,4.0,Petrol,Manual,Good,Mekelle,2486000.0
+Ford,Explorer,2012,34911,2.5,Diesel,Automatic,Fair,Addis Ababa,4647000.0
+Suzuki,Vitara,2016,266569,2.0,Diesel,Automatic,Excellent,Jijiga,2216000.0
+Nissan,Patrol,2010,260910,1.6,Petrol,Manual,Good,Hawassa,1943000.0
+Suzuki,Ciaz,2015,132351,3.0,Petrol,Manual,Poor,Gondar,1491000.0
+Ford,Focus,2023,217215,1.0,Petrol,Manual,Fair,Bahir Dar,1097000.0
+Volkswagen,Tiguan,2023,116739,3.5,Petrol,Manual,Good,Addis Ababa,4171000.0
+Suzuki,Vitara,2013,188456,1.8,Petrol,Manual,Good,Gondar,1940000.0
+Honda,City,2020,81182,1.8,Diesel,Manual,Good,Dire Dawa,3721000.0
+Toyota,Vitz,2014,160445,3.5,Petrol,Manual,Poor,Addis Ababa,2348000.0
+Hyundai,Santa Fe,2022,57492,4.0,Petrol,Manual,Fair,Addis Ababa,3601000.0
+Nissan,Qashqai,2017,59129,1.5,Petrol,Manual,Fair,Jimma,2397000.0
+Nissan,Sunny,2019,132596,3.0,Petrol,Automatic,Good,Bahir Dar,3018000.0
+Mitsubishi,Outlander,2012,28145,1.6,Petrol,Automatic,Excellent,Addis Ababa,6101000.0
+Toyota,Camry,2010,180553,3.0,Petrol,Manual,Good,Jijiga,2834000.0
+Suzuki,Swift,2016,67957,1.8,Diesel,Automatic,Good,Bahir Dar,2865000.0
+Mitsubishi,Pajero,2016,87833,1.6,Petrol,Manual,Excellent,Gondar,3289000.0
+Ford,Explorer,2020,226006,1.2,Diesel,Manual,Good,Mekelle,1894000.0
+Ford,Focus,2021,210017,1.4,Petrol,Manual,Fair,Addis Ababa,1756000.0
+Toyota,Land Cruiser,2022,146389,3.0,Diesel,Manual,Good,Jijiga,2505000.0
+Hyundai,Santa Fe,2011,125341,4.0,Diesel,Manual,Poor,Dessie,2206000.0
+Kia,Picanto,2023,182256,1.6,Petrol,Manual,Good,Addis Ababa,2167000.0
+Mitsubishi,ASX,2014,32733,1.0,Petrol,Manual,Good,Addis Ababa,4172000.0
+Volkswagen,Golf,2014,221165,3.0,Petrol,Manual,Excellent,Shashamane,2753000.0
+Suzuki,Jimny,2021,131878,2.5,Diesel,Automatic,Poor,Shashamane,1535000.0
+Kia,Rio,2017,245596,1.8,Petrol,Manual,Good,Addis Ababa,2151000.0
+Toyota,Vitz,2012,145271,1.8,Diesel,Automatic,Good,Mekelle,3557000.0
+Toyota,Camry,2020,7657,1.4,Diesel,Automatic,Excellent,Dessie,4006000.0
+Ford,Everest,2018,190792,1.5,Petrol,Manual,Fair,Addis Ababa,2000000.0
+Volkswagen,Tiguan,2018,88801,3.5,Diesel,Automatic,Good,Addis Ababa,5036000.0
+Honda,Accord,2014,112217,1.2,Petrol,Manual,Good,Addis Ababa,4179000.0
+Ford,Everest,2023,2396,1.4,Diesel,Manual,Good,Mekelle,3157000.0
+Honda,Accord,2017,198747,1.0,Petrol,Manual,Good,Addis Ababa,2963000.0
+Kia,Rio,2015,53947,2.0,Diesel,Automatic,Good,Jijiga,2826000.0
+Suzuki,Vitara,2013,126209,2.0,Petrol,Manual,Good,Mekelle,2463000.0
+Nissan,Altima,2017,258722,1.8,Petrol,Manual,Good,Jimma,1540000.0
+Suzuki,Ciaz,2015,203667,1.5,Petrol,Manual,Fair,Addis Ababa,2051000.0
+Toyota,RAV4,2019,154893,1.5,Petrol,Manual,Good,Addis Ababa,3299000.0
+Hyundai,Elantra,2019,227286,3.5,Petrol,Manual,Poor,Addis Ababa,1908000.0
+Mitsubishi,Mirage,2022,148554,1.5,Diesel,Automatic,Good,Addis Ababa,3930000.0
+Ford,Fiesta,2022,53268,1.6,Petrol,Manual,Good,Shashamane,2388000.0
+Honda,CR-V,2022,179362,1.0,Petrol,Manual,Fair,Dire Dawa,1886000.0
+Volkswagen,Golf,2022,205390,4.0,Diesel,Automatic,Good,Addis Ababa,3626000.0
+Hyundai,Accent,2023,262670,3.0,Petrol,Manual,Good,Addis Ababa,2234000.0
+Volkswagen,Passat,2015,267253,1.6,Petrol,Automatic,Good,Dire Dawa,2031000.0
+Nissan,Patrol,2023,193118,1.8,Petrol,Automatic,Fair,Dessie,1443000.0
+Honda,Accord,2017,206376,1.0,Petrol,Manual,Excellent,Dire Dawa,2537000.0
+Toyota,Vitz,2017,22431,1.2,Petrol,Manual,Excellent,Addis Ababa,4761000.0
+Kia,Sorento,2015,108737,1.8,Petrol,Automatic,Fair,Addis Ababa,2976000.0
+Toyota,Hilux,2022,235458,4.0,Petrol,Automatic,Excellent,Mekelle,3480000.0
+Ford,Explorer,2021,24826,2.0,Petrol,Manual,Good,Dessie,2904000.0
+Volkswagen,Passat,2019,36877,4.0,Diesel,Manual,Good,Dire Dawa,4614000.0
+Hyundai,Accent,2022,28380,2.0,Petrol,Manual,Excellent,Addis Ababa,4841000.0
+Suzuki,Swift,2020,245378,3.5,Petrol,Manual,Good,Addis Ababa,2789000.0
+Toyota,RAV4,2014,59321,2.5,Petrol,Manual,Good,Shashamane,2848000.0
+Toyota,Hilux,2018,72099,3.5,Diesel,Manual,Fair,Jijiga,2628000.0
+Hyundai,Elantra,2019,42229,1.4,Petrol,Automatic,Fair,Addis Ababa,3459000.0
+Mitsubishi,L200,2021,197133,1.2,Petrol,Automatic,Good,Addis Ababa,3066000.0
+Ford,Ranger,2013,237697,2.0,Petrol,Manual,Poor,Addis Ababa,1745000.0
+Toyota,Land Cruiser,2017,229027,2.0,Petrol,Manual,Excellent,Addis Ababa,3313000.0
+Volkswagen,Golf,2014,245011,2.5,Petrol,Automatic,Excellent,Addis Ababa,3592000.0
+Suzuki,Ciaz,2021,92324,1.0,Diesel,Automatic,Good,Jimma,2281000.0
+Kia,Sorento,2023,197576,1.6,Diesel,Manual,Excellent,Dire Dawa,2744000.0
+Suzuki,Swift,2010,296141,3.5,Petrol,Manual,Good,Addis Ababa,2711000.0
+Volkswagen,Tiguan,2011,9110,1.8,Petrol,Manual,Good,Bahir Dar,3404000.0
+Mitsubishi,L200,2014,123008,2.0,Petrol,Manual,Fair,Addis Ababa,3303000.0
+Mitsubishi,L200,2020,88009,1.2,Petrol,Automatic,Fair,Gondar,2139000.0
+Volkswagen,Passat,2010,101376,1.4,Diesel,Automatic,Good,Mekelle,3507000.0
+Nissan,Patrol,2015,5704,1.0,Petrol,Automatic,Fair,Mekelle,3091000.0
+Kia,Sorento,2022,232549,1.5,Petrol,Automatic,Fair,Dessie,1279000.0
+Toyota,RAV4,2015,115142,3.0,Petrol,Automatic,Good,Mekelle,3632000.0
+Volkswagen,Golf,2010,139999,1.0,Petrol,Manual,Good,Addis Ababa,3603000.0
+Nissan,Sunny,2012,22612,3.5,Diesel,Automatic,Poor,Dessie,2352000.0
+Suzuki,Vitara,2014,142635,1.5,Petrol,Automatic,Fair,Gondar,2205000.0
+Suzuki,Jimny,2016,59182,1.6,Diesel,Manual,Poor,Addis Ababa,2566000.0
+Honda,Accord,2011,137084,1.5,Petrol,Manual,Good,Dessie,2802000.0
+Kia,Sorento,2011,176048,1.5,Diesel,Manual,Excellent,Jimma,3007000.0
+Mitsubishi,Pajero,2019,205244,3.5,Diesel,Manual,Excellent,Dessie,3047000.0
+Mitsubishi,Mirage,2015,140507,3.0,Diesel,Automatic,Excellent,Addis Ababa,6333000.0
+Ford,Ranger,2019,127834,1.6,Petrol,Automatic,Fair,Bahir Dar,2269000.0
+Hyundai,Accent,2019,260337,1.6,Petrol,Automatic,Fair,Addis Ababa,1715000.0
+Suzuki,Jimny,2021,40390,4.0,Petrol,Manual,Good,Dire Dawa,4107000.0
+Hyundai,Creta,2011,94018,3.5,Petrol,Automatic,Good,Shashamane,3048000.0
+Hyundai,Accent,2019,296037,3.5,Diesel,Automatic,Good,Hawassa,2371000.0
+Volkswagen,Golf,2020,234565,3.0,Petrol,Manual,Fair,Bahir Dar,1485000.0
+Suzuki,Vitara,2012,74069,1.8,Petrol,Manual,Good,Shashamane,2513000.0
+Kia,Cerato,2019,42828,3.0,Petrol,Manual,Good,Jimma,2726000.0
+Ford,Fiesta,2012,231055,2.0,Petrol,Manual,Poor,Shashamane,1166000.0
+Volkswagen,Touareg,2013,217029,1.8,Petrol,Automatic,Excellent,Jimma,2927000.0
+Nissan,Qashqai,2023,119264,2.0,Petrol,Manual,Excellent,Shashamane,2549000.0
+Hyundai,Accent,2023,253334,3.5,Petrol,Manual,Poor,Dire Dawa,1385000.0
+Suzuki,Ertiga,2019,233483,1.0,Petrol,Automatic,Good,Jijiga,1555000.0
+Honda,Accord,2016,40461,3.0,Petrol,Manual,Excellent,Addis Ababa,6913000.0
+Nissan,Patrol,2018,29984,1.5,Petrol,Manual,Fair,Jimma,2222000.0
+Hyundai,Tucson,2015,50200,1.6,Petrol,Manual,Good,Addis Ababa,3686000.0
+Kia,Sorento,2022,35262,1.8,Petrol,Manual,Good,Addis Ababa,3691000.0
+Suzuki,Jimny,2011,250497,4.0,Diesel,Automatic,Good,Dire Dawa,3104000.0
+Suzuki,Swift,2021,225469,1.4,Petrol,Automatic,Good,Hawassa,1677000.0
+Suzuki,Ertiga,2013,199900,1.5,Petrol,Automatic,Fair,Dessie,1656000.0
+Hyundai,Elantra,2021,289749,2.0,Diesel,Automatic,Excellent,Dire Dawa,2391000.0
+Honda,City,2019,286166,3.5,Petrol,Automatic,Good,Jimma,2328000.0
+Suzuki,Vitara,2014,131743,1.5,Petrol,Manual,Good,Dire Dawa,2562000.0
+Suzuki,Vitara,2023,104131,1.2,Petrol,Automatic,Good,Addis Ababa,3041000.0
+Honda,CR-V,2014,195113,1.0,Diesel,Automatic,Good,Bahir Dar,2696000.0
+Toyota,Vitz,2011,28671,2.5,Petrol,Automatic,Good,Jijiga,3851000.0
+Toyota,Land Cruiser,2016,56492,1.4,Petrol,Automatic,Good,Addis Ababa,4210000.0
+Mitsubishi,Outlander,2010,269932,1.4,Petrol,Manual,Poor,Gondar,1108000.0
+Kia,Rio,2013,234706,2.0,Diesel,Manual,Good,Mekelle,2436000.0
+Ford,Explorer,2015,78815,1.0,Petrol,Automatic,Good,Addis Ababa,3886000.0
+Toyota,Land Cruiser,2023,173672,3.0,Diesel,Manual,Fair,Addis Ababa,2637000.0
+Ford,Explorer,2015,230156,1.6,Diesel,Manual,Good,Addis Ababa,2599000.0
+Toyota,Vitz,2016,176072,3.0,Petrol,Manual,Good,Addis Ababa,3586000.0
+Kia,Picanto,2021,84080,2.5,Diesel,Automatic,Good,Jijiga,2701000.0
+Nissan,Qashqai,2022,15997,2.5,Diesel,Manual,Excellent,Addis Ababa,5437000.0
+Honda,Accord,2018,43541,1.2,Petrol,Automatic,Excellent,Shashamane,3709000.0
+Mitsubishi,ASX,2022,3754,1.6,Petrol,Manual,Good,Mekelle,3487000.0
+Mitsubishi,ASX,2018,56447,1.6,Petrol,Manual,Excellent,Addis Ababa,5208000.0
+Toyota,Land Cruiser,2017,21727,3.5,Petrol,Manual,Fair,Dessie,3042000.0
+Nissan,Sunny,2022,117235,1.5,Petrol,Automatic,Excellent,Gondar,2891000.0
+Nissan,Qashqai,2018,146451,4.0,Diesel,Automatic,Good,Mekelle,3422000.0
+Kia,Cerato,2019,197621,1.4,Petrol,Automatic,Excellent,Addis Ababa,3042000.0
+Kia,Cerato,2018,289910,2.0,Petrol,Automatic,Excellent,Mekelle,2147000.0
+Kia,Sorento,2023,246353,1.4,Petrol,Automatic,Good,Addis Ababa,1929000.0
+Honda,City,2013,245439,1.4,Petrol,Manual,Good,Dire Dawa,2129000.0
+Kia,Sportage,2020,289530,4.0,Diesel,Manual,Excellent,Hawassa,2602000.0
+Honda,HR-V,2020,3471,1.6,Petrol,Manual,Good,Addis Ababa,4270000.0
+Honda,City,2015,53072,4.0,Petrol,Automatic,Good,Dire Dawa,5568000.0
+Suzuki,Ertiga,2010,244809,1.6,Diesel,Automatic,Excellent,Jijiga,2671000.0
+Ford,Ranger,2013,42821,3.0,Petrol,Automatic,Excellent,Gondar,4895000.0
+Kia,Picanto,2023,132503,3.5,Petrol,Manual,Good,Jijiga,2193000.0
+Honda,CR-V,2018,251435,3.0,Petrol,Manual,Excellent,Jijiga,2203000.0
+Kia,Sorento,2010,30682,2.0,Petrol,Manual,Fair,Mekelle,2662000.0
+Mitsubishi,Mirage,2019,111487,3.0,Petrol,Automatic,Excellent,Gondar,3773000.0
+Toyota,Hilux,2012,62292,3.0,Petrol,Manual,Fair,Dire Dawa,3185000.0
+Honda,Civic,2010,206487,1.2,Petrol,Manual,Fair,Mekelle,2054000.0
+Honda,CR-V,2010,179017,1.6,Petrol,Automatic,Good,Addis Ababa,4467000.0
+Hyundai,Creta,2016,93269,2.5,Diesel,Manual,Good,Shashamane,2905000.0
+Toyota,Camry,2013,205977,1.5,Diesel,Manual,Good,Jijiga,2341000.0
+Volkswagen,Polo,2021,171033,1.0,Petrol,Manual,Good,Jijiga,1628000.0
+Kia,Rio,2015,179635,2.0,Diesel,Manual,Fair,Shashamane,1633000.0
+Ford,Fiesta,2021,152872,1.5,Petrol,Manual,Good,Addis Ababa,3066000.0
+Nissan,Patrol,2021,208139,1.2,Petrol,Automatic,Poor,Addis Ababa,1727000.0
+Toyota,Land Cruiser,2010,250870,2.5,Diesel,Automatic,Excellent,Dire Dawa,4126000.0
+Honda,Accord,2018,62987,4.0,Petrol,Automatic,Good,Shashamane,3920000.0
+Nissan,Altima,2021,198137,4.0,Petrol,Manual,Good,Mekelle,2772000.0
+Nissan,Patrol,2023,219780,1.4,Petrol,Automatic,Fair,Mekelle,1580000.0
+Volkswagen,Tiguan,2011,243051,3.0,Petrol,Manual,Fair,Addis Ababa,2480000.0
+Suzuki,Ertiga,2017,91353,1.0,Petrol,Manual,Good,Dire Dawa,2787000.0
+Volkswagen,Golf,2014,186987,4.0,Diesel,Manual,Excellent,Gondar,3477000.0
+Hyundai,Accent,2016,76229,3.0,Petrol,Automatic,Excellent,Addis Ababa,5424000.0
+Volkswagen,Touareg,2012,186339,1.0,Diesel,Automatic,Good,Addis Ababa,3923000.0
+Mitsubishi,Outlander,2020,146295,1.8,Petrol,Manual,Excellent,Dire Dawa,3487000.0
+Kia,Sportage,2018,246183,2.5,Petrol,Automatic,Excellent,Bahir Dar,2756000.0
+Hyundai,Santa Fe,2012,267219,2.0,Petrol,Manual,Good,Mekelle,1970000.0
+Kia,Picanto,2022,43472,3.0,Petrol,Manual,Good,Hawassa,3080000.0
+Volkswagen,Passat,2020,270403,2.5,Diesel,Manual,Good,Shashamane,1690000.0
+Toyota,RAV4,2021,185378,4.0,Diesel,Automatic,Good,Addis Ababa,4748000.0
+Hyundai,Accent,2010,72692,3.0,Diesel,Automatic,Fair,Jijiga,2839000.0
+Mitsubishi,ASX,2015,110155,3.0,Petrol,Manual,Excellent,Shashamane,3457000.0
+Volkswagen,Touareg,2012,28803,2.0,Petrol,Manual,Good,Dire Dawa,4175000.0
+Nissan,Patrol,2020,273334,3.0,Petrol,Automatic,Excellent,Addis Ababa,3309000.0
+Honda,CR-V,2020,40583,1.4,Petrol,Automatic,Good,Dire Dawa,3742000.0
+Hyundai,Creta,2013,202416,1.8,Diesel,Manual,Fair,Jimma,1682000.0
+Mitsubishi,Mirage,2014,116656,3.5,Petrol,Automatic,Good,Addis Ababa,5228000.0
+Ford,Everest,2012,22054,4.0,Petrol,Manual,Poor,Addis Ababa,3326000.0
+Hyundai,Accent,2017,78279,1.6,Petrol,Automatic,Good,Gondar,3221000.0
+Suzuki,Swift,2020,123053,2.0,Diesel,Automatic,Excellent,Jijiga,2747000.0
+Kia,Sportage,2013,148049,1.6,Petrol,Manual,Fair,Addis Ababa,2423000.0
+Volkswagen,Polo,2022,141130,3.5,Petrol,Manual,Excellent,Addis Ababa,4146000.0
+Honda,Accord,2014,161445,1.4,Petrol,Manual,Excellent,Dire Dawa,3412000.0
+Toyota,Camry,2019,168509,1.0,Petrol,Manual,Fair,Addis Ababa,2154000.0
+Nissan,Altima,2012,231496,1.6,Diesel,Manual,Good,Addis Ababa,3023000.0
+Volkswagen,Tiguan,2019,245754,3.0,Petrol,Manual,Good,Mekelle,1971000.0
+Mitsubishi,ASX,2014,283456,1.0,Diesel,Manual,Good,Addis Ababa,2076000.0
+Toyota,Corolla,2015,284996,2.5,Petrol,Manual,Poor,Dire Dawa,1356000.0
+Nissan,Qashqai,2023,150871,4.0,Petrol,Manual,Excellent,Addis Ababa,4878000.0
+Hyundai,Santa Fe,2015,115598,1.6,Petrol,Automatic,Excellent,Shashamane,2906000.0
+Mitsubishi,ASX,2011,202747,3.0,Diesel,Manual,Poor,Addis Ababa,2430000.0
+Honda,HR-V,2014,2352,1.2,Petrol,Manual,Fair,Addis Ababa,4261000.0
+Hyundai,Santa Fe,2010,340,1.6,Diesel,Manual,Good,Hawassa,3598000.0
+Hyundai,Creta,2011,26762,1.5,Petrol,Automatic,Fair,Hawassa,3019000.0
+Hyundai,Creta,2016,150023,1.6,Petrol,Manual,Good,Shashamane,2189000.0
+Honda,City,2021,76021,1.6,Diesel,Manual,Excellent,Bahir Dar,3677000.0
+Honda,Civic,2012,125074,3.5,Diesel,Manual,Fair,Hawassa,3154000.0
+Honda,Accord,2010,264598,4.0,Petrol,Manual,Good,Jimma,2991000.0
+Nissan,Altima,2012,284334,1.5,Diesel,Manual,Poor,Addis Ababa,1368000.0
+Toyota,Corolla,2010,102239,2.5,Petrol,Automatic,Good,Mekelle,4025000.0
+Mitsubishi,L200,2015,136917,4.0,Diesel,Manual,Good,Hawassa,4023000.0
+Volkswagen,Tiguan,2017,58653,3.0,Diesel,Automatic,Good,Shashamane,3162000.0
+Mitsubishi,Outlander,2010,163864,1.6,Diesel,Manual,Fair,Gondar,2404000.0
+Toyota,Land Cruiser,2012,146110,2.5,Petrol,Automatic,Good,Bahir Dar,3003000.0
+Hyundai,Elantra,2023,32955,1.2,Petrol,Manual,Fair,Bahir Dar,1886000.0
+Nissan,Patrol,2021,237199,1.8,Petrol,Manual,Good,Addis Ababa,2078000.0
+Mitsubishi,Outlander,2017,148694,2.5,Petrol,Automatic,Good,Dire Dawa,3327000.0
+Volkswagen,Touareg,2022,122258,1.6,Petrol,Automatic,Excellent,Gondar,3296000.0
+Kia,Cerato,2013,159,1.2,Petrol,Automatic,Fair,Dessie,2698000.0
+Kia,Picanto,2020,202193,2.0,Petrol,Automatic,Fair,Gondar,1633000.0
+Toyota,Corolla,2010,89081,3.5,Diesel,Manual,Fair,Hawassa,3371000.0
+Honda,City,2021,254840,4.0,Diesel,Manual,Good,Jimma,2468000.0
+Nissan,Navara,2022,91218,1.0,Petrol,Automatic,Good,Addis Ababa,3214000.0
+Toyota,Land Cruiser,2020,44760,2.5,Petrol,Manual,Good,Jijiga,2760000.0
+Ford,Fiesta,2020,111022,3.0,Petrol,Manual,Fair,Hawassa,2185000.0
+Suzuki,Ertiga,2018,66914,1.2,Petrol,Automatic,Excellent,Jimma,2898000.0
+Suzuki,Ciaz,2013,26654,1.2,Petrol,Automatic,Good,Jijiga,2690000.0
+Mitsubishi,Mirage,2022,57505,3.0,Petrol,Automatic,Fair,Addis Ababa,4022000.0
+Suzuki,Ertiga,2017,62261,1.8,Petrol,Manual,Excellent,Bahir Dar,3430000.0
+Honda,CR-V,2014,62507,1.6,Petrol,Manual,Poor,Jimma,1982000.0
+Hyundai,Tucson,2012,182885,1.0,Diesel,Manual,Fair,Jijiga,1471000.0
+Honda,Civic,2013,281755,1.0,Petrol,Automatic,Excellent,Addis Ababa,3350000.0
+Volkswagen,Polo,2014,292575,1.6,Petrol,Automatic,Good,Hawassa,1948000.0
+Suzuki,Ertiga,2022,64110,1.4,Petrol,Automatic,Fair,Dessie,1962000.0
+Honda,Accord,2013,176743,1.4,Diesel,Automatic,Good,Dire Dawa,3221000.0
+Kia,Sorento,2017,98934,1.6,Petrol,Automatic,Good,Mekelle,3135000.0
+Toyota,Hilux,2019,138731,2.0,Petrol,Automatic,Fair,Mekelle,2229000.0
+Suzuki,Ertiga,2021,74218,1.0,Petrol,Automatic,Good,Dire Dawa,3104000.0
+Volkswagen,Polo,2019,278385,1.6,Petrol,Manual,Excellent,Dire Dawa,1829000.0
+Nissan,Qashqai,2019,235796,1.6,Petrol,Automatic,Fair,Mekelle,1540000.0
+Hyundai,Creta,2017,224490,1.0,Petrol,Automatic,Good,Addis Ababa,2620000.0
+Volkswagen,Passat,2012,287995,2.5,Diesel,Automatic,Good,Addis Ababa,3275000.0
+Hyundai,Santa Fe,2019,128389,1.5,Diesel,Automatic,Good,Bahir Dar,2645000.0
+Nissan,Patrol,2016,216204,3.5,Petrol,Automatic,Good,Hawassa,3047000.0
+Kia,Sorento,2015,158763,3.0,Diesel,Automatic,Good,Mekelle,3492000.0
+Suzuki,Vitara,2021,136039,1.2,Petrol,Automatic,Good,Addis Ababa,2910000.0
+Kia,Sportage,2015,40695,2.0,Diesel,Automatic,Excellent,Gondar,4197000.0
+Kia,Cerato,2014,108125,1.4,Petrol,Manual,Good,Hawassa,2965000.0
+Kia,Picanto,2020,63811,1.0,Petrol,Manual,Poor,Addis Ababa,2011000.0
+Volkswagen,Golf,2014,34681,1.0,Petrol,Automatic,Good,Shashamane,3056000.0
+Ford,Focus,2014,191051,3.5,Diesel,Manual,Good,Jijiga,2840000.0
+Suzuki,Ciaz,2023,174870,3.5,Diesel,Manual,Good,Addis Ababa,3120000.0
+Mitsubishi,ASX,2023,162627,3.5,Diesel,Manual,Good,Dessie,2869000.0
+Kia,Sorento,2022,19991,2.5,Petrol,Manual,Fair,Mekelle,2461000.0
+Mitsubishi,Mirage,2014,254205,1.6,Diesel,Manual,Good,Mekelle,1989000.0
+Ford,Everest,2022,188799,1.4,Petrol,Manual,Good,Gondar,1806000.0
+Volkswagen,Touareg,2022,93526,3.5,Petrol,Manual,Fair,Dessie,2142000.0
+Honda,HR-V,2016,126479,2.5,Diesel,Manual,Excellent,Addis Ababa,5302000.0
+Nissan,Sunny,2010,69087,3.5,Petrol,Manual,Poor,Hawassa,2211000.0
+Suzuki,Swift,2010,77603,1.0,Diesel,Automatic,Good,Gondar,3119000.0
+Toyota,Vitz,2016,33276,3.0,Petrol,Automatic,Excellent,Addis Ababa,6436000.0
+Kia,Picanto,2012,25675,2.0,Petrol,Manual,Good,Mekelle,3449000.0
+Kia,Sorento,2010,201554,4.0,Diesel,Manual,Fair,Shashamane,2187000.0
+Kia,Rio,2022,70533,3.0,Petrol,Manual,Good,Addis Ababa,3925000.0
+Ford,Everest,2023,297675,4.0,Diesel,Automatic,Good,Hawassa,2291000.0
+Honda,Accord,2018,217060,2.5,Petrol,Automatic,Good,Jimma,2689000.0
+Nissan,Altima,2017,106464,1.0,Petrol,Manual,Excellent,Dire Dawa,3676000.0
+Suzuki,Swift,2021,154692,1.8,Petrol,Manual,Excellent,Addis Ababa,3313000.0
+Nissan,Altima,2010,46220,1.5,Petrol,Automatic,Excellent,Dire Dawa,5301000.0
+Ford,Fiesta,2022,251671,1.2,Diesel,Automatic,Excellent,Dire Dawa,2706000.0
+Nissan,Patrol,2014,156989,3.0,Diesel,Automatic,Good,Addis Ababa,4484000.0
+Hyundai,Santa Fe,2011,32088,1.4,Petrol,Manual,Good,Shashamane,2912000.0
+Mitsubishi,Outlander,2022,30949,1.5,Petrol,Manual,Good,Hawassa,3221000.0
+Suzuki,Vitara,2015,212802,1.8,Petrol,Automatic,Fair,Hawassa,1735000.0
+Kia,Rio,2021,280833,1.5,Diesel,Manual,Excellent,Shashamane,1525000.0
+Suzuki,Jimny,2017,263957,1.5,Diesel,Automatic,Good,Addis Ababa,2562000.0
+Toyota,Corolla,2013,264064,3.5,Petrol,Automatic,Excellent,Bahir Dar,3626000.0
+Toyota,Vitz,2011,116506,1.8,Petrol,Automatic,Excellent,Dessie,4093000.0
+Kia,Picanto,2020,254024,4.0,Petrol,Manual,Good,Hawassa,2093000.0
+Kia,Picanto,2017,272422,1.0,Diesel,Manual,Poor,Addis Ababa,1162000.0
+Suzuki,Jimny,2011,112935,4.0,Petrol,Automatic,Good,Bahir Dar,3223000.0
+Mitsubishi,L200,2011,157221,1.4,Petrol,Manual,Fair,Addis Ababa,2893000.0
+Mitsubishi,Outlander,2023,82409,1.0,Diesel,Manual,Good,Addis Ababa,3482000.0
+Honda,City,2018,143927,4.0,Petrol,Automatic,Good,Bahir Dar,3597000.0
+Kia,Sorento,2021,5668,1.2,Diesel,Manual,Good,Addis Ababa,3960000.0
+Mitsubishi,Mirage,2020,29493,2.5,Diesel,Manual,Fair,Dire Dawa,3447000.0
+Toyota,RAV4,2015,275796,1.6,Diesel,Automatic,Fair,Gondar,1863000.0
+Hyundai,Elantra,2013,12356,1.0,Petrol,Manual,Good,Mekelle,3174000.0
+Kia,Sportage,2022,242998,2.0,Diesel,Manual,Good,Mekelle,1937000.0
+Toyota,Corolla,2014,131208,1.8,Petrol,Manual,Excellent,Jimma,3278000.0
+Toyota,Land Cruiser,2016,221135,1.4,Petrol,Manual,Good,Dire Dawa,2194000.0
+Kia,Picanto,2010,109814,2.5,Diesel,Manual,Fair,Addis Ababa,3584000.0
+Toyota,RAV4,2020,152185,3.5,Petrol,Manual,Excellent,Addis Ababa,4517000.0
+Mitsubishi,Outlander,2015,3453,2.5,Petrol,Manual,Good,Dire Dawa,4486000.0
+Ford,Explorer,2010,231324,1.2,Petrol,Manual,Good,Addis Ababa,3000000.0
+Toyota,Camry,2022,207772,2.0,Petrol,Automatic,Good,Addis Ababa,3264000.0
+Mitsubishi,L200,2010,111718,1.6,Diesel,Automatic,Fair,Bahir Dar,2819000.0
+Suzuki,Jimny,2019,236187,3.0,Petrol,Automatic,Fair,Jimma,1620000.0
+Hyundai,Tucson,2016,717,1.4,Diesel,Manual,Good,Addis Ababa,4487000.0
+Volkswagen,Polo,2012,133653,1.8,Petrol,Manual,Poor,Addis Ababa,2318000.0
+Nissan,Patrol,2022,2382,1.5,Diesel,Manual,Good,Addis Ababa,4283000.0
+Ford,Focus,2016,289341,1.5,Petrol,Automatic,Good,Bahir Dar,1548000.0
+Nissan,Sunny,2018,276827,1.2,Diesel,Manual,Excellent,Gondar,1843000.0
+Suzuki,Ciaz,2023,101158,3.5,Diesel,Manual,Good,Gondar,2757000.0
+Volkswagen,Passat,2015,108944,2.0,Petrol,Manual,Fair,Jimma,2153000.0
+Honda,Accord,2018,195623,4.0,Diesel,Automatic,Fair,Gondar,2826000.0
+Nissan,Patrol,2021,49522,3.5,Petrol,Automatic,Good,Mekelle,3879000.0
+Hyundai,Elantra,2023,284732,1.0,Petrol,Automatic,Good,Addis Ababa,1678000.0
+Mitsubishi,L200,2016,245172,1.5,Petrol,Automatic,Fair,Dessie,1675000.0
+Toyota,Land Cruiser,2017,90880,1.6,Petrol,Manual,Fair,Addis Ababa,3152000.0
+Ford,Explorer,2015,128216,2.5,Petrol,Manual,Fair,Dire Dawa,2717000.0
+Nissan,Patrol,2017,181429,1.8,Petrol,Automatic,Good,Gondar,2626000.0
+Hyundai,Creta,2020,177826,1.0,Diesel,Automatic,Fair,Dire Dawa,1839000.0
+Suzuki,Jimny,2015,257438,2.5,Petrol,Automatic,Excellent,Jimma,2399000.0
+Hyundai,Elantra,2014,229204,3.5,Petrol,Manual,Good,Gondar,2480000.0
+Volkswagen,Passat,2012,11094,2.5,Petrol,Manual,Good,Hawassa,3940000.0
+Suzuki,Ertiga,2011,52691,1.8,Petrol,Manual,Good,Bahir Dar,3120000.0
+Nissan,Navara,2014,222123,1.6,Petrol,Automatic,Poor,Addis Ababa,1904000.0
+Toyota,Land Cruiser,2010,149134,2.5,Diesel,Manual,Good,Jimma,2918000.0
+Kia,Sorento,2010,203834,4.0,Petrol,Manual,Good,Jijiga,2657000.0
+Nissan,Qashqai,2010,150245,1.2,Diesel,Manual,Good,Addis Ababa,3428000.0
+Ford,Everest,2017,98000,1.5,Diesel,Automatic,Good,Addis Ababa,4607000.0
+Ford,Focus,2014,105686,2.5,Diesel,Manual,Good,Addis Ababa,4599000.0
+Mitsubishi,Pajero,2017,140148,1.5,Petrol,Manual,Good,Bahir Dar,2666000.0
+Hyundai,Elantra,2011,117305,1.2,Petrol,Manual,Poor,Addis Ababa,2102000.0
+Kia,Rio,2014,65149,3.0,Diesel,Manual,Good,Dessie,3184000.0
+Ford,Everest,2023,55863,3.5,Petrol,Manual,Good,Addis Ababa,4151000.0
+Honda,HR-V,2011,274597,2.5,Petrol,Manual,Good,Addis Ababa,3133000.0
+Suzuki,Vitara,2017,150655,2.5,Petrol,Manual,Good,Addis Ababa,3180000.0
+Volkswagen,Polo,2014,121015,1.2,Petrol,Automatic,Good,Bahir Dar,3004000.0
+Mitsubishi,Mirage,2010,101407,3.0,Diesel,Manual,Good,Dire Dawa,4522000.0
+Honda,Accord,2021,293624,1.4,Diesel,Manual,Good,Dire Dawa,1665000.0
+Ford,Everest,2022,123728,1.0,Petrol,Manual,Good,Dire Dawa,2466000.0
+Kia,Cerato,2016,109388,4.0,Petrol,Manual,Excellent,Addis Ababa,4963000.0
+Honda,CR-V,2015,215286,2.5,Petrol,Automatic,Good,Shashamane,2705000.0
+Toyota,Hilux,2022,120062,1.6,Petrol,Automatic,Good,Addis Ababa,3965000.0
+Mitsubishi,ASX,2022,278060,3.5,Diesel,Automatic,Fair,Addis Ababa,2605000.0
+Toyota,Vitz,2017,71386,2.0,Petrol,Manual,Good,Jijiga,2763000.0
+Toyota,Land Cruiser,2018,82806,1.2,Diesel,Manual,Fair,Shashamane,2048000.0
+Nissan,Qashqai,2020,292820,1.6,Petrol,Automatic,Good,Bahir Dar,1514000.0
+Suzuki,Ertiga,2023,53664,3.0,Petrol,Automatic,Excellent,Addis Ababa,4976000.0
+Volkswagen,Passat,2010,281836,3.0,Petrol,Manual,Excellent,Addis Ababa,3857000.0
+Hyundai,Elantra,2016,113502,1.0,Petrol,Manual,Fair,Jimma,1910000.0
+Honda,CR-V,2015,156140,1.4,Petrol,Automatic,Good,Addis Ababa,3561000.0
+Hyundai,Santa Fe,2017,41830,4.0,Petrol,Automatic,Good,Jimma,3992000.0
+Hyundai,Accent,2013,208547,3.5,Petrol,Automatic,Good,Addis Ababa,3862000.0
+Hyundai,Santa Fe,2021,25954,2.5,Petrol,Automatic,Excellent,Shashamane,3627000.0
+Ford,Explorer,2013,20389,4.0,Petrol,Manual,Good,Addis Ababa,6141000.0
+Volkswagen,Polo,2012,93079,1.8,Petrol,Automatic,Fair,Mekelle,3014000.0
+Suzuki,Jimny,2019,19738,1.0,Petrol,Manual,Good,Dire Dawa,2990000.0
+Nissan,Altima,2021,121987,2.0,Petrol,Manual,Good,Gondar,2645000.0
+Suzuki,Swift,2013,71088,1.5,Petrol,Automatic,Good,Addis Ababa,4102000.0
+Kia,Sportage,2014,25464,3.5,Petrol,Automatic,Good,Gondar,4097000.0
+Nissan,Qashqai,2021,206486,1.4,Petrol,Manual,Poor,Addis Ababa,1319000.0
+Suzuki,Vitara,2022,243767,4.0,Diesel,Manual,Excellent,Hawassa,2837000.0
+Hyundai,Elantra,2021,170091,2.0,Petrol,Manual,Good,Shashamane,1913000.0
+Volkswagen,Polo,2014,94881,2.0,Petrol,Manual,Good,Addis Ababa,4447000.0
+Toyota,Corolla,2018,179689,1.8,Diesel,Automatic,Excellent,Jijiga,3139000.0
+Toyota,Corolla,2015,128652,1.0,Diesel,Manual,Poor,Mekelle,1602000.0
+Ford,Everest,2015,183804,4.0,Diesel,Manual,Good,Addis Ababa,4418000.0
+Toyota,Corolla,2011,284697,1.6,Petrol,Manual,Good,Hawassa,1841000.0
+Volkswagen,Touareg,2016,276863,2.0,Petrol,Automatic,Excellent,Bahir Dar,2409000.0
+Kia,Cerato,2012,40863,3.5,Diesel,Automatic,Good,Addis Ababa,5412000.0
+Toyota,Hilux,2013,192453,3.5,Petrol,Manual,Good,Addis Ababa,4074000.0
+Kia,Picanto,2019,248044,1.2,Petrol,Manual,Good,Gondar,1510000.0
+Nissan,Altima,2012,164841,3.0,Petrol,Manual,Good,Addis Ababa,4182000.0
+Mitsubishi,ASX,2011,37034,2.0,Diesel,Manual,Fair,Dire Dawa,3498000.0
+Mitsubishi,L200,2011,50599,3.5,Petrol,Manual,Good,Addis Ababa,5015000.0
+Hyundai,Santa Fe,2020,171103,1.5,Petrol,Manual,Good,Jimma,1924000.0
+Hyundai,Tucson,2013,215189,2.0,Petrol,Automatic,Excellent,Hawassa,3115000.0
+Toyota,Vitz,2010,211194,3.0,Petrol,Manual,Fair,Dire Dawa,2604000.0
+Mitsubishi,Pajero,2021,34785,2.5,Petrol,Automatic,Fair,Addis Ababa,3883000.0
+Mitsubishi,Pajero,2018,139379,1.2,Petrol,Manual,Fair,Shashamane,1603000.0
+Toyota,RAV4,2011,178296,3.5,Diesel,Manual,Good,Addis Ababa,4921000.0
+Honda,Civic,2021,156078,3.5,Petrol,Manual,Poor,Mekelle,1753000.0
+Ford,Fiesta,2021,28202,1.0,Petrol,Manual,Good,Addis Ababa,3461000.0
+Kia,Cerato,2015,223068,1.6,Petrol,Manual,Fair,Addis Ababa,2018000.0
+Suzuki,Ciaz,2012,69518,1.5,Petrol,Manual,Good,Addis Ababa,3657000.0
+Mitsubishi,ASX,2022,80152,1.8,Petrol,Manual,Excellent,Addis Ababa,4764000.0
+Hyundai,Santa Fe,2022,257450,1.8,Petrol,Automatic,Fair,Addis Ababa,1696000.0
+Hyundai,Accent,2018,214303,1.5,Petrol,Manual,Good,Mekelle,1669000.0
+Kia,Picanto,2021,227105,3.5,Petrol,Manual,Excellent,Addis Ababa,3309000.0
+Hyundai,Tucson,2014,54460,1.4,Diesel,Automatic,Good,Dire Dawa,4006000.0
+Ford,Ranger,2023,246686,4.0,Petrol,Manual,Excellent,Hawassa,2665000.0
+Toyota,Corolla,2020,83291,1.0,Petrol,Automatic,Fair,Hawassa,2421000.0
+Hyundai,Santa Fe,2020,109863,1.2,Petrol,Automatic,Good,Bahir Dar,2543000.0
+Nissan,Sunny,2011,179515,1.8,Petrol,Manual,Fair,Addis Ababa,2827000.0
+Ford,Ranger,2022,33783,3.0,Petrol,Manual,Good,Addis Ababa,4132000.0
+Nissan,Navara,2020,87592,1.2,Petrol,Manual,Good,Addis Ababa,3061000.0
+Volkswagen,Polo,2013,203814,1.2,Petrol,Manual,Excellent,Addis Ababa,3470000.0
+Nissan,Qashqai,2021,32083,2.0,Petrol,Manual,Excellent,Hawassa,3704000.0
+Honda,HR-V,2022,79267,1.8,Petrol,Automatic,Poor,Dessie,1872000.0
+Kia,Cerato,2011,80165,1.4,Petrol,Automatic,Excellent,Shashamane,3284000.0
+Hyundai,Accent,2010,72684,2.0,Petrol,Manual,Excellent,Addis Ababa,5515000.0
+Nissan,Qashqai,2022,213363,2.0,Diesel,Automatic,Excellent,Addis Ababa,3889000.0
+Toyota,Land Cruiser,2012,103533,1.8,Petrol,Automatic,Fair,Jimma,2779000.0
+Honda,Civic,2015,34753,1.6,Petrol,Manual,Excellent,Addis Ababa,5275000.0
+Mitsubishi,Outlander,2022,14389,3.5,Petrol,Automatic,Good,Addis Ababa,5485000.0
+Toyota,Corolla,2011,94108,1.5,Petrol,Manual,Excellent,Hawassa,3632000.0
+Kia,Picanto,2013,232520,2.0,Diesel,Manual,Fair,Hawassa,1725000.0
+Volkswagen,Passat,2013,174004,1.8,Petrol,Manual,Good,Mekelle,2440000.0
+Mitsubishi,Outlander,2022,118920,1.5,Petrol,Automatic,Poor,Dire Dawa,1696000.0
+Honda,CR-V,2020,249106,1.8,Petrol,Manual,Good,Jijiga,1639000.0
+Kia,Rio,2016,264037,4.0,Diesel,Manual,Fair,Shashamane,1891000.0
+Honda,Civic,2013,15989,1.5,Petrol,Automatic,Good,Dire Dawa,5078000.0
+Mitsubishi,Mirage,2016,82666,3.0,Petrol,Manual,Good,Mekelle,3332000.0
+Toyota,Hilux,2023,35315,2.5,Diesel,Manual,Good,Hawassa,3560000.0
+Honda,Civic,2019,101894,1.8,Petrol,Manual,Excellent,Addis Ababa,4707000.0
+Nissan,Navara,2013,268011,1.6,Petrol,Manual,Good,Bahir Dar,1640000.0
+Mitsubishi,L200,2018,97799,2.5,Diesel,Manual,Excellent,Mekelle,4423000.0
+Nissan,Altima,2021,158223,1.4,Petrol,Manual,Good,Addis Ababa,2993000.0
+Mitsubishi,Pajero,2013,296213,4.0,Diesel,Automatic,Good,Addis Ababa,3727000.0
+Toyota,Vitz,2019,5209,1.8,Diesel,Manual,Good,Mekelle,3862000.0
+Suzuki,Swift,2019,157195,1.8,Petrol,Manual,Fair,Addis Ababa,2094000.0
+Suzuki,Vitara,2013,267750,1.6,Petrol,Manual,Excellent,Dire Dawa,2299000.0
+Toyota,Land Cruiser,2020,227705,4.0,Diesel,Manual,Good,Dessie,2584000.0
+Honda,CR-V,2018,224440,1.6,Petrol,Automatic,Good,Hawassa,2262000.0
+Mitsubishi,Pajero,2018,107449,1.8,Petrol,Automatic,Fair,Mekelle,2432000.0
+Mitsubishi,L200,2016,263068,4.0,Petrol,Manual,Good,Addis Ababa,3054000.0
+Honda,City,2022,76946,1.4,Petrol,Automatic,Excellent,Mekelle,3534000.0
+Ford,Everest,2012,256008,1.6,Petrol,Manual,Excellent,Addis Ababa,3094000.0
+Suzuki,Ertiga,2010,297225,4.0,Petrol,Manual,Good,Shashamane,2142000.0
+Volkswagen,Passat,2018,102166,4.0,Petrol,Automatic,Excellent,Shashamane,3559000.0
+Nissan,Navara,2021,103864,1.4,Petrol,Automatic,Good,Bahir Dar,2713000.0
+Kia,Sportage,2011,198639,1.4,Diesel,Manual,Poor,Addis Ababa,1904000.0
+Suzuki,Swift,2013,123246,1.2,Petrol,Manual,Good,Shashamane,1911000.0
+Nissan,Sunny,2016,21650,1.4,Petrol,Automatic,Poor,Gondar,2076000.0
+Toyota,Hilux,2020,186443,2.0,Petrol,Automatic,Good,Mekelle,2369000.0
+Toyota,Camry,2019,5730,1.2,Petrol,Manual,Good,Hawassa,3425000.0
+Honda,HR-V,2012,20923,2.5,Petrol,Automatic,Fair,Jijiga,3445000.0
+Toyota,RAV4,2016,127039,2.0,Petrol,Manual,Good,Hawassa,2963000.0
+Toyota,Camry,2018,21398,4.0,Petrol,Manual,Fair,Addis Ababa,4285000.0
+Nissan,Altima,2020,232069,4.0,Petrol,Manual,Fair,Gondar,1919000.0
+Toyota,Land Cruiser,2014,137844,1.0,Petrol,Manual,Good,Dire Dawa,3116000.0
+Honda,City,2020,265025,2.5,Petrol,Manual,Excellent,Addis Ababa,3149000.0
+Kia,Picanto,2017,63212,1.4,Diesel,Manual,Excellent,Jimma,3343000.0
+Volkswagen,Polo,2022,194454,1.4,Petrol,Manual,Good,Addis Ababa,2195000.0
+Ford,Explorer,2011,237612,1.8,Petrol,Manual,Fair,Addis Ababa,2402000.0
+Volkswagen,Passat,2011,190195,3.0,Petrol,Manual,Fair,Addis Ababa,2913000.0
+Toyota,Hilux,2018,270131,1.6,Petrol,Manual,Good,Bahir Dar,1679000.0
+Volkswagen,Tiguan,2023,201224,1.6,Petrol,Automatic,Excellent,Addis Ababa,3203000.0
+Suzuki,Vitara,2021,24648,1.5,Petrol,Automatic,Poor,Hawassa,1956000.0
+Suzuki,Ciaz,2023,196569,1.4,Diesel,Manual,Excellent,Addis Ababa,2510000.0
+Nissan,Sunny,2022,262875,3.5,Diesel,Manual,Excellent,Addis Ababa,3307000.0
+Suzuki,Jimny,2015,223034,1.4,Petrol,Automatic,Fair,Jimma,1581000.0
+Mitsubishi,Outlander,2016,5586,1.8,Petrol,Manual,Fair,Jijiga,2427000.0
+Hyundai,Santa Fe,2021,219730,3.5,Petrol,Automatic,Fair,Dessie,1743000.0
+Honda,CR-V,2016,247941,3.0,Petrol,Automatic,Good,Addis Ababa,3516000.0
+Hyundai,Elantra,2015,54460,1.4,Diesel,Manual,Good,Gondar,3237000.0
+Kia,Rio,2016,264860,2.5,Petrol,Manual,Fair,Addis Ababa,1785000.0
+Toyota,Hilux,2015,74694,2.0,Petrol,Automatic,Good,Addis Ababa,5005000.0
+Volkswagen,Tiguan,2010,173615,1.4,Diesel,Manual,Fair,Bahir Dar,2208000.0
+Toyota,Land Cruiser,2017,178838,1.2,Petrol,Automatic,Excellent,Shashamane,2694000.0
+Kia,Rio,2023,178734,3.0,Petrol,Automatic,Good,Shashamane,2354000.0
+Toyota,Vitz,2023,102478,3.0,Petrol,Manual,Good,Addis Ababa,3657000.0
+Volkswagen,Tiguan,2015,31105,1.0,Petrol,Automatic,Good,Dire Dawa,3792000.0
+Honda,Accord,2014,270095,1.2,Petrol,Manual,Good,Addis Ababa,2449000.0
+Suzuki,Vitara,2023,207440,2.0,Diesel,Manual,Excellent,Addis Ababa,2956000.0
+Volkswagen,Touareg,2019,130744,1.2,Petrol,Automatic,Fair,Gondar,1891000.0
+Honda,Accord,2023,129553,2.0,Diesel,Manual,Excellent,Mekelle,3327000.0
+Toyota,Land Cruiser,2019,33896,2.0,Petrol,Automatic,Good,Addis Ababa,4593000.0
+Ford,Ranger,2022,144401,1.8,Petrol,Manual,Good,Mekelle,2451000.0
+Mitsubishi,Outlander,2023,234337,3.5,Petrol,Automatic,Good,Mekelle,2458000.0
+Toyota,Land Cruiser,2023,31601,4.0,Petrol,Manual,Fair,Addis Ababa,4417000.0
+Ford,Focus,2015,216191,1.5,Diesel,Manual,Good,Addis Ababa,2790000.0
+Mitsubishi,Outlander,2015,32574,3.0,Petrol,Manual,Good,Jijiga,3672000.0
+Hyundai,Tucson,2019,137152,1.2,Petrol,Manual,Good,Addis Ababa,3016000.0
+Honda,Accord,2017,165750,1.4,Petrol,Manual,Fair,Addis Ababa,2778000.0
+Honda,City,2010,16562,1.0,Petrol,Automatic,Excellent,Jimma,4136000.0
+Toyota,Land Cruiser,2019,104127,4.0,Petrol,Automatic,Poor,Hawassa,2349000.0
+Nissan,Qashqai,2013,87245,2.0,Petrol,Automatic,Excellent,Dire Dawa,4977000.0
+Honda,Civic,2013,139392,1.8,Petrol,Manual,Fair,Addis Ababa,2982000.0
+Mitsubishi,L200,2022,233294,4.0,Petrol,Manual,Excellent,Addis Ababa,4197000.0
+Nissan,Patrol,2010,242262,1.8,Petrol,Automatic,Good,Hawassa,2389000.0
+Nissan,Sunny,2018,192150,2.0,Diesel,Automatic,Fair,Addis Ababa,2765000.0
+Kia,Sorento,2016,135393,1.5,Petrol,Manual,Good,Shashamane,2146000.0
+Hyundai,Accent,2017,150056,4.0,Diesel,Manual,Good,Dire Dawa,3488000.0
+Nissan,Qashqai,2018,138454,1.8,Petrol,Manual,Fair,Gondar,1875000.0
+Suzuki,Swift,2022,294311,2.5,Petrol,Manual,Fair,Addis Ababa,1301000.0
+Ford,Ranger,2013,146768,1.0,Petrol,Automatic,Good,Gondar,2690000.0
+Mitsubishi,Mirage,2017,90697,1.0,Petrol,Manual,Poor,Addis Ababa,2128000.0
+Toyota,Camry,2013,154961,4.0,Diesel,Manual,Fair,Addis Ababa,3719000.0
+Suzuki,Jimny,2019,79795,3.5,Petrol,Manual,Poor,Dire Dawa,2045000.0
+Nissan,Sunny,2019,161771,1.0,Petrol,Manual,Fair,Dessie,1590000.0
+Ford,Fiesta,2013,282229,2.0,Petrol,Manual,Excellent,Gondar,2094000.0
+Volkswagen,Polo,2015,215503,3.5,Petrol,Manual,Good,Dire Dawa,3056000.0
+Mitsubishi,Pajero,2019,52344,1.5,Petrol,Automatic,Fair,Shashamane,2323000.0
+Toyota,Land Cruiser,2019,107051,1.0,Diesel,Manual,Good,Addis Ababa,3414000.0
+Kia,Sorento,2019,219222,2.0,Petrol,Manual,Fair,Jimma,1479000.0
+Mitsubishi,ASX,2017,294499,1.4,Petrol,Automatic,Excellent,Jijiga,1665000.0
+Kia,Rio,2015,95965,1.6,Petrol,Manual,Fair,Addis Ababa,3116000.0
+Suzuki,Jimny,2014,236042,1.4,Petrol,Automatic,Good,Hawassa,1915000.0
+Toyota,Vitz,2014,197780,3.0,Petrol,Automatic,Good,Dire Dawa,3803000.0
+Honda,HR-V,2016,45689,1.0,Petrol,Manual,Good,Mekelle,3397000.0
+Nissan,Patrol,2014,28885,3.0,Diesel,Automatic,Poor,Gondar,2564000.0
+Ford,Everest,2012,126218,3.0,Petrol,Manual,Good,Addis Ababa,4328000.0
+Suzuki,Ertiga,2017,23331,3.5,Petrol,Automatic,Good,Addis Ababa,5053000.0
+Nissan,Altima,2017,72534,2.0,Petrol,Automatic,Fair,Jimma,2379000.0
+Mitsubishi,L200,2015,270577,1.8,Petrol,Manual,Poor,Mekelle,1138000.0
+Mitsubishi,Pajero,2020,177169,2.5,Diesel,Manual,Fair,Addis Ababa,2686000.0
+Volkswagen,Passat,2019,244255,3.5,Petrol,Manual,Excellent,Addis Ababa,3795000.0
+Mitsubishi,Pajero,2014,153857,1.2,Petrol,Manual,Good,Jimma,2240000.0
+Nissan,Qashqai,2023,147764,3.5,Petrol,Automatic,Fair,Mekelle,2457000.0
+Ford,Ranger,2013,158761,1.4,Petrol,Manual,Good,Addis Ababa,3074000.0
+Ford,Explorer,2014,78840,2.5,Petrol,Manual,Excellent,Addis Ababa,5089000.0
+Hyundai,Santa Fe,2017,60282,3.5,Petrol,Manual,Excellent,Shashamane,3480000.0
+Honda,HR-V,2011,227966,1.6,Petrol,Automatic,Good,Addis Ababa,3781000.0
+Volkswagen,Touareg,2022,5636,4.0,Diesel,Automatic,Excellent,Addis Ababa,6565000.0
+Mitsubishi,ASX,2012,270590,1.5,Diesel,Manual,Good,Hawassa,1944000.0
+Suzuki,Ciaz,2022,151770,2.0,Petrol,Manual,Good,Gondar,1945000.0
+Suzuki,Vitara,2018,106379,3.5,Diesel,Automatic,Excellent,Mekelle,4494000.0
+Honda,HR-V,2017,82018,1.6,Diesel,Manual,Good,Dire Dawa,4010000.0
+Honda,HR-V,2014,82464,2.0,Diesel,Automatic,Poor,Addis Ababa,3374000.0
+Honda,City,2022,69202,1.8,Petrol,Manual,Poor,Hawassa,1929000.0
+Volkswagen,Passat,2011,115260,1.6,Petrol,Automatic,Good,Addis Ababa,4537000.0
+Kia,Picanto,2018,187646,1.2,Diesel,Manual,Excellent,Addis Ababa,3273000.0
+Mitsubishi,L200,2010,80730,2.5,Petrol,Automatic,Excellent,Hawassa,5061000.0
+Honda,HR-V,2010,280790,1.2,Diesel,Manual,Fair,Mekelle,1824000.0
+Hyundai,Elantra,2011,102326,2.5,Petrol,Manual,Good,Gondar,3022000.0
+Kia,Rio,2015,146800,1.8,Diesel,Automatic,Good,Addis Ababa,3547000.0
+Kia,Cerato,2019,208726,1.8,Petrol,Manual,Poor,Mekelle,1091000.0
+Nissan,Qashqai,2022,212369,1.5,Petrol,Automatic,Good,Addis Ababa,2464000.0
+Kia,Rio,2011,39236,2.0,Diesel,Manual,Excellent,Jijiga,3732000.0
+Honda,Accord,2021,210047,1.4,Petrol,Manual,Poor,Hawassa,1213000.0
+Toyota,Corolla,2010,166969,3.0,Petrol,Manual,Poor,Dire Dawa,2078000.0
+Nissan,Sunny,2022,210765,2.5,Diesel,Manual,Good,Dire Dawa,2422000.0
+Honda,Civic,2010,144454,3.5,Petrol,Automatic,Excellent,Shashamane,3829000.0
+Honda,Civic,2021,110084,2.5,Petrol,Manual,Poor,Jimma,1725000.0
+Hyundai,Santa Fe,2014,236770,3.0,Petrol,Automatic,Good,Addis Ababa,3118000.0
+Nissan,Qashqai,2017,24502,2.0,Petrol,Manual,Good,Dessie,3184000.0
+Hyundai,Elantra,2017,73606,1.8,Petrol,Automatic,Good,Addis Ababa,3957000.0
+Kia,Rio,2010,31556,2.0,Diesel,Automatic,Good,Jijiga,3196000.0
+Kia,Sportage,2014,7837,1.5,Petrol,Manual,Good,Bahir Dar,3238000.0
+Volkswagen,Tiguan,2021,111825,1.0,Diesel,Automatic,Excellent,Jijiga,2624000.0
+Volkswagen,Passat,2017,120507,1.4,Petrol,Manual,Fair,Addis Ababa,2545000.0
+Toyota,Vitz,2020,231226,2.0,Petrol,Manual,Poor,Mekelle,1245000.0
+Mitsubishi,Pajero,2022,29777,2.5,Petrol,Automatic,Good,Addis Ababa,4894000.0
+Volkswagen,Tiguan,2018,138439,1.4,Diesel,Manual,Good,Jijiga,2437000.0
+Volkswagen,Passat,2021,215757,1.8,Petrol,Manual,Good,Addis Ababa,2545000.0
+Volkswagen,Golf,2016,267614,3.5,Petrol,Manual,Good,Shashamane,1899000.0
+Toyota,Land Cruiser,2016,33085,3.0,Diesel,Automatic,Excellent,Bahir Dar,4670000.0
+Honda,City,2019,298162,1.2,Diesel,Manual,Fair,Dire Dawa,1263000.0
+Honda,CR-V,2012,144962,1.0,Petrol,Manual,Excellent,Addis Ababa,4138000.0
+Honda,Accord,2014,223177,3.0,Petrol,Manual,Good,Shashamane,2572000.0
+Hyundai,Accent,2018,258916,2.5,Diesel,Manual,Good,Dire Dawa,2044000.0
+Honda,Civic,2013,51024,3.0,Diesel,Automatic,Good,Addis Ababa,6594000.0
+Honda,Accord,2016,123714,1.4,Diesel,Automatic,Poor,Jimma,1694000.0
+Volkswagen,Touareg,2022,269579,2.5,Petrol,Manual,Good,Mekelle,1468000.0
+Ford,Everest,2019,206717,2.0,Petrol,Manual,Fair,Dire Dawa,1650000.0
+Mitsubishi,Mirage,2011,3880,1.5,Petrol,Manual,Good,Addis Ababa,5548000.0
+Honda,City,2016,54362,1.8,Petrol,Automatic,Good,Dire Dawa,3879000.0
+Ford,Everest,2010,193587,1.0,Petrol,Manual,Excellent,Hawassa,2551000.0
+Hyundai,Santa Fe,2019,15994,1.2,Petrol,Manual,Good,Dire Dawa,3320000.0
+Volkswagen,Tiguan,2014,85366,1.6,Petrol,Automatic,Good,Addis Ababa,4489000.0
+Mitsubishi,L200,2014,207397,1.6,Diesel,Automatic,Fair,Gondar,2003000.0
+Volkswagen,Touareg,2015,299644,3.5,Petrol,Automatic,Good,Addis Ababa,3413000.0
+Toyota,RAV4,2019,38090,4.0,Petrol,Manual,Good,Addis Ababa,4854000.0
+Nissan,Navara,2010,287166,1.4,Petrol,Manual,Fair,Gondar,1385000.0
+Hyundai,Santa Fe,2011,127101,3.5,Petrol,Manual,Good,Shashamane,2930000.0
+Kia,Picanto,2010,146245,1.0,Diesel,Automatic,Fair,Gondar,2391000.0
+Ford,Everest,2023,282894,4.0,Petrol,Manual,Excellent,Gondar,2442000.0
+Mitsubishi,Outlander,2014,43162,1.8,Petrol,Manual,Excellent,Shashamane,3541000.0
+Toyota,Camry,2016,172517,1.6,Petrol,Automatic,Excellent,Gondar,3181000.0
+Nissan,Sunny,2022,61192,3.5,Diesel,Automatic,Fair,Addis Ababa,4006000.0
+Mitsubishi,Pajero,2017,181071,1.8,Petrol,Manual,Fair,Addis Ababa,2422000.0
+Ford,Everest,2019,280092,1.4,Petrol,Automatic,Fair,Bahir Dar,1380000.0
+Kia,Sportage,2020,66617,1.2,Petrol,Automatic,Poor,Hawassa,1639000.0
+Honda,City,2012,90748,3.5,Petrol,Automatic,Fair,Jimma,2901000.0
+Suzuki,Ertiga,2016,9583,1.5,Petrol,Manual,Poor,Addis Ababa,2474000.0
+Hyundai,Elantra,2017,136149,3.5,Petrol,Manual,Poor,Shashamane,1441000.0
+Ford,Focus,2010,244942,3.0,Petrol,Automatic,Good,Jijiga,2681000.0
+Nissan,Patrol,2016,41256,3.5,Petrol,Automatic,Good,Addis Ababa,5837000.0
+Toyota,Camry,2011,13288,2.0,Petrol,Manual,Good,Addis Ababa,5258000.0
+Ford,Focus,2023,296952,2.0,Petrol,Manual,Fair,Addis Ababa,1184000.0
+Kia,Picanto,2014,259427,1.5,Petrol,Manual,Excellent,Addis Ababa,2612000.0
+Nissan,Qashqai,2013,231807,2.0,Petrol,Manual,Excellent,Dire Dawa,2923000.0
+Hyundai,Tucson,2023,180324,1.2,Petrol,Automatic,Poor,Shashamane,1062000.0
+Hyundai,Accent,2011,256210,4.0,Diesel,Manual,Good,Dire Dawa,3087000.0
+Hyundai,Creta,2010,83049,3.5,Diesel,Automatic,Good,Hawassa,4175000.0
+Nissan,Sunny,2023,173084,1.2,Diesel,Manual,Fair,Addis Ababa,2083000.0
+Nissan,Patrol,2018,23723,2.0,Petrol,Automatic,Good,Hawassa,3427000.0
+Nissan,Patrol,2013,23525,1.5,Petrol,Automatic,Good,Addis Ababa,5241000.0
+Suzuki,Ciaz,2022,140319,1.0,Petrol,Manual,Good,Dessie,1639000.0
+Volkswagen,Polo,2011,258109,1.4,Petrol,Manual,Excellent,Shashamane,2108000.0
+Volkswagen,Polo,2022,286453,3.0,Petrol,Automatic,Fair,Addis Ababa,1984000.0
+Suzuki,Vitara,2019,247113,2.5,Petrol,Manual,Good,Addis Ababa,2225000.0
+Mitsubishi,Outlander,2022,198681,3.0,Diesel,Manual,Fair,Hawassa,2252000.0
+Toyota,Land Cruiser,2011,76298,2.0,Diesel,Manual,Good,Addis Ababa,5063000.0
+Suzuki,Jimny,2023,213482,2.5,Diesel,Automatic,Excellent,Gondar,2659000.0
+Ford,Focus,2016,258970,2.5,Petrol,Manual,Good,Addis Ababa,2757000.0
+Volkswagen,Golf,2012,209124,1.4,Petrol,Automatic,Good,Addis Ababa,3213000.0
+Suzuki,Ciaz,2010,166862,1.0,Petrol,Manual,Fair,Addis Ababa,2553000.0
+Mitsubishi,Pajero,2019,196544,1.0,Petrol,Automatic,Fair,Dire Dawa,2061000.0
+Volkswagen,Passat,2019,63248,2.0,Petrol,Manual,Fair,Dire Dawa,2699000.0
+Hyundai,Elantra,2016,95335,1.2,Diesel,Manual,Excellent,Addis Ababa,4010000.0
+Kia,Sorento,2018,258789,1.4,Petrol,Automatic,Good,Addis Ababa,2373000.0
+Hyundai,Santa Fe,2016,196936,1.5,Diesel,Automatic,Good,Dire Dawa,3055000.0
+Nissan,Altima,2022,11560,1.2,Petrol,Manual,Good,Mekelle,3327000.0
+Hyundai,Accent,2019,67560,4.0,Petrol,Manual,Fair,Addis Ababa,3471000.0
+Nissan,Navara,2017,7961,1.4,Petrol,Automatic,Excellent,Addis Ababa,5914000.0
+Nissan,Sunny,2015,94968,1.0,Petrol,Automatic,Good,Dessie,2748000.0
+Toyota,Hilux,2017,166393,1.5,Petrol,Automatic,Good,Mekelle,2996000.0
+Suzuki,Swift,2014,136260,1.4,Petrol,Manual,Poor,Addis Ababa,1824000.0
+Hyundai,Accent,2021,139294,4.0,Petrol,Manual,Good,Shashamane,2566000.0
+Suzuki,Vitara,2014,297651,1.6,Petrol,Manual,Excellent,Bahir Dar,1621000.0
+Honda,Civic,2018,87362,1.0,Petrol,Automatic,Good,Hawassa,2971000.0
+Hyundai,Accent,2023,96516,1.2,Petrol,Manual,Fair,Dessie,1788000.0
+Suzuki,Swift,2017,35031,1.2,Petrol,Automatic,Good,Addis Ababa,3642000.0
+Volkswagen,Passat,2018,112113,2.0,Petrol,Automatic,Good,Dessie,2642000.0
+Suzuki,Swift,2019,89367,1.2,Petrol,Automatic,Good,Addis Ababa,3425000.0
+Nissan,Qashqai,2016,113396,1.0,Petrol,Manual,Good,Addis Ababa,3242000.0
+Kia,Rio,2014,269670,2.5,Petrol,Manual,Fair,Jimma,1378000.0
+Toyota,Camry,2015,79888,1.4,Petrol,Automatic,Good,Addis Ababa,4134000.0
+Ford,Everest,2020,197466,3.5,Petrol,Manual,Good,Bahir Dar,2611000.0
+Ford,Fiesta,2012,159472,1.6,Diesel,Manual,Good,Addis Ababa,3677000.0
+Kia,Sportage,2011,290395,1.6,Petrol,Manual,Fair,Addis Ababa,1784000.0
+Honda,City,2011,224174,3.5,Diesel,Automatic,Excellent,Jimma,3925000.0
+Toyota,RAV4,2017,125695,3.5,Petrol,Automatic,Poor,Addis Ababa,3129000.0
+Nissan,Patrol,2014,26393,3.0,Petrol,Automatic,Good,Bahir Dar,3654000.0
+Suzuki,Ertiga,2012,16138,1.0,Diesel,Manual,Good,Addis Ababa,4127000.0
+Suzuki,Ciaz,2022,216682,3.5,Petrol,Automatic,Good,Bahir Dar,2086000.0
+Hyundai,Elantra,2021,79553,4.0,Diesel,Manual,Fair,Addis Ababa,3315000.0
+Hyundai,Tucson,2012,255678,1.4,Petrol,Manual,Excellent,Addis Ababa,2970000.0
+Hyundai,Creta,2021,120811,1.2,Diesel,Automatic,Excellent,Dire Dawa,3359000.0
+Hyundai,Creta,2014,46737,1.0,Petrol,Manual,Good,Addis Ababa,4185000.0
+Hyundai,Accent,2013,101387,1.2,Petrol,Manual,Good,Addis Ababa,3889000.0
+Toyota,RAV4,2015,27909,4.0,Petrol,Automatic,Good,Dessie,4591000.0
+Honda,Civic,2011,131627,3.0,Diesel,Automatic,Excellent,Jijiga,4327000.0
+Hyundai,Accent,2022,128041,4.0,Petrol,Manual,Excellent,Dire Dawa,3596000.0
+Ford,Fiesta,2020,79971,1.6,Petrol,Manual,Good,Mekelle,2510000.0
+Suzuki,Vitara,2016,199591,2.0,Petrol,Manual,Good,Addis Ababa,2940000.0
+Nissan,Altima,2018,230596,1.4,Petrol,Manual,Poor,Addis Ababa,1338000.0
+Ford,Focus,2016,224006,2.0,Diesel,Manual,Good,Gondar,2314000.0
+Nissan,Sunny,2022,245993,3.0,Diesel,Manual,Good,Addis Ababa,2721000.0
+Ford,Explorer,2013,164052,4.0,Diesel,Manual,Excellent,Jimma,3545000.0
+Volkswagen,Polo,2020,94977,1.8,Diesel,Manual,Fair,Shashamane,2073000.0
+Nissan,Qashqai,2010,197345,2.0,Diesel,Automatic,Good,Jimma,2843000.0
+Hyundai,Elantra,2010,154099,1.0,Petrol,Manual,Excellent,Mekelle,2721000.0
+Volkswagen,Tiguan,2011,181446,1.6,Diesel,Automatic,Good,Bahir Dar,3031000.0
+Nissan,Navara,2017,159978,1.4,Diesel,Manual,Good,Addis Ababa,3194000.0
+Toyota,Corolla,2023,124277,3.0,Petrol,Manual,Good,Addis Ababa,3437000.0
+Honda,Accord,2018,30348,1.0,Petrol,Manual,Good,Bahir Dar,3049000.0
+Volkswagen,Golf,2010,162008,4.0,Petrol,Manual,Good,Addis Ababa,4192000.0
+Toyota,RAV4,2013,187644,2.5,Petrol,Automatic,Good,Dessie,3004000.0
+Mitsubishi,Mirage,2020,288480,3.5,Diesel,Manual,Good,Addis Ababa,2938000.0
+Ford,Ranger,2018,161100,2.0,Petrol,Automatic,Poor,Mekelle,1697000.0
+Nissan,Altima,2021,181902,2.5,Petrol,Automatic,Good,Addis Ababa,3691000.0
+Volkswagen,Touareg,2016,141932,1.6,Diesel,Automatic,Good,Mekelle,2790000.0
+Hyundai,Elantra,2023,265334,1.2,Petrol,Automatic,Fair,Hawassa,1070000.0
+Ford,Fiesta,2019,286076,1.0,Petrol,Automatic,Good,Shashamane,1329000.0
+Ford,Everest,2022,70248,1.5,Petrol,Manual,Fair,Addis Ababa,2650000.0
+Volkswagen,Polo,2015,290218,1.5,Petrol,Manual,Good,Addis Ababa,2179000.0
+Ford,Ranger,2023,58453,4.0,Petrol,Manual,Excellent,Hawassa,4374000.0
+Mitsubishi,Pajero,2019,167610,1.8,Petrol,Manual,Fair,Addis Ababa,2533000.0
+Nissan,Patrol,2020,264053,2.5,Petrol,Manual,Good,Addis Ababa,2119000.0
+Honda,Civic,2022,207866,1.8,Petrol,Automatic,Good,Jijiga,2188000.0
+Hyundai,Accent,2011,174124,4.0,Petrol,Automatic,Fair,Bahir Dar,2824000.0
+Honda,Accord,2018,213678,1.2,Diesel,Automatic,Good,Gondar,2553000.0
+Hyundai,Santa Fe,2014,72178,1.4,Diesel,Manual,Good,Dire Dawa,3685000.0
+Toyota,Corolla,2021,9964,3.5,Diesel,Manual,Good,Dire Dawa,5002000.0
+Mitsubishi,Pajero,2016,98537,1.0,Diesel,Automatic,Poor,Jimma,1640000.0
+Hyundai,Accent,2013,199899,3.0,Petrol,Manual,Poor,Addis Ababa,2194000.0
+Nissan,Navara,2022,270013,1.2,Petrol,Manual,Fair,Hawassa,969000.0
+Mitsubishi,Mirage,2014,110160,1.6,Petrol,Automatic,Good,Jimma,3048000.0
+Ford,Everest,2019,200658,1.8,Petrol,Manual,Fair,Hawassa,1794000.0
+Volkswagen,Touareg,2022,190043,2.0,Diesel,Automatic,Good,Addis Ababa,3483000.0
+Toyota,Corolla,2022,204736,1.5,Petrol,Manual,Good,Mekelle,1669000.0
+Kia,Picanto,2019,168756,1.0,Petrol,Manual,Good,Addis Ababa,2430000.0
+Kia,Picanto,2022,22995,1.0,Petrol,Automatic,Excellent,Bahir Dar,3765000.0
+Kia,Picanto,2021,197127,2.5,Petrol,Automatic,Poor,Jijiga,1217000.0
+Honda,Civic,2020,108684,1.0,Petrol,Manual,Good,Addis Ababa,3535000.0
+Hyundai,Tucson,2023,287714,4.0,Petrol,Manual,Good,Addis Ababa,2528000.0
+Volkswagen,Polo,2019,158058,1.8,Diesel,Automatic,Excellent,Addis Ababa,4577000.0
+Suzuki,Swift,2015,123313,1.8,Petrol,Manual,Good,Addis Ababa,3167000.0
+Honda,City,2015,275170,3.5,Diesel,Automatic,Good,Addis Ababa,3862000.0
+Nissan,Navara,2013,42782,1.0,Diesel,Automatic,Excellent,Dire Dawa,5049000.0
+Volkswagen,Polo,2021,297345,1.8,Petrol,Automatic,Good,Addis Ababa,2057000.0
+Kia,Cerato,2019,188206,3.0,Diesel,Manual,Fair,Addis Ababa,2525000.0
+Ford,Fiesta,2011,238634,3.5,Petrol,Manual,Fair,Mekelle,2130000.0
+Hyundai,Santa Fe,2014,286268,2.0,Petrol,Manual,Poor,Addis Ababa,1397000.0
+Toyota,RAV4,2013,44484,4.0,Petrol,Manual,Fair,Hawassa,3307000.0
+Nissan,Sunny,2010,113226,1.4,Petrol,Manual,Good,Dire Dawa,3175000.0
+Hyundai,Accent,2019,251881,3.5,Diesel,Manual,Fair,Bahir Dar,1713000.0
+Nissan,Sunny,2023,156390,2.0,Petrol,Manual,Good,Dessie,2163000.0
+Suzuki,Jimny,2013,116603,2.5,Petrol,Manual,Good,Addis Ababa,3457000.0
+Mitsubishi,Pajero,2015,146479,2.0,Petrol,Manual,Fair,Jijiga,2020000.0
+Toyota,Vitz,2015,8572,1.0,Diesel,Manual,Excellent,Addis Ababa,5725000.0
+Ford,Fiesta,2014,232067,3.0,Petrol,Automatic,Good,Addis Ababa,3813000.0
+Volkswagen,Passat,2012,117752,2.0,Petrol,Automatic,Good,Addis Ababa,4821000.0
+Volkswagen,Touareg,2018,206329,1.8,Petrol,Manual,Excellent,Shashamane,1967000.0
+Honda,CR-V,2018,255792,1.0,Petrol,Manual,Good,Dessie,1561000.0
+Kia,Cerato,2014,75271,3.5,Petrol,Manual,Fair,Addis Ababa,3766000.0
+Hyundai,Santa Fe,2014,202268,1.2,Petrol,Manual,Good,Mekelle,2051000.0
+Kia,Sorento,2016,225825,1.0,Petrol,Automatic,Good,Addis Ababa,2498000.0
+Toyota,Land Cruiser,2016,256620,4.0,Petrol,Manual,Good,Hawassa,2557000.0
+Toyota,Corolla,2019,211463,1.6,Petrol,Manual,Excellent,Addis Ababa,3228000.0
+Volkswagen,Polo,2014,114560,1.5,Petrol,Automatic,Good,Dessie,2991000.0
+Nissan,Navara,2019,85269,1.8,Petrol,Manual,Good,Addis Ababa,4058000.0
+Ford,Explorer,2022,220686,1.6,Petrol,Automatic,Good,Addis Ababa,2400000.0
+Suzuki,Jimny,2013,141203,1.6,Petrol,Automatic,Fair,Mekelle,2121000.0
+Mitsubishi,ASX,2022,51644,1.8,Petrol,Manual,Poor,Jijiga,1657000.0
+Toyota,RAV4,2022,124746,3.0,Diesel,Automatic,Excellent,Jijiga,3880000.0
+Volkswagen,Passat,2016,209966,3.0,Petrol,Manual,Poor,Mekelle,1386000.0
+Suzuki,Vitara,2017,4922,3.0,Petrol,Manual,Good,Bahir Dar,3039000.0
+Toyota,Corolla,2019,133558,1.5,Petrol,Automatic,Poor,Addis Ababa,2176000.0
+Hyundai,Santa Fe,2020,48380,3.0,Diesel,Automatic,Good,Dire Dawa,4485000.0
+Ford,Explorer,2019,91549,3.0,Petrol,Manual,Excellent,Hawassa,3648000.0
+Honda,Civic,2013,146320,1.4,Petrol,Automatic,Excellent,Addis Ababa,5442000.0
+Suzuki,Jimny,2013,290458,2.5,Petrol,Automatic,Fair,Addis Ababa,2288000.0
+Kia,Rio,2022,219516,3.0,Petrol,Manual,Fair,Jimma,1512000.0
+Mitsubishi,ASX,2019,56176,3.5,Petrol,Manual,Fair,Addis Ababa,3992000.0
+Kia,Sportage,2010,141463,4.0,Diesel,Automatic,Good,Jijiga,3090000.0
+Kia,Rio,2014,203754,1.0,Petrol,Manual,Poor,Hawassa,1118000.0
+Mitsubishi,Pajero,2022,297789,2.0,Petrol,Manual,Good,Hawassa,1430000.0
+Volkswagen,Passat,2015,97367,3.0,Petrol,Manual,Fair,Addis Ababa,3374000.0
+Volkswagen,Touareg,2016,12120,2.5,Petrol,Manual,Poor,Addis Ababa,2771000.0
+Honda,HR-V,2011,191848,1.2,Diesel,Manual,Good,Addis Ababa,3407000.0
+Toyota,Camry,2016,243768,2.5,Petrol,Manual,Excellent,Addis Ababa,3272000.0
+Hyundai,Tucson,2019,69672,2.0,Petrol,Automatic,Excellent,Addis Ababa,5369000.0
+Hyundai,Accent,2010,134693,1.5,Diesel,Automatic,Fair,Hawassa,2598000.0
+Kia,Sportage,2017,28067,1.4,Petrol,Manual,Good,Hawassa,3049000.0
+Nissan,Altima,2014,210494,1.5,Petrol,Manual,Good,Addis Ababa,3036000.0
+Volkswagen,Tiguan,2013,94488,4.0,Diesel,Manual,Poor,Dire Dawa,2642000.0
+Nissan,Sunny,2011,73741,1.0,Petrol,Manual,Excellent,Addis Ababa,4784000.0
+Ford,Focus,2017,32161,1.2,Petrol,Manual,Good,Dire Dawa,3545000.0
+Suzuki,Vitara,2022,34112,1.5,Petrol,Automatic,Good,Gondar,2725000.0
+Kia,Picanto,2021,132475,1.4,Petrol,Automatic,Good,Addis Ababa,2965000.0
+Volkswagen,Passat,2021,186944,1.0,Petrol,Manual,Good,Jimma,1660000.0
+Mitsubishi,Pajero,2015,44135,1.6,Diesel,Automatic,Excellent,Addis Ababa,6222000.0
+Volkswagen,Polo,2019,69103,2.0,Diesel,Manual,Excellent,Bahir Dar,3445000.0
+Suzuki,Ertiga,2013,145800,2.0,Petrol,Manual,Poor,Addis Ababa,1998000.0
+Ford,Focus,2019,153817,1.0,Petrol,Manual,Good,Shashamane,1728000.0
+Ford,Explorer,2020,145720,3.0,Diesel,Automatic,Fair,Bahir Dar,2482000.0
+Kia,Sorento,2018,126839,1.8,Petrol,Manual,Good,Bahir Dar,2246000.0
+Suzuki,Vitara,2023,57450,1.8,Petrol,Manual,Fair,Dire Dawa,2322000.0
+Mitsubishi,Outlander,2018,264159,4.0,Petrol,Manual,Fair,Addis Ababa,2769000.0
+Hyundai,Elantra,2014,288889,1.4,Petrol,Automatic,Good,Dire Dawa,1933000.0
+Toyota,Land Cruiser,2021,235068,4.0,Diesel,Manual,Poor,Hawassa,1599000.0
+Toyota,RAV4,2019,68122,3.0,Diesel,Automatic,Fair,Jijiga,2633000.0
+Suzuki,Jimny,2017,177265,1.4,Petrol,Manual,Good,Addis Ababa,2803000.0
+Suzuki,Jimny,2013,77271,1.2,Petrol,Manual,Good,Addis Ababa,3655000.0
+Suzuki,Swift,2010,99290,3.0,Diesel,Manual,Good,Shashamane,2794000.0
+Volkswagen,Polo,2013,79472,2.5,Petrol,Manual,Good,Addis Ababa,4503000.0
+Volkswagen,Tiguan,2015,114614,3.5,Diesel,Automatic,Fair,Addis Ababa,4161000.0
+Ford,Focus,2014,275429,4.0,Petrol,Manual,Excellent,Addis Ababa,3826000.0
+Nissan,Navara,2019,204986,1.0,Petrol,Manual,Fair,Dire Dawa,1480000.0
+Honda,Civic,2015,151756,1.8,Diesel,Manual,Excellent,Addis Ababa,4790000.0
+Suzuki,Vitara,2013,559,3.5,Diesel,Manual,Excellent,Gondar,4752000.0
+Honda,Civic,2019,97243,1.0,Petrol,Automatic,Fair,Shashamane,2303000.0
+Ford,Ranger,2021,185221,3.0,Petrol,Automatic,Good,Jijiga,2406000.0
+Nissan,Patrol,2018,34743,1.0,Petrol,Manual,Fair,Addis Ababa,3391000.0
+Hyundai,Elantra,2018,163377,1.5,Petrol,Manual,Good,Dessie,1853000.0
+Kia,Picanto,2015,64591,1.2,Petrol,Automatic,Good,Mekelle,3168000.0
+Hyundai,Elantra,2015,36382,4.0,Petrol,Manual,Good,Addis Ababa,4629000.0
+Suzuki,Vitara,2016,289754,1.5,Petrol,Manual,Poor,Addis Ababa,1092000.0
+Toyota,Camry,2020,263653,1.8,Petrol,Automatic,Good,Hawassa,1770000.0
+Suzuki,Vitara,2018,282745,1.0,Diesel,Manual,Fair,Bahir Dar,1012000.0
+Kia,Rio,2014,139152,2.5,Petrol,Manual,Good,Addis Ababa,3963000.0
+Nissan,Patrol,2021,38314,3.5,Petrol,Manual,Excellent,Addis Ababa,5361000.0
+Mitsubishi,Pajero,2012,39477,2.5,Diesel,Automatic,Good,Hawassa,4300000.0
+Toyota,RAV4,2016,48926,1.6,Petrol,Manual,Fair,Bahir Dar,2425000.0
+Nissan,Sunny,2021,86038,1.8,Petrol,Manual,Good,Bahir Dar,2856000.0
+Mitsubishi,Pajero,2010,183206,3.5,Petrol,Manual,Good,Addis Ababa,4494000.0
+Kia,Rio,2022,33545,2.5,Petrol,Manual,Good,Addis Ababa,4108000.0
+Toyota,Land Cruiser,2012,240201,3.5,Petrol,Manual,Good,Addis Ababa,3433000.0
+Toyota,Hilux,2012,57124,1.4,Petrol,Manual,Excellent,Hawassa,3792000.0
+Nissan,Navara,2010,262037,1.4,Diesel,Automatic,Excellent,Jimma,2527000.0
+Volkswagen,Polo,2012,4695,4.0,Diesel,Automatic,Good,Dire Dawa,5205000.0
+Hyundai,Tucson,2015,40077,1.0,Petrol,Automatic,Good,Hawassa,3174000.0
+Suzuki,Swift,2023,245385,2.5,Petrol,Automatic,Good,Addis Ababa,2250000.0
+Hyundai,Creta,2022,117729,1.0,Diesel,Automatic,Fair,Shashamane,1906000.0
+Mitsubishi,ASX,2011,279302,1.0,Diesel,Manual,Good,Mekelle,2098000.0
+Toyota,Corolla,2014,139045,1.2,Petrol,Automatic,Good,Jijiga,2587000.0
+Ford,Fiesta,2014,232695,3.5,Petrol,Automatic,Good,Addis Ababa,4039000.0
+Hyundai,Accent,2012,197298,2.5,Diesel,Automatic,Fair,Addis Ababa,3374000.0
+Nissan,Qashqai,2012,206271,1.6,Diesel,Manual,Good,Addis Ababa,3080000.0
+Nissan,Navara,2023,261139,3.5,Diesel,Automatic,Good,Addis Ababa,3505000.0
+Kia,Rio,2016,218961,3.5,Petrol,Automatic,Good,Addis Ababa,3755000.0
+Kia,Sorento,2017,27757,1.4,Petrol,Manual,Good,Addis Ababa,3884000.0
+Ford,Ranger,2015,282081,1.4,Diesel,Automatic,Fair,Addis Ababa,2134000.0
+Kia,Rio,2021,137852,4.0,Diesel,Automatic,Good,Addis Ababa,4015000.0
+Volkswagen,Tiguan,2010,12076,2.5,Petrol,Automatic,Good,Dire Dawa,5243000.0
+Suzuki,Jimny,2011,103088,1.2,Diesel,Automatic,Good,Addis Ababa,4296000.0
+Mitsubishi,Outlander,2011,115377,1.6,Petrol,Automatic,Fair,Jimma,2639000.0
+Honda,Civic,2016,199092,3.0,Diesel,Manual,Excellent,Hawassa,3357000.0
+Suzuki,Jimny,2018,158988,2.5,Petrol,Manual,Fair,Addis Ababa,2549000.0
+Ford,Fiesta,2018,20968,1.2,Diesel,Automatic,Good,Hawassa,3567000.0
+Hyundai,Creta,2023,101398,2.0,Petrol,Automatic,Excellent,Addis Ababa,4284000.0
+Volkswagen,Polo,2016,15588,1.8,Petrol,Manual,Good,Addis Ababa,4637000.0
+Ford,Explorer,2014,14677,4.0,Diesel,Automatic,Fair,Gondar,3797000.0
+Volkswagen,Tiguan,2023,135174,2.0,Petrol,Automatic,Good,Addis Ababa,3324000.0
+Suzuki,Vitara,2019,10532,2.5,Petrol,Manual,Good,Gondar,3383000.0
+Toyota,Hilux,2012,183011,1.4,Petrol,Automatic,Good,Addis Ababa,3472000.0
+Honda,Civic,2022,7032,1.4,Diesel,Manual,Excellent,Dire Dawa,5149000.0
+Kia,Sportage,2013,41476,1.6,Petrol,Manual,Good,Dessie,2835000.0
+Honda,HR-V,2023,110290,3.0,Petrol,Manual,Good,Dire Dawa,3140000.0
+Suzuki,Jimny,2015,285913,1.2,Petrol,Automatic,Good,Shashamane,1240000.0
+Honda,City,2011,242735,2.0,Petrol,Automatic,Good,Mekelle,2596000.0
+Ford,Ranger,2019,72577,1.8,Petrol,Manual,Fair,Mekelle,2198000.0
+Suzuki,Vitara,2017,51999,1.2,Petrol,Manual,Fair,Addis Ababa,2921000.0
+Volkswagen,Passat,2018,201891,3.0,Diesel,Manual,Good,Bahir Dar,2783000.0
+Nissan,Patrol,2013,33359,2.5,Petrol,Automatic,Fair,Shashamane,2784000.0
+Honda,Accord,2018,123182,2.0,Petrol,Automatic,Good,Addis Ababa,4161000.0
+Mitsubishi,L200,2012,283748,2.0,Diesel,Manual,Poor,Hawassa,1269000.0
+Ford,Focus,2023,103509,1.6,Petrol,Manual,Good,Dire Dawa,2785000.0
+Kia,Sportage,2012,187163,1.8,Diesel,Automatic,Excellent,Addis Ababa,4783000.0
+Suzuki,Swift,2019,133964,1.6,Petrol,Automatic,Fair,Addis Ababa,2356000.0
+Volkswagen,Golf,2012,5947,1.2,Petrol,Manual,Good,Addis Ababa,5080000.0
+Nissan,Sunny,2011,245318,3.5,Petrol,Automatic,Poor,Addis Ababa,2316000.0
+Kia,Sportage,2013,58481,1.5,Petrol,Manual,Good,Addis Ababa,4371000.0
+Toyota,RAV4,2023,69224,1.4,Petrol,Manual,Good,Jimma,2540000.0
+Hyundai,Santa Fe,2016,290604,1.5,Petrol,Automatic,Good,Jimma,1545000.0
+Suzuki,Vitara,2019,1391,2.0,Petrol,Manual,Excellent,Addis Ababa,4652000.0
+Ford,Fiesta,2018,66267,3.5,Petrol,Automatic,Good,Hawassa,4109000.0
+Mitsubishi,Pajero,2017,86928,1.2,Diesel,Manual,Good,Addis Ababa,3957000.0
+Honda,CR-V,2020,265232,2.5,Diesel,Manual,Fair,Addis Ababa,2203000.0
+Suzuki,Swift,2018,29430,1.4,Petrol,Manual,Fair,Bahir Dar,2179000.0
+Suzuki,Ertiga,2012,139596,1.0,Diesel,Manual,Fair,Addis Ababa,2633000.0
+Ford,Focus,2012,164486,1.0,Petrol,Automatic,Good,Dire Dawa,3093000.0
+Honda,Civic,2016,153995,1.8,Petrol,Automatic,Good,Jimma,3012000.0
+Ford,Ranger,2013,103565,1.5,Diesel,Manual,Good,Addis Ababa,3797000.0
+Honda,CR-V,2015,60520,3.0,Petrol,Manual,Excellent,Hawassa,4974000.0
+Mitsubishi,Outlander,2022,116481,1.5,Petrol,Manual,Good,Dessie,2398000.0
+Nissan,Altima,2016,180701,4.0,Petrol,Automatic,Good,Addis Ababa,4334000.0
+Suzuki,Ciaz,2023,19996,3.5,Diesel,Manual,Excellent,Addis Ababa,4911000.0
+Mitsubishi,Mirage,2010,182088,1.6,Petrol,Manual,Fair,Hawassa,2280000.0
+Ford,Fiesta,2019,72894,1.4,Petrol,Automatic,Excellent,Bahir Dar,3867000.0
+Nissan,Patrol,2018,252097,1.2,Petrol,Manual,Good,Bahir Dar,1545000.0
+Nissan,Patrol,2020,219356,1.0,Diesel,Manual,Good,Gondar,1649000.0
+Ford,Focus,2011,225784,1.5,Diesel,Manual,Good,Dire Dawa,2545000.0
+Honda,CR-V,2021,207892,3.5,Petrol,Automatic,Fair,Dire Dawa,2503000.0
+Nissan,Qashqai,2013,292988,2.5,Diesel,Manual,Good,Addis Ababa,2958000.0
+Volkswagen,Touareg,2023,82001,2.5,Diesel,Manual,Poor,Shashamane,1508000.0
+Nissan,Patrol,2012,252411,1.0,Petrol,Automatic,Excellent,Jijiga,2004000.0
+Volkswagen,Tiguan,2018,263199,1.0,Petrol,Manual,Good,Addis Ababa,1969000.0
+Kia,Cerato,2013,196221,4.0,Diesel,Manual,Excellent,Addis Ababa,5215000.0
+Kia,Sorento,2016,181601,4.0,Petrol,Automatic,Good,Jimma,2727000.0
+Nissan,Altima,2019,114360,2.0,Petrol,Automatic,Fair,Jijiga,2040000.0
+Hyundai,Tucson,2016,275550,1.8,Petrol,Automatic,Fair,Dire Dawa,1703000.0
+Honda,CR-V,2020,207836,1.4,Petrol,Manual,Good,Hawassa,2121000.0
+Volkswagen,Tiguan,2013,45510,3.5,Petrol,Manual,Fair,Dessie,2870000.0
+Honda,Accord,2019,139728,1.8,Petrol,Automatic,Good,Jimma,2804000.0
+Nissan,Qashqai,2014,80522,2.0,Petrol,Manual,Excellent,Addis Ababa,5453000.0
+Kia,Rio,2011,221576,1.2,Petrol,Manual,Fair,Addis Ababa,2034000.0
+Volkswagen,Touareg,2015,161929,3.5,Petrol,Manual,Excellent,Mekelle,3833000.0
+Honda,Accord,2017,29882,3.0,Petrol,Automatic,Excellent,Jijiga,4161000.0
+Hyundai,Accent,2012,242721,1.5,Petrol,Automatic,Good,Dire Dawa,2451000.0
+Toyota,Corolla,2010,279773,2.0,Petrol,Automatic,Excellent,Shashamane,2567000.0
+Nissan,Patrol,2017,208502,3.0,Petrol,Manual,Fair,Addis Ababa,2368000.0
+Mitsubishi,Pajero,2020,87122,1.6,Petrol,Automatic,Good,Addis Ababa,4009000.0
+Honda,Civic,2011,204580,1.2,Petrol,Manual,Good,Bahir Dar,2246000.0
+Ford,Focus,2015,148346,1.4,Diesel,Manual,Good,Dessie,2407000.0
+Toyota,Corolla,2011,264038,3.5,Diesel,Automatic,Poor,Jijiga,1726000.0
+Kia,Sorento,2012,56697,1.6,Diesel,Automatic,Excellent,Addis Ababa,6235000.0
+Toyota,Vitz,2012,197865,4.0,Petrol,Manual,Good,Addis Ababa,4222000.0
+Volkswagen,Touareg,2022,68447,1.6,Diesel,Automatic,Good,Addis Ababa,4443000.0
+Nissan,Patrol,2022,62781,1.8,Petrol,Manual,Good,Addis Ababa,3634000.0
+Mitsubishi,ASX,2021,214801,3.5,Petrol,Manual,Fair,Addis Ababa,2844000.0
+Volkswagen,Touareg,2017,31357,4.0,Diesel,Manual,Fair,Addis Ababa,4551000.0
+Kia,Picanto,2018,292021,3.5,Petrol,Manual,Good,Mekelle,1995000.0
+Hyundai,Tucson,2018,143084,1.0,Petrol,Manual,Excellent,Gondar,2598000.0
+Hyundai,Elantra,2022,58105,3.5,Petrol,Manual,Poor,Bahir Dar,1700000.0
+Suzuki,Ciaz,2022,39051,3.5,Petrol,Automatic,Excellent,Jimma,4004000.0
+Volkswagen,Touareg,2021,113920,1.8,Petrol,Manual,Good,Mekelle,2540000.0
+Nissan,Patrol,2022,102201,1.2,Diesel,Automatic,Good,Addis Ababa,3544000.0
+Kia,Sportage,2023,128279,2.5,Petrol,Automatic,Good,Bahir Dar,2714000.0
+Suzuki,Ertiga,2017,141294,1.8,Petrol,Manual,Good,Addis Ababa,2893000.0
+Ford,Focus,2010,211284,3.0,Petrol,Manual,Excellent,Addis Ababa,3979000.0
+Toyota,RAV4,2021,158279,2.0,Petrol,Manual,Poor,Jimma,1301000.0
+Toyota,Land Cruiser,2015,19346,4.0,Diesel,Manual,Good,Shashamane,4218000.0
+Kia,Picanto,2014,240515,1.2,Petrol,Automatic,Fair,Dire Dawa,1652000.0
+Kia,Sportage,2011,208994,1.2,Petrol,Manual,Good,Mekelle,2084000.0
+Nissan,Qashqai,2022,276850,2.0,Diesel,Manual,Good,Shashamane,1341000.0
+Volkswagen,Passat,2012,297197,2.0,Diesel,Automatic,Fair,Addis Ababa,2212000.0
+Kia,Rio,2022,208574,1.6,Petrol,Automatic,Good,Mekelle,1971000.0
+Kia,Picanto,2014,287249,2.0,Petrol,Manual,Good,Shashamane,1510000.0
+Kia,Cerato,2017,19199,4.0,Diesel,Manual,Good,Addis Ababa,5067000.0
+Honda,Accord,2019,274915,2.5,Petrol,Automatic,Good,Addis Ababa,2764000.0
+Suzuki,Swift,2017,43039,2.5,Petrol,Manual,Good,Gondar,3091000.0
+Suzuki,Ciaz,2018,227561,1.0,Petrol,Automatic,Excellent,Dessie,1999000.0
+Ford,Ranger,2012,81462,3.0,Diesel,Automatic,Excellent,Jimma,4221000.0
+Mitsubishi,Mirage,2017,233229,4.0,Diesel,Manual,Good,Hawassa,3240000.0
+Mitsubishi,Pajero,2021,161171,2.5,Diesel,Automatic,Good,Dessie,2605000.0
+Honda,City,2022,248827,3.0,Petrol,Manual,Excellent,Addis Ababa,3477000.0
+Volkswagen,Polo,2021,2419,2.5,Diesel,Automatic,Fair,Addis Ababa,4100000.0
+Ford,Everest,2010,239040,3.0,Diesel,Manual,Good,Shashamane,2495000.0
+Honda,City,2010,235067,1.8,Diesel,Automatic,Fair,Dire Dawa,2898000.0
+Mitsubishi,Mirage,2021,22063,3.0,Petrol,Manual,Good,Addis Ababa,4856000.0
+Mitsubishi,Mirage,2014,62085,2.0,Petrol,Manual,Good,Dessie,3268000.0
+Ford,Ranger,2016,254606,1.6,Petrol,Manual,Good,Addis Ababa,2148000.0
+Kia,Picanto,2013,272459,1.0,Petrol,Automatic,Fair,Bahir Dar,1365000.0
+Honda,HR-V,2023,23446,4.0,Petrol,Manual,Good,Bahir Dar,3586000.0
+Kia,Rio,2016,78004,3.0,Diesel,Manual,Good,Jijiga,3195000.0
+Volkswagen,Passat,2018,296437,1.5,Petrol,Manual,Poor,Addis Ababa,1007000.0
+Suzuki,Swift,2013,291409,1.4,Petrol,Manual,Excellent,Dessie,1453000.0
+Nissan,Sunny,2018,67396,1.4,Diesel,Manual,Good,Jijiga,2779000.0
+Suzuki,Swift,2018,54645,1.0,Petrol,Manual,Fair,Jimma,1742000.0
+Volkswagen,Tiguan,2018,4791,3.0,Petrol,Manual,Good,Dire Dawa,4297000.0
+Hyundai,Accent,2019,219162,1.6,Petrol,Automatic,Good,Shashamane,1807000.0
+Nissan,Qashqai,2018,129851,3.5,Petrol,Automatic,Good,Addis Ababa,4066000.0
+Hyundai,Elantra,2012,80722,3.5,Petrol,Automatic,Good,Addis Ababa,5002000.0
+Kia,Picanto,2018,255416,1.0,Petrol,Manual,Excellent,Gondar,1502000.0
+Hyundai,Santa Fe,2021,160811,1.2,Petrol,Manual,Good,Addis Ababa,2346000.0
+Nissan,Navara,2012,84242,4.0,Diesel,Automatic,Poor,Addis Ababa,3243000.0
+Mitsubishi,L200,2023,44498,3.5,Petrol,Manual,Good,Addis Ababa,4559000.0
+Hyundai,Accent,2010,146075,1.4,Petrol,Manual,Fair,Addis Ababa,2810000.0
+Honda,CR-V,2021,109525,2.0,Petrol,Manual,Good,Bahir Dar,2623000.0
+Honda,Civic,2019,215494,2.5,Petrol,Manual,Poor,Jimma,1236000.0
+Volkswagen,Golf,2015,163947,1.6,Diesel,Automatic,Good,Addis Ababa,3979000.0
+Nissan,Patrol,2014,196322,3.5,Diesel,Manual,Excellent,Addis Ababa,5204000.0
+Kia,Sportage,2017,17300,1.2,Petrol,Manual,Fair,Gondar,2307000.0
+Kia,Sorento,2021,274444,4.0,Diesel,Manual,Good,Addis Ababa,3165000.0
+Nissan,Sunny,2020,238292,1.4,Petrol,Manual,Excellent,Mekelle,1931000.0
+Kia,Cerato,2012,45380,1.4,Diesel,Automatic,Fair,Addis Ababa,4081000.0
+Honda,CR-V,2012,112035,1.8,Petrol,Manual,Good,Addis Ababa,4473000.0
+Volkswagen,Passat,2019,210154,1.8,Petrol,Manual,Good,Mekelle,2145000.0
+Mitsubishi,Outlander,2015,277845,2.0,Diesel,Manual,Excellent,Addis Ababa,3433000.0
+Kia,Cerato,2019,180076,1.4,Petrol,Manual,Excellent,Addis Ababa,2835000.0
+Suzuki,Swift,2015,271615,1.5,Petrol,Manual,Good,Dire Dawa,1547000.0
+Hyundai,Accent,2017,20229,2.0,Diesel,Automatic,Fair,Dire Dawa,3537000.0
+Ford,Explorer,2021,290604,2.0,Petrol,Automatic,Good,Bahir Dar,1676000.0
+Suzuki,Ertiga,2016,115871,1.4,Petrol,Automatic,Good,Shashamane,2393000.0
+Honda,CR-V,2020,193823,1.8,Diesel,Manual,Excellent,Bahir Dar,2539000.0
+Nissan,Qashqai,2016,299967,2.0,Petrol,Automatic,Fair,Addis Ababa,1887000.0
+Kia,Picanto,2018,109249,1.5,Diesel,Automatic,Good,Dire Dawa,3021000.0
+Suzuki,Swift,2015,271372,2.0,Petrol,Automatic,Good,Shashamane,1622000.0
+Volkswagen,Tiguan,2019,201447,1.8,Diesel,Automatic,Fair,Addis Ababa,2647000.0
+Mitsubishi,L200,2012,197118,1.2,Petrol,Automatic,Excellent,Addis Ababa,4057000.0
+Toyota,Camry,2019,30552,1.0,Diesel,Manual,Good,Addis Ababa,3974000.0
+Volkswagen,Passat,2017,92479,1.5,Petrol,Manual,Fair,Addis Ababa,2988000.0
+Volkswagen,Golf,2016,18452,2.0,Petrol,Manual,Good,Addis Ababa,4484000.0
+Ford,Fiesta,2018,177125,3.5,Petrol,Manual,Excellent,Dessie,2736000.0
+Toyota,Corolla,2022,249072,1.4,Petrol,Automatic,Fair,Bahir Dar,1388000.0
+Toyota,Vitz,2016,144013,1.8,Diesel,Manual,Excellent,Dire Dawa,4068000.0
+Honda,CR-V,2023,113415,2.5,Petrol,Manual,Good,Addis Ababa,4080000.0
+Honda,City,2016,140466,1.8,Diesel,Automatic,Good,Addis Ababa,4399000.0
+Mitsubishi,L200,2016,156837,1.6,Diesel,Manual,Good,Addis Ababa,3509000.0
+Honda,HR-V,2020,108138,3.5,Diesel,Automatic,Fair,Mekelle,3043000.0
+Honda,Accord,2016,167644,1.0,Petrol,Manual,Excellent,Bahir Dar,2809000.0
+Mitsubishi,ASX,2022,57560,2.5,Petrol,Manual,Excellent,Bahir Dar,3627000.0
+Nissan,Qashqai,2010,170914,1.0,Petrol,Automatic,Good,Hawassa,2568000.0
+Suzuki,Ciaz,2022,221968,2.5,Petrol,Automatic,Poor,Mekelle,1293000.0
+Volkswagen,Polo,2015,121327,1.0,Petrol,Manual,Excellent,Gondar,3172000.0
+Toyota,Corolla,2012,130016,1.0,Petrol,Manual,Excellent,Dessie,2732000.0
+Mitsubishi,L200,2012,280027,2.0,Petrol,Manual,Fair,Mekelle,1713000.0
+Mitsubishi,Mirage,2016,66483,3.5,Petrol,Manual,Excellent,Mekelle,4529000.0
+Honda,Civic,2015,908,3.5,Diesel,Manual,Good,Dire Dawa,5217000.0
+Volkswagen,Tiguan,2015,46105,1.6,Petrol,Automatic,Good,Dessie,3265000.0
+Nissan,Sunny,2014,73277,2.0,Petrol,Automatic,Fair,Gondar,2851000.0
+Ford,Explorer,2015,99468,4.0,Petrol,Automatic,Fair,Dire Dawa,3511000.0
+Ford,Explorer,2021,157048,2.0,Diesel,Automatic,Fair,Dire Dawa,2614000.0
+Volkswagen,Touareg,2015,240644,1.4,Petrol,Manual,Excellent,Dire Dawa,2546000.0
+Suzuki,Swift,2013,290042,2.0,Petrol,Automatic,Good,Addis Ababa,2303000.0
+Mitsubishi,L200,2017,246160,1.0,Petrol,Manual,Good,Bahir Dar,1672000.0
+Hyundai,Tucson,2020,296751,2.5,Petrol,Automatic,Poor,Jimma,1031000.0
+Toyota,Camry,2010,244901,4.0,Petrol,Automatic,Fair,Shashamane,2177000.0
+Suzuki,Ertiga,2016,205229,1.5,Petrol,Manual,Fair,Dire Dawa,1754000.0
+Nissan,Altima,2019,35577,3.5,Diesel,Manual,Fair,Dire Dawa,3376000.0
+Volkswagen,Touareg,2022,123649,1.2,Diesel,Manual,Good,Dessie,2269000.0
+Suzuki,Swift,2010,258852,1.2,Diesel,Automatic,Fair,Addis Ababa,2518000.0
+Toyota,Hilux,2020,112099,2.0,Petrol,Manual,Fair,Hawassa,2292000.0
+Suzuki,Vitara,2012,69767,1.4,Petrol,Manual,Excellent,Bahir Dar,3442000.0
+Ford,Focus,2022,226884,3.0,Diesel,Automatic,Poor,Addis Ababa,2214000.0
+Volkswagen,Tiguan,2017,36491,1.5,Petrol,Manual,Good,Jijiga,2524000.0
+Ford,Focus,2010,150004,1.2,Diesel,Automatic,Good,Addis Ababa,4223000.0
+Toyota,Camry,2012,127922,4.0,Petrol,Manual,Poor,Jimma,1895000.0
+Hyundai,Accent,2010,10956,2.5,Diesel,Manual,Good,Mekelle,4035000.0
+Volkswagen,Golf,2019,113922,1.4,Diesel,Manual,Excellent,Dessie,2756000.0
+Kia,Rio,2021,66202,1.6,Petrol,Manual,Fair,Mekelle,1996000.0
+Nissan,Altima,2022,191012,1.6,Petrol,Automatic,Good,Gondar,2260000.0
+Hyundai,Santa Fe,2013,15909,1.4,Diesel,Manual,Good,Dessie,3166000.0
+Ford,Ranger,2012,231946,1.6,Diesel,Manual,Good,Bahir Dar,2343000.0
+Mitsubishi,Mirage,2017,264323,1.5,Petrol,Manual,Poor,Jijiga,865000.0
+Suzuki,Swift,2019,4131,1.5,Diesel,Manual,Good,Mekelle,3235000.0
+Nissan,Sunny,2014,135669,3.0,Petrol,Manual,Good,Addis Ababa,3702000.0
+Toyota,Camry,2020,166471,2.5,Diesel,Manual,Good,Gondar,2477000.0
+Kia,Picanto,2015,13919,4.0,Petrol,Automatic,Good,Dire Dawa,5067000.0
+Ford,Focus,2022,205338,1.5,Petrol,Automatic,Good,Dire Dawa,2143000.0
+Toyota,RAV4,2012,71942,1.2,Petrol,Automatic,Good,Gondar,3388000.0
+Volkswagen,Touareg,2014,221404,1.6,Petrol,Automatic,Good,Bahir Dar,2475000.0
+Volkswagen,Tiguan,2019,256687,4.0,Petrol,Automatic,Good,Addis Ababa,3401000.0
+Ford,Ranger,2019,173620,3.5,Petrol,Manual,Excellent,Gondar,2966000.0
+Mitsubishi,Outlander,2018,256805,1.6,Petrol,Manual,Good,Mekelle,1830000.0
+Mitsubishi,L200,2017,130251,2.5,Petrol,Manual,Good,Shashamane,2328000.0
+Toyota,Hilux,2020,73414,3.5,Petrol,Automatic,Fair,Bahir Dar,2881000.0
+Suzuki,Ciaz,2023,239190,3.0,Diesel,Manual,Excellent,Addis Ababa,3022000.0
+Ford,Focus,2019,249602,4.0,Diesel,Manual,Good,Addis Ababa,3119000.0
+Toyota,Camry,2013,128344,1.8,Petrol,Automatic,Excellent,Dire Dawa,4028000.0
+Hyundai,Santa Fe,2023,157029,1.8,Petrol,Automatic,Good,Hawassa,2297000.0
+Volkswagen,Touareg,2021,21050,1.6,Diesel,Manual,Fair,Jimma,2261000.0
+Volkswagen,Golf,2020,31440,1.8,Diesel,Manual,Excellent,Gondar,3612000.0
+Nissan,Altima,2022,61742,3.0,Petrol,Manual,Excellent,Dessie,3774000.0
+Honda,Accord,2017,255931,3.5,Petrol,Automatic,Good,Addis Ababa,3865000.0
+Suzuki,Ertiga,2010,295043,1.5,Petrol,Manual,Fair,Gondar,1162000.0
+Mitsubishi,Mirage,2017,120623,1.0,Petrol,Automatic,Fair,Shashamane,2130000.0
+Volkswagen,Polo,2022,201081,1.4,Petrol,Automatic,Fair,Jijiga,1448000.0
+Toyota,RAV4,2016,185639,1.5,Petrol,Manual,Good,Addis Ababa,3110000.0
+Suzuki,Swift,2016,251749,1.2,Petrol,Manual,Good,Addis Ababa,2129000.0
+Toyota,Camry,2023,226597,2.0,Petrol,Manual,Good,Addis Ababa,2559000.0
+Nissan,Sunny,2010,225226,1.5,Petrol,Automatic,Good,Addis Ababa,3223000.0
+Mitsubishi,Outlander,2015,166964,3.5,Petrol,Automatic,Excellent,Shashamane,3897000.0
+Mitsubishi,L200,2023,152755,1.4,Petrol,Manual,Good,Bahir Dar,2081000.0
+Hyundai,Creta,2012,255139,2.0,Petrol,Manual,Good,Addis Ababa,2415000.0
+Honda,CR-V,2019,235994,1.2,Petrol,Automatic,Good,Hawassa,2017000.0
+Suzuki,Vitara,2014,37177,1.5,Petrol,Automatic,Good,Addis Ababa,4187000.0
+Toyota,Vitz,2019,1379,2.5,Petrol,Manual,Fair,Addis Ababa,3759000.0
+Honda,CR-V,2011,101584,3.5,Petrol,Automatic,Good,Addis Ababa,5160000.0
+Nissan,Patrol,2015,91707,2.5,Petrol,Manual,Fair,Bahir Dar,2438000.0
+Honda,CR-V,2010,44397,3.5,Petrol,Manual,Excellent,Jijiga,4657000.0
+Ford,Everest,2015,52284,3.0,Diesel,Automatic,Good,Addis Ababa,5721000.0
+Toyota,Camry,2017,194292,2.0,Petrol,Automatic,Fair,Bahir Dar,2232000.0
+Volkswagen,Passat,2014,297565,1.4,Petrol,Automatic,Good,Addis Ababa,2415000.0
+Honda,Civic,2020,81219,2.5,Petrol,Automatic,Excellent,Bahir Dar,4027000.0
+Hyundai,Creta,2012,194469,3.5,Petrol,Manual,Good,Mekelle,2752000.0
+Mitsubishi,L200,2014,202615,1.4,Petrol,Manual,Good,Addis Ababa,2759000.0
+Suzuki,Vitara,2019,97204,2.0,Petrol,Automatic,Good,Addis Ababa,3531000.0
+Volkswagen,Golf,2023,2473,4.0,Petrol,Manual,Good,Mekelle,4066000.0
+Honda,City,2013,50551,1.2,Diesel,Manual,Good,Addis Ababa,4901000.0
+Toyota,Land Cruiser,2018,50061,1.5,Petrol,Automatic,Good,Dire Dawa,3702000.0
+Toyota,Vitz,2017,215280,1.4,Petrol,Manual,Fair,Dire Dawa,1795000.0
+Ford,Fiesta,2013,18226,4.0,Petrol,Manual,Excellent,Mekelle,5381000.0
+Honda,HR-V,2010,67593,2.5,Petrol,Manual,Fair,Addis Ababa,3956000.0
+Nissan,Qashqai,2015,37170,1.5,Petrol,Automatic,Fair,Addis Ababa,3784000.0
+Suzuki,Ciaz,2019,116475,2.5,Petrol,Manual,Excellent,Dire Dawa,3257000.0
+Suzuki,Jimny,2011,99919,2.0,Petrol,Automatic,Good,Gondar,3008000.0
+Volkswagen,Touareg,2019,168767,1.8,Petrol,Automatic,Poor,Jimma,1439000.0
+Nissan,Navara,2019,151083,1.4,Petrol,Manual,Good,Shashamane,1813000.0
+Volkswagen,Touareg,2018,197494,3.0,Diesel,Automatic,Fair,Addis Ababa,3233000.0
+Honda,City,2013,16738,2.5,Diesel,Manual,Excellent,Dire Dawa,6249000.0
+Nissan,Altima,2014,190330,1.5,Petrol,Manual,Good,Shashamane,1963000.0
+Kia,Sportage,2013,71028,4.0,Petrol,Manual,Excellent,Gondar,4378000.0
+Volkswagen,Passat,2015,235835,1.0,Diesel,Manual,Excellent,Addis Ababa,3246000.0
+Ford,Fiesta,2011,130509,3.0,Petrol,Automatic,Fair,Hawassa,3208000.0
+Volkswagen,Passat,2017,113805,1.2,Petrol,Automatic,Poor,Bahir Dar,1678000.0
+Hyundai,Santa Fe,2013,125801,1.5,Petrol,Automatic,Fair,Dire Dawa,2864000.0
+Kia,Rio,2011,173497,3.0,Diesel,Automatic,Good,Jijiga,2690000.0
+Honda,City,2013,246509,1.0,Diesel,Manual,Excellent,Shashamane,2365000.0
+Kia,Sorento,2014,265790,1.0,Diesel,Manual,Good,Addis Ababa,2041000.0
+Volkswagen,Polo,2014,266891,2.0,Diesel,Automatic,Fair,Dire Dawa,2074000.0
+Mitsubishi,Mirage,2014,165368,1.0,Petrol,Automatic,Poor,Gondar,1611000.0
+Suzuki,Ciaz,2022,100647,4.0,Petrol,Manual,Good,Addis Ababa,3941000.0
+Mitsubishi,Pajero,2021,227257,4.0,Diesel,Manual,Good,Mekelle,2713000.0
+Suzuki,Jimny,2022,203225,1.5,Petrol,Manual,Good,Addis Ababa,2299000.0
+Nissan,Altima,2022,148188,3.0,Petrol,Automatic,Fair,Dire Dawa,2585000.0
+Suzuki,Vitara,2018,110623,1.8,Diesel,Automatic,Good,Mekelle,2871000.0
+Mitsubishi,Pajero,2015,248505,1.2,Petrol,Automatic,Good,Jijiga,1755000.0
+Suzuki,Swift,2017,105312,3.0,Petrol,Manual,Good,Shashamane,2626000.0
+Kia,Cerato,2010,61600,2.0,Petrol,Manual,Good,Addis Ababa,4382000.0
+Mitsubishi,Mirage,2023,278411,2.5,Diesel,Manual,Excellent,Dire Dawa,2213000.0
+Nissan,Altima,2011,254200,3.5,Petrol,Manual,Fair,Dire Dawa,2231000.0
+Mitsubishi,Mirage,2018,83251,1.4,Petrol,Manual,Good,Mekelle,2927000.0
+Suzuki,Ciaz,2011,38886,1.2,Diesel,Manual,Excellent,Shashamane,3649000.0
+Mitsubishi,Pajero,2014,235718,1.5,Petrol,Manual,Good,Hawassa,1911000.0
+Ford,Fiesta,2016,283317,2.0,Diesel,Automatic,Good,Dire Dawa,2524000.0
+Mitsubishi,Pajero,2012,256349,1.0,Petrol,Automatic,Excellent,Jimma,2553000.0
+Nissan,Sunny,2014,9404,2.5,Petrol,Automatic,Excellent,Jijiga,4485000.0
+Hyundai,Tucson,2015,296784,1.4,Diesel,Automatic,Fair,Gondar,1560000.0
+Nissan,Navara,2020,123447,1.8,Petrol,Automatic,Good,Gondar,2947000.0
+Ford,Explorer,2020,207358,3.0,Petrol,Manual,Good,Addis Ababa,3030000.0
+Nissan,Qashqai,2010,125721,1.4,Diesel,Manual,Good,Addis Ababa,4414000.0
+Toyota,Hilux,2023,123225,2.5,Petrol,Manual,Good,Addis Ababa,3645000.0
+Volkswagen,Touareg,2013,247524,1.5,Petrol,Manual,Good,Dessie,1757000.0
+Toyota,Camry,2018,118523,2.0,Petrol,Manual,Excellent,Bahir Dar,3391000.0
+Kia,Sorento,2012,49966,2.0,Diesel,Automatic,Good,Addis Ababa,5513000.0
+Mitsubishi,ASX,2011,66330,2.0,Petrol,Automatic,Good,Mekelle,4092000.0
+Honda,Civic,2011,290749,1.0,Petrol,Manual,Good,Dire Dawa,2095000.0
+Kia,Sportage,2019,215888,1.2,Diesel,Automatic,Poor,Addis Ababa,1762000.0
+Honda,HR-V,2016,263272,1.4,Petrol,Manual,Good,Addis Ababa,2435000.0
+Volkswagen,Polo,2016,36080,1.2,Diesel,Automatic,Poor,Addis Ababa,3165000.0
+Mitsubishi,Outlander,2022,214209,2.5,Petrol,Automatic,Poor,Addis Ababa,1954000.0
+Kia,Sportage,2013,284931,3.0,Petrol,Automatic,Good,Mekelle,2130000.0
+Honda,City,2021,131980,1.5,Diesel,Automatic,Good,Jimma,2754000.0
+Nissan,Qashqai,2015,86067,2.5,Diesel,Manual,Good,Addis Ababa,4905000.0
+Volkswagen,Tiguan,2013,192476,2.0,Diesel,Manual,Good,Addis Ababa,3626000.0
+Toyota,Vitz,2017,182296,1.2,Petrol,Manual,Good,Dire Dawa,2588000.0
+Nissan,Patrol,2020,243815,1.8,Diesel,Automatic,Good,Addis Ababa,2815000.0
+Ford,Fiesta,2012,47922,1.5,Petrol,Manual,Excellent,Addis Ababa,5313000.0
+Nissan,Altima,2014,116916,1.6,Diesel,Manual,Good,Mekelle,2846000.0
+Kia,Rio,2019,155759,1.6,Diesel,Automatic,Good,Gondar,2546000.0
+Kia,Sportage,2015,87342,2.5,Diesel,Automatic,Poor,Bahir Dar,2063000.0
+Kia,Sportage,2022,250481,2.0,Petrol,Manual,Fair,Jimma,1131000.0
+Nissan,Sunny,2010,9466,1.2,Petrol,Manual,Good,Addis Ababa,5117000.0
+Hyundai,Accent,2022,80978,1.2,Petrol,Manual,Good,Addis Ababa,3150000.0
+Kia,Rio,2015,192408,3.0,Petrol,Automatic,Poor,Addis Ababa,2326000.0
+Toyota,Camry,2021,247145,1.2,Diesel,Manual,Good,Mekelle,1847000.0
+Toyota,Land Cruiser,2022,240454,1.0,Diesel,Automatic,Excellent,Shashamane,2186000.0
+Hyundai,Creta,2019,42628,3.0,Diesel,Manual,Good,Jimma,3120000.0
+Mitsubishi,Pajero,2019,56132,1.8,Petrol,Automatic,Excellent,Mekelle,3826000.0
+Honda,CR-V,2014,177398,1.5,Petrol,Manual,Good,Gondar,2629000.0
+Hyundai,Santa Fe,2011,161064,1.2,Petrol,Manual,Good,Dire Dawa,2571000.0
+Toyota,Camry,2010,186807,2.5,Petrol,Manual,Good,Bahir Dar,2652000.0
+Honda,City,2010,57805,1.0,Diesel,Automatic,Excellent,Dessie,4310000.0
+Kia,Picanto,2011,117213,3.5,Petrol,Manual,Excellent,Addis Ababa,5778000.0
+Honda,HR-V,2013,298326,1.8,Diesel,Automatic,Good,Jimma,2381000.0
+Ford,Explorer,2017,69918,1.2,Petrol,Manual,Good,Gondar,2721000.0
+Volkswagen,Tiguan,2014,214117,1.8,Petrol,Manual,Good,Jijiga,2032000.0
+Mitsubishi,Outlander,2017,101536,1.0,Petrol,Manual,Good,Addis Ababa,3754000.0
+Suzuki,Ertiga,2010,5,3.0,Petrol,Manual,Good,Hawassa,3547000.0
+Kia,Sorento,2012,20875,1.2,Diesel,Automatic,Good,Jimma,3709000.0
+Hyundai,Creta,2014,162491,2.0,Diesel,Manual,Good,Mekelle,2473000.0
+Hyundai,Tucson,2018,17175,2.5,Petrol,Manual,Excellent,Addis Ababa,4994000.0
+Toyota,Vitz,2020,160094,1.2,Petrol,Manual,Good,Addis Ababa,3017000.0
+Kia,Picanto,2022,148672,1.5,Petrol,Manual,Good,Addis Ababa,2493000.0
+Kia,Rio,2015,143266,2.0,Petrol,Automatic,Good,Dessie,2783000.0
+Kia,Rio,2020,261745,1.5,Diesel,Manual,Excellent,Hawassa,1915000.0
+Nissan,Navara,2016,58282,1.5,Petrol,Automatic,Fair,Jimma,2699000.0
+Ford,Focus,2016,10712,2.5,Diesel,Manual,Excellent,Hawassa,4555000.0
+Mitsubishi,Pajero,2019,278089,1.2,Petrol,Manual,Good,Addis Ababa,1769000.0
+Suzuki,Ciaz,2018,16375,2.5,Petrol,Automatic,Good,Mekelle,3805000.0
+Ford,Ranger,2012,203570,1.8,Petrol,Manual,Excellent,Dire Dawa,3073000.0
+Hyundai,Tucson,2012,62982,2.0,Petrol,Manual,Fair,Addis Ababa,3710000.0
+Nissan,Patrol,2012,183951,1.6,Diesel,Manual,Good,Gondar,2528000.0
+Mitsubishi,Outlander,2023,96368,1.5,Petrol,Automatic,Good,Dessie,2595000.0
+Volkswagen,Touareg,2017,22838,3.0,Petrol,Manual,Good,Hawassa,3773000.0
+Ford,Ranger,2021,215963,3.5,Diesel,Manual,Poor,Addis Ababa,1864000.0
+Nissan,Navara,2012,103613,4.0,Diesel,Manual,Fair,Gondar,3315000.0
+Kia,Picanto,2015,285840,3.0,Petrol,Manual,Good,Addis Ababa,2585000.0
+Kia,Sportage,2013,88377,1.4,Petrol,Automatic,Good,Addis Ababa,4037000.0
+Kia,Rio,2023,52442,4.0,Diesel,Manual,Excellent,Jimma,3740000.0
+Nissan,Altima,2017,298169,1.8,Petrol,Automatic,Good,Mekelle,1749000.0
+Honda,CR-V,2019,52474,1.8,Petrol,Manual,Good,Dire Dawa,3833000.0
+Honda,HR-V,2010,271787,2.0,Diesel,Manual,Good,Dire Dawa,2580000.0
+Suzuki,Jimny,2021,105454,2.0,Petrol,Manual,Good,Hawassa,2417000.0
+Honda,HR-V,2023,7425,3.5,Petrol,Manual,Good,Bahir Dar,4198000.0
+Nissan,Navara,2022,1845,2.0,Petrol,Automatic,Excellent,Addis Ababa,5587000.0
+Kia,Sportage,2017,95259,1.5,Diesel,Automatic,Good,Addis Ababa,3793000.0
+Ford,Fiesta,2016,165369,1.0,Diesel,Manual,Good,Mekelle,2439000.0
+Suzuki,Ciaz,2011,59263,1.5,Diesel,Manual,Fair,Gondar,2343000.0
+Toyota,Vitz,2022,290232,3.5,Petrol,Manual,Fair,Jimma,1492000.0
+Suzuki,Jimny,2011,192122,3.5,Diesel,Manual,Good,Shashamane,2485000.0
+Ford,Explorer,2022,37869,3.5,Diesel,Automatic,Good,Gondar,3828000.0
+Mitsubishi,L200,2017,235637,3.0,Petrol,Manual,Good,Gondar,2083000.0
+Mitsubishi,Outlander,2017,148306,1.5,Petrol,Automatic,Good,Addis Ababa,3624000.0
+Ford,Ranger,2010,36719,1.8,Petrol,Manual,Fair,Addis Ababa,4192000.0
+Nissan,Patrol,2020,93709,2.0,Diesel,Manual,Excellent,Gondar,3189000.0
+Kia,Sorento,2013,13698,1.0,Petrol,Manual,Good,Jimma,2831000.0
+Hyundai,Tucson,2017,92529,1.2,Diesel,Manual,Good,Shashamane,2411000.0
+Nissan,Patrol,2010,94825,1.5,Diesel,Automatic,Good,Addis Ababa,4759000.0
+Toyota,Land Cruiser,2016,73352,1.6,Petrol,Manual,Fair,Jimma,2281000.0
+Ford,Focus,2013,79858,1.0,Petrol,Manual,Fair,Addis Ababa,3093000.0
+Ford,Focus,2015,73071,3.0,Petrol,Manual,Fair,Addis Ababa,3837000.0
+Toyota,Corolla,2023,147892,1.4,Petrol,Automatic,Excellent,Dire Dawa,3452000.0
+Toyota,Hilux,2021,182214,1.0,Petrol,Manual,Good,Hawassa,1898000.0
+Honda,City,2014,11467,1.4,Petrol,Manual,Good,Gondar,3868000.0
+Nissan,Qashqai,2012,175112,4.0,Petrol,Automatic,Good,Addis Ababa,5058000.0
+Honda,City,2018,296508,1.6,Diesel,Automatic,Excellent,Bahir Dar,2247000.0
+Suzuki,Swift,2015,89049,1.6,Diesel,Manual,Poor,Shashamane,1350000.0
+Hyundai,Accent,2015,272889,3.0,Petrol,Automatic,Fair,Mekelle,2010000.0
+Suzuki,Ertiga,2019,104417,1.5,Petrol,Automatic,Excellent,Bahir Dar,3040000.0
+Kia,Sportage,2020,194860,3.0,Petrol,Automatic,Excellent,Addis Ababa,4432000.0
+Nissan,Sunny,2016,165261,1.8,Petrol,Manual,Fair,Dire Dawa,2320000.0
+Hyundai,Creta,2023,27215,2.0,Petrol,Automatic,Poor,Gondar,1861000.0
+Suzuki,Jimny,2017,153290,1.6,Diesel,Manual,Fair,Hawassa,2078000.0
+Toyota,Land Cruiser,2018,284599,1.0,Petrol,Automatic,Excellent,Addis Ababa,2654000.0
+Ford,Explorer,2019,108049,1.0,Diesel,Automatic,Fair,Addis Ababa,3296000.0
+Hyundai,Accent,2022,104946,1.2,Petrol,Manual,Good,Mekelle,2348000.0
+Hyundai,Accent,2010,71745,3.5,Diesel,Manual,Fair,Addis Ababa,4223000.0
+Toyota,Corolla,2010,107345,1.4,Diesel,Automatic,Good,Mekelle,3964000.0
+Kia,Cerato,2014,229995,2.0,Petrol,Automatic,Good,Addis Ababa,3170000.0
+Ford,Ranger,2023,161233,1.4,Petrol,Manual,Good,Hawassa,1900000.0
+Nissan,Patrol,2021,265199,1.5,Petrol,Automatic,Good,Mekelle,1841000.0
+Kia,Rio,2017,117159,4.0,Petrol,Automatic,Excellent,Hawassa,4590000.0
+Kia,Picanto,2019,15668,3.0,Petrol,Manual,Good,Bahir Dar,3071000.0
+Hyundai,Santa Fe,2020,169290,3.0,Petrol,Manual,Poor,Shashamane,1175000.0
+Nissan,Altima,2011,52044,1.4,Diesel,Automatic,Poor,Addis Ababa,2850000.0
+Nissan,Altima,2019,131605,4.0,Petrol,Automatic,Fair,Dire Dawa,3389000.0
+Kia,Cerato,2021,260429,3.5,Petrol,Automatic,Good,Addis Ababa,2884000.0
+Ford,Fiesta,2020,258040,3.0,Petrol,Automatic,Good,Jimma,2052000.0
+Volkswagen,Tiguan,2014,161080,1.0,Petrol,Manual,Excellent,Shashamane,2452000.0
+Hyundai,Elantra,2011,215192,4.0,Petrol,Automatic,Poor,Addis Ababa,2696000.0
+Mitsubishi,ASX,2022,267775,3.5,Petrol,Automatic,Excellent,Bahir Dar,2482000.0
+Hyundai,Creta,2014,259201,1.5,Petrol,Manual,Fair,Addis Ababa,1710000.0
+Mitsubishi,Outlander,2022,126745,1.8,Petrol,Manual,Good,Mekelle,2307000.0
+Honda,Accord,2019,103612,2.5,Diesel,Manual,Good,Dire Dawa,4014000.0
+Ford,Ranger,2011,245420,1.0,Diesel,Manual,Good,Dire Dawa,2290000.0
+Ford,Everest,2011,51782,1.0,Petrol,Automatic,Excellent,Bahir Dar,3848000.0
+Suzuki,Ciaz,2016,50021,1.2,Petrol,Manual,Poor,Addis Ababa,1971000.0
+Kia,Sorento,2013,166664,2.0,Petrol,Automatic,Poor,Addis Ababa,2162000.0
+Volkswagen,Touareg,2016,138997,1.5,Petrol,Automatic,Excellent,Gondar,3383000.0
+Mitsubishi,Pajero,2021,46221,1.4,Petrol,Automatic,Good,Addis Ababa,3993000.0
+Kia,Cerato,2017,90629,2.0,Petrol,Automatic,Excellent,Dessie,3419000.0
+Nissan,Sunny,2020,58249,1.0,Petrol,Manual,Good,Jijiga,2531000.0
+Suzuki,Ertiga,2014,52756,1.4,Petrol,Automatic,Fair,Addis Ababa,3293000.0
+Honda,Civic,2015,171297,2.5,Diesel,Automatic,Poor,Addis Ababa,2714000.0
+Ford,Explorer,2016,192249,1.8,Diesel,Manual,Fair,Addis Ababa,2663000.0
+Nissan,Sunny,2021,292338,1.8,Diesel,Automatic,Excellent,Gondar,2056000.0
+Hyundai,Creta,2020,204750,1.2,Petrol,Automatic,Good,Addis Ababa,2767000.0
+Ford,Ranger,2014,155647,3.5,Diesel,Automatic,Poor,Bahir Dar,2287000.0
+Kia,Picanto,2020,181877,3.0,Petrol,Automatic,Poor,Dessie,1476000.0
+Ford,Focus,2023,146486,3.0,Diesel,Automatic,Good,Addis Ababa,4158000.0
+Honda,HR-V,2014,279754,1.6,Petrol,Automatic,Good,Addis Ababa,2924000.0
+Honda,CR-V,2023,120388,1.8,Diesel,Manual,Excellent,Addis Ababa,4143000.0
+Kia,Sorento,2011,129014,1.6,Diesel,Manual,Excellent,Addis Ababa,4566000.0
+Hyundai,Tucson,2022,21881,3.5,Petrol,Automatic,Good,Addis Ababa,5284000.0
+Honda,City,2016,174682,1.0,Petrol,Automatic,Good,Addis Ababa,3465000.0
+Honda,CR-V,2012,134405,1.4,Petrol,Manual,Good,Bahir Dar,2711000.0
+Honda,Accord,2014,298388,4.0,Petrol,Automatic,Good,Gondar,2961000.0
+Ford,Everest,2010,127192,4.0,Diesel,Manual,Good,Addis Ababa,5237000.0
+Mitsubishi,ASX,2016,179243,4.0,Petrol,Automatic,Fair,Mekelle,2967000.0
+Mitsubishi,Outlander,2022,158070,1.4,Petrol,Automatic,Fair,Addis Ababa,2460000.0
+Kia,Picanto,2017,4383,3.5,Petrol,Automatic,Excellent,Hawassa,4730000.0
+Suzuki,Ciaz,2011,264052,4.0,Diesel,Manual,Good,Jimma,2294000.0
+Honda,Civic,2011,289101,1.5,Petrol,Manual,Excellent,Addis Ababa,3273000.0
+Ford,Fiesta,2023,236692,2.0,Petrol,Manual,Good,Shashamane,1528000.0
+Nissan,Navara,2010,121139,1.6,Petrol,Automatic,Fair,Addis Ababa,3592000.0
+Volkswagen,Golf,2011,62497,1.4,Petrol,Manual,Fair,Addis Ababa,3673000.0
+Kia,Picanto,2010,94897,3.5,Petrol,Manual,Fair,Dire Dawa,3119000.0
+Ford,Fiesta,2015,98831,4.0,Petrol,Automatic,Poor,Addis Ababa,2905000.0
+Honda,City,2010,292543,1.4,Petrol,Manual,Excellent,Dessie,2268000.0
+Ford,Explorer,2016,114921,1.2,Petrol,Manual,Fair,Shashamane,1634000.0
+Toyota,Camry,2010,18383,1.8,Petrol,Manual,Excellent,Addis Ababa,5824000.0
+Hyundai,Creta,2021,75379,1.2,Petrol,Manual,Fair,Hawassa,2082000.0
+Suzuki,Swift,2017,118243,1.2,Petrol,Manual,Good,Hawassa,2433000.0
+Kia,Sorento,2012,193366,1.5,Petrol,Automatic,Poor,Dire Dawa,1803000.0
+Kia,Picanto,2019,252134,3.0,Petrol,Manual,Excellent,Dire Dawa,2377000.0
+Volkswagen,Golf,2010,30982,3.0,Petrol,Automatic,Good,Bahir Dar,3982000.0
+Kia,Sorento,2022,238198,2.5,Petrol,Automatic,Excellent,Dire Dawa,2555000.0
+Kia,Sportage,2016,203729,1.0,Diesel,Manual,Good,Shashamane,1871000.0
+Suzuki,Jimny,2015,130436,1.2,Diesel,Automatic,Good,Bahir Dar,2610000.0
+Ford,Focus,2022,297393,3.5,Petrol,Manual,Good,Shashamane,1369000.0
+Kia,Cerato,2023,252641,1.0,Petrol,Manual,Good,Addis Ababa,1568000.0
+Toyota,Camry,2016,39244,2.0,Petrol,Automatic,Good,Jimma,3261000.0
+Volkswagen,Passat,2022,196979,2.5,Petrol,Automatic,Good,Jimma,2254000.0
+Suzuki,Jimny,2017,34142,1.5,Petrol,Manual,Good,Gondar,2763000.0
+Suzuki,Ciaz,2016,79544,1.2,Diesel,Manual,Good,Shashamane,2361000.0
+Nissan,Qashqai,2010,226675,1.5,Diesel,Manual,Excellent,Shashamane,2499000.0
+Mitsubishi,Outlander,2016,3830,1.4,Petrol,Manual,Good,Dessie,3457000.0
+Suzuki,Swift,2019,272611,2.0,Petrol,Manual,Excellent,Mekelle,1837000.0
+Ford,Focus,2017,118576,1.0,Diesel,Manual,Poor,Addis Ababa,2051000.0
+Honda,CR-V,2013,288363,1.2,Petrol,Automatic,Good,Dire Dawa,2081000.0
+Toyota,Land Cruiser,2011,32664,1.6,Diesel,Manual,Poor,Addis Ababa,3238000.0
+Kia,Sportage,2014,41598,1.6,Petrol,Manual,Good,Addis Ababa,3849000.0
+Honda,HR-V,2020,99074,1.0,Petrol,Manual,Fair,Addis Ababa,2767000.0
+Ford,Focus,2016,148731,1.4,Diesel,Manual,Poor,Mekelle,1531000.0
+Hyundai,Accent,2019,32646,2.0,Diesel,Automatic,Good,Dire Dawa,3632000.0
+Kia,Rio,2017,136615,1.6,Diesel,Manual,Good,Jijiga,2359000.0
+Nissan,Patrol,2010,90141,1.8,Petrol,Manual,Fair,Shashamane,2378000.0
+Kia,Rio,2018,5316,1.4,Petrol,Manual,Good,Jijiga,2566000.0
+Suzuki,Swift,2012,235605,2.5,Diesel,Manual,Good,Bahir Dar,2145000.0
+Toyota,Corolla,2013,193175,3.5,Petrol,Manual,Fair,Dire Dawa,2637000.0
+Nissan,Patrol,2016,166730,1.8,Petrol,Manual,Good,Hawassa,2436000.0
+Toyota,Corolla,2017,16167,2.5,Diesel,Automatic,Excellent,Addis Ababa,6887000.0
+Volkswagen,Passat,2011,288056,3.5,Petrol,Manual,Poor,Gondar,1345000.0
+Toyota,Vitz,2020,145780,3.0,Petrol,Automatic,Poor,Hawassa,2047000.0
+Honda,Accord,2013,210995,1.0,Petrol,Manual,Good,Addis Ababa,2750000.0
+Toyota,Vitz,2011,10426,1.0,Petrol,Manual,Excellent,Jijiga,3564000.0
+Kia,Picanto,2022,165882,3.0,Petrol,Automatic,Excellent,Dire Dawa,3723000.0
+Suzuki,Ciaz,2021,89751,3.5,Diesel,Manual,Excellent,Addis Ababa,4580000.0
+Suzuki,Ertiga,2012,110704,2.0,Petrol,Manual,Excellent,Hawassa,3680000.0
+Nissan,Sunny,2011,147745,1.5,Petrol,Manual,Good,Addis Ababa,3404000.0
+Volkswagen,Polo,2011,259188,1.6,Petrol,Manual,Fair,Dire Dawa,1783000.0
+Nissan,Qashqai,2014,107508,4.0,Diesel,Manual,Excellent,Gondar,4152000.0
+Suzuki,Ciaz,2014,45076,1.4,Diesel,Automatic,Good,Gondar,3131000.0
+Hyundai,Tucson,2010,198579,1.0,Petrol,Manual,Fair,Addis Ababa,2438000.0
+Toyota,Land Cruiser,2021,240003,1.6,Petrol,Manual,Good,Dessie,1617000.0
+Honda,CR-V,2018,261484,2.0,Petrol,Manual,Good,Dire Dawa,2152000.0
+Toyota,Vitz,2021,219643,1.0,Petrol,Automatic,Poor,Addis Ababa,1385000.0
+Suzuki,Ertiga,2014,203161,1.8,Petrol,Manual,Good,Gondar,2062000.0
+Volkswagen,Touareg,2017,183403,1.0,Diesel,Automatic,Good,Dire Dawa,2998000.0
+Kia,Rio,2016,146626,1.0,Diesel,Manual,Good,Addis Ababa,3083000.0
+Toyota,Land Cruiser,2023,219606,2.5,Diesel,Manual,Good,Addis Ababa,3037000.0
+Hyundai,Accent,2015,135546,2.0,Diesel,Manual,Excellent,Addis Ababa,4454000.0
+Ford,Ranger,2014,133107,1.5,Petrol,Manual,Good,Jijiga,2145000.0
+Suzuki,Vitara,2017,180678,2.0,Diesel,Manual,Fair,Dire Dawa,2248000.0
+Mitsubishi,L200,2016,283142,1.6,Diesel,Manual,Excellent,Addis Ababa,2959000.0
+Honda,Civic,2017,201811,1.4,Diesel,Automatic,Poor,Addis Ababa,2189000.0
+Kia,Sorento,2022,35085,4.0,Diesel,Automatic,Poor,Addis Ababa,3368000.0
+Toyota,Hilux,2013,181532,1.2,Diesel,Automatic,Good,Dire Dawa,3246000.0
+Volkswagen,Passat,2020,101248,1.0,Petrol,Automatic,Fair,Dire Dawa,2288000.0
+Kia,Rio,2018,56790,1.0,Petrol,Manual,Good,Addis Ababa,3661000.0
+Hyundai,Tucson,2016,192136,1.0,Petrol,Manual,Good,Mekelle,2041000.0
+Ford,Focus,2019,51940,3.5,Diesel,Automatic,Fair,Dire Dawa,3602000.0
+Suzuki,Jimny,2021,205103,3.5,Petrol,Manual,Excellent,Mekelle,2522000.0
+Honda,City,2018,188349,1.5,Petrol,Automatic,Good,Addis Ababa,3675000.0
+Mitsubishi,L200,2012,53968,2.5,Petrol,Manual,Good,Dessie,3468000.0
+Honda,HR-V,2020,244348,1.6,Diesel,Manual,Excellent,Addis Ababa,3033000.0
+Ford,Everest,2015,197935,4.0,Petrol,Automatic,Fair,Jimma,2451000.0
+Kia,Picanto,2011,233931,4.0,Petrol,Manual,Good,Jijiga,2511000.0
+Ford,Ranger,2014,23088,1.0,Petrol,Automatic,Good,Jimma,3212000.0
+Nissan,Sunny,2014,31828,3.0,Petrol,Manual,Excellent,Mekelle,4555000.0
+Mitsubishi,Outlander,2014,191432,2.0,Petrol,Manual,Good,Jimma,2396000.0
+Honda,CR-V,2023,218008,1.8,Diesel,Automatic,Fair,Addis Ababa,2354000.0
+Volkswagen,Polo,2011,1010,4.0,Diesel,Automatic,Good,Jijiga,4118000.0
+Volkswagen,Tiguan,2022,277633,1.8,Petrol,Manual,Fair,Shashamane,909000.0
+Hyundai,Accent,2011,127838,4.0,Petrol,Manual,Poor,Addis Ababa,2978000.0
+Suzuki,Jimny,2015,117771,1.4,Diesel,Manual,Excellent,Hawassa,3148000.0
+Hyundai,Elantra,2013,144457,1.6,Petrol,Automatic,Good,Jijiga,2547000.0
+Mitsubishi,Outlander,2021,285024,1.5,Petrol,Manual,Poor,Dessie,724000.0
+Volkswagen,Tiguan,2012,218480,1.2,Petrol,Manual,Good,Hawassa,2302000.0
+Honda,Accord,2016,239026,3.0,Petrol,Automatic,Excellent,Mekelle,3130000.0
+Ford,Explorer,2010,281872,2.0,Petrol,Manual,Fair,Addis Ababa,1917000.0
+Suzuki,Vitara,2014,244525,3.0,Petrol,Automatic,Good,Gondar,2487000.0
+Suzuki,Swift,2020,210704,1.5,Petrol,Manual,Excellent,Addis Ababa,2386000.0
+Nissan,Navara,2021,89379,1.0,Petrol,Automatic,Poor,Dessie,1635000.0
+Mitsubishi,Pajero,2011,54391,2.5,Diesel,Automatic,Fair,Addis Ababa,4576000.0
+Toyota,Hilux,2016,140119,1.2,Diesel,Manual,Poor,Bahir Dar,1572000.0
+Nissan,Altima,2018,16905,1.2,Petrol,Manual,Good,Gondar,3105000.0
+Toyota,Vitz,2012,223112,1.6,Petrol,Manual,Fair,Addis Ababa,2371000.0
+Volkswagen,Polo,2010,221767,1.0,Diesel,Automatic,Good,Shashamane,2058000.0
+Honda,Accord,2017,131016,1.2,Petrol,Manual,Excellent,Addis Ababa,4299000.0
+Hyundai,Accent,2023,75276,1.8,Diesel,Manual,Good,Addis Ababa,3900000.0
+Ford,Ranger,2019,145906,3.5,Petrol,Manual,Excellent,Addis Ababa,4993000.0
+Hyundai,Creta,2019,22820,1.0,Diesel,Automatic,Good,Jimma,2788000.0
+Suzuki,Swift,2019,217733,1.0,Petrol,Automatic,Fair,Jijiga,1312000.0
+Suzuki,Ciaz,2019,255623,2.5,Diesel,Manual,Fair,Addis Ababa,1780000.0
+Volkswagen,Polo,2012,217715,1.0,Petrol,Manual,Poor,Shashamane,1072000.0
+Nissan,Patrol,2019,51712,3.0,Petrol,Manual,Good,Addis Ababa,4364000.0
+Toyota,Land Cruiser,2010,204583,1.0,Diesel,Manual,Good,Addis Ababa,3222000.0
+Volkswagen,Touareg,2020,170307,1.8,Petrol,Automatic,Excellent,Shashamane,2367000.0
+Volkswagen,Golf,2013,97180,2.5,Petrol,Manual,Good,Shashamane,2908000.0
+Toyota,Corolla,2016,169964,1.0,Petrol,Manual,Good,Mekelle,2421000.0
+Toyota,Camry,2019,44258,2.0,Diesel,Manual,Excellent,Addis Ababa,5911000.0
+Toyota,RAV4,2015,83481,3.5,Diesel,Automatic,Excellent,Addis Ababa,7288000.0
+Mitsubishi,Pajero,2020,81271,2.0,Petrol,Manual,Fair,Hawassa,2663000.0
+Kia,Sorento,2015,175725,1.4,Diesel,Manual,Good,Jijiga,1920000.0
+Ford,Explorer,2010,120026,1.2,Petrol,Automatic,Good,Addis Ababa,4016000.0
+Honda,HR-V,2011,295103,3.0,Petrol,Automatic,Excellent,Jimma,3184000.0
+Suzuki,Ciaz,2012,276156,3.5,Petrol,Automatic,Good,Shashamane,1955000.0
+Ford,Fiesta,2023,260114,2.0,Diesel,Manual,Good,Shashamane,1552000.0
+Toyota,Hilux,2021,114688,2.5,Petrol,Automatic,Excellent,Bahir Dar,3551000.0
+Hyundai,Tucson,2010,219249,2.5,Petrol,Manual,Excellent,Addis Ababa,4205000.0
+Toyota,Hilux,2015,275512,3.5,Diesel,Manual,Good,Dire Dawa,3026000.0
+Ford,Explorer,2023,244042,3.0,Petrol,Manual,Excellent,Dire Dawa,2349000.0
+Toyota,Corolla,2018,256492,2.5,Diesel,Automatic,Poor,Mekelle,1441000.0
+Volkswagen,Polo,2023,142195,1.4,Petrol,Automatic,Excellent,Gondar,2552000.0
+Honda,CR-V,2017,270896,1.0,Diesel,Automatic,Good,Mekelle,2316000.0
+Toyota,Corolla,2019,245195,3.0,Diesel,Manual,Good,Addis Ababa,3190000.0
+Nissan,Qashqai,2010,228470,1.0,Petrol,Manual,Excellent,Addis Ababa,3288000.0
+Hyundai,Elantra,2016,88075,1.4,Diesel,Manual,Poor,Addis Ababa,2105000.0
+Nissan,Sunny,2010,180060,1.6,Petrol,Manual,Good,Jimma,2324000.0
+Toyota,Vitz,2023,182538,2.5,Diesel,Manual,Fair,Mekelle,1909000.0
+Ford,Explorer,2023,289669,1.6,Diesel,Automatic,Poor,Addis Ababa,1210000.0
+Toyota,Land Cruiser,2014,81526,2.5,Petrol,Automatic,Fair,Addis Ababa,4266000.0
+Kia,Cerato,2023,115296,1.2,Diesel,Automatic,Poor,Dessie,1467000.0
+Hyundai,Santa Fe,2015,287744,1.4,Petrol,Automatic,Good,Addis Ababa,2141000.0
+Nissan,Sunny,2012,109813,1.5,Petrol,Manual,Excellent,Dire Dawa,4136000.0
+Mitsubishi,L200,2011,248719,1.4,Petrol,Manual,Excellent,Addis Ababa,3473000.0
+Hyundai,Accent,2023,1299,1.2,Petrol,Automatic,Fair,Mekelle,2673000.0
+Mitsubishi,ASX,2014,115637,2.0,Petrol,Manual,Good,Addis Ababa,3967000.0
+Hyundai,Creta,2018,258750,2.0,Diesel,Automatic,Excellent,Jijiga,2278000.0
+Toyota,RAV4,2022,201838,1.4,Diesel,Manual,Poor,Jimma,1220000.0
+Suzuki,Swift,2013,257476,3.0,Petrol,Manual,Good,Addis Ababa,2589000.0
+Ford,Everest,2013,70227,2.0,Petrol,Automatic,Good,Addis Ababa,4672000.0
+Suzuki,Swift,2022,198675,2.0,Petrol,Manual,Good,Bahir Dar,1731000.0
+Honda,CR-V,2020,255908,3.0,Diesel,Manual,Fair,Addis Ababa,2460000.0
+Toyota,Hilux,2012,220979,3.5,Petrol,Automatic,Excellent,Bahir Dar,3768000.0
+Ford,Focus,2022,174120,4.0,Petrol,Manual,Good,Addis Ababa,3820000.0
+Volkswagen,Passat,2013,154805,1.4,Petrol,Automatic,Good,Mekelle,2971000.0
+Ford,Focus,2019,28830,3.5,Petrol,Manual,Good,Dire Dawa,4396000.0
+Ford,Fiesta,2010,137719,1.4,Petrol,Manual,Good,Jimma,2528000.0
+Toyota,Corolla,2010,42771,1.8,Diesel,Manual,Excellent,Addis Ababa,5994000.0
+Toyota,Camry,2017,167157,1.0,Petrol,Manual,Good,Gondar,2280000.0
+Kia,Rio,2013,81443,1.8,Petrol,Manual,Good,Addis Ababa,3792000.0
+Kia,Cerato,2020,167659,1.6,Petrol,Automatic,Fair,Dire Dawa,2181000.0
+Nissan,Altima,2017,205407,1.0,Petrol,Automatic,Excellent,Addis Ababa,3650000.0
+Volkswagen,Touareg,2010,3934,1.2,Petrol,Automatic,Excellent,Mekelle,5114000.0
+Hyundai,Elantra,2023,241830,2.5,Petrol,Manual,Poor,Addis Ababa,1412000.0
+Ford,Ranger,2014,181921,1.8,Petrol,Automatic,Good,Gondar,2438000.0
+Ford,Everest,2014,28525,1.4,Diesel,Manual,Good,Mekelle,3905000.0
+Honda,Accord,2023,46350,1.4,Petrol,Automatic,Good,Bahir Dar,2988000.0
+Kia,Sorento,2021,9586,1.4,Petrol,Manual,Fair,Gondar,2121000.0
+Nissan,Navara,2017,240346,4.0,Petrol,Manual,Good,Hawassa,2537000.0
+Honda,Civic,2020,193074,1.0,Petrol,Manual,Fair,Hawassa,1473000.0
+Volkswagen,Golf,2012,221890,3.5,Diesel,Manual,Good,Addis Ababa,3783000.0
+Mitsubishi,L200,2018,247105,1.4,Petrol,Manual,Poor,Gondar,1019000.0
+Honda,City,2010,173625,1.0,Diesel,Manual,Excellent,Gondar,3117000.0
+Toyota,Corolla,2010,285346,2.0,Diesel,Automatic,Good,Bahir Dar,2589000.0
+Nissan,Sunny,2022,266404,1.6,Petrol,Automatic,Good,Hawassa,1831000.0
+Toyota,Vitz,2020,223302,1.0,Petrol,Manual,Good,Dire Dawa,1799000.0
+Honda,CR-V,2014,172022,1.6,Petrol,Manual,Good,Addis Ababa,3152000.0
+Toyota,Corolla,2012,40205,4.0,Petrol,Manual,Good,Addis Ababa,6102000.0
+Suzuki,Swift,2022,120754,1.8,Diesel,Manual,Good,Dire Dawa,2680000.0
+Ford,Ranger,2022,231609,2.5,Petrol,Manual,Fair,Addis Ababa,1961000.0
+Suzuki,Ciaz,2011,247326,1.5,Petrol,Manual,Excellent,Dessie,2187000.0
+Toyota,RAV4,2020,200073,1.8,Petrol,Manual,Good,Jimma,2075000.0
+Honda,CR-V,2013,38469,1.5,Petrol,Manual,Excellent,Addis Ababa,5723000.0
+Kia,Rio,2021,123714,1.2,Diesel,Manual,Good,Addis Ababa,3344000.0
+Kia,Rio,2017,213104,1.6,Diesel,Automatic,Excellent,Mekelle,2732000.0
+Mitsubishi,ASX,2010,209154,4.0,Petrol,Manual,Fair,Hawassa,2628000.0
+Mitsubishi,L200,2015,19575,1.6,Diesel,Manual,Fair,Addis Ababa,4188000.0
+Suzuki,Jimny,2016,112666,3.0,Petrol,Manual,Poor,Mekelle,1756000.0
+Kia,Cerato,2010,21134,1.2,Petrol,Automatic,Fair,Mekelle,2968000.0
+Nissan,Sunny,2019,66686,3.5,Petrol,Automatic,Excellent,Addis Ababa,6061000.0
+Nissan,Altima,2015,174811,4.0,Petrol,Manual,Fair,Jijiga,1923000.0
+Suzuki,Vitara,2017,177800,2.0,Petrol,Manual,Fair,Dessie,1670000.0
+Volkswagen,Passat,2018,227977,3.5,Diesel,Manual,Fair,Addis Ababa,2781000.0
+Honda,City,2022,257156,1.6,Diesel,Manual,Good,Dire Dawa,1988000.0
+Kia,Sportage,2018,21677,2.0,Petrol,Manual,Good,Gondar,3129000.0
+Honda,HR-V,2019,181191,1.8,Petrol,Automatic,Excellent,Gondar,2976000.0
+Volkswagen,Tiguan,2014,178810,1.5,Petrol,Manual,Good,Dire Dawa,2410000.0
+Ford,Ranger,2019,74134,1.5,Petrol,Manual,Poor,Addis Ababa,2074000.0
+Kia,Sorento,2016,109398,1.4,Diesel,Automatic,Poor,Addis Ababa,2588000.0
+Suzuki,Ciaz,2015,19192,1.5,Petrol,Automatic,Excellent,Mekelle,3741000.0
+Ford,Ranger,2015,286102,1.5,Diesel,Manual,Good,Dessie,1613000.0
+Honda,Accord,2010,208929,1.4,Petrol,Automatic,Good,Addis Ababa,4136000.0
+Nissan,Navara,2013,107721,2.5,Petrol,Automatic,Poor,Shashamane,1688000.0
+Ford,Ranger,2014,163331,1.6,Petrol,Automatic,Poor,Addis Ababa,2092000.0
+Suzuki,Vitara,2011,194666,2.0,Petrol,Manual,Excellent,Addis Ababa,3417000.0
+Nissan,Sunny,2016,12873,1.6,Petrol,Manual,Excellent,Addis Ababa,5584000.0
+Suzuki,Ertiga,2011,174079,1.0,Petrol,Manual,Poor,Addis Ababa,1597000.0
+Toyota,Corolla,2011,293797,3.5,Petrol,Manual,Poor,Mekelle,1429000.0
+Honda,CR-V,2012,274795,2.0,Petrol,Manual,Good,Addis Ababa,2599000.0
+Ford,Ranger,2019,265620,1.2,Diesel,Manual,Good,Mekelle,1541000.0
+Ford,Ranger,2010,140119,3.5,Petrol,Automatic,Good,Dessie,3522000.0
+Ford,Fiesta,2016,161101,4.0,Petrol,Manual,Fair,Hawassa,2427000.0
+Kia,Picanto,2020,17580,2.5,Diesel,Manual,Poor,Addis Ababa,2674000.0
+Nissan,Patrol,2013,279477,1.6,Diesel,Automatic,Good,Addis Ababa,3200000.0
+Mitsubishi,Mirage,2022,209421,3.5,Petrol,Manual,Good,Mekelle,2395000.0
+Kia,Sorento,2017,171926,1.4,Diesel,Manual,Good,Jijiga,1976000.0
+Mitsubishi,ASX,2011,128145,2.5,Diesel,Manual,Good,Addis Ababa,4747000.0
+Nissan,Qashqai,2010,247541,1.5,Diesel,Manual,Fair,Addis Ababa,2620000.0
+Toyota,RAV4,2016,123546,1.5,Diesel,Automatic,Good,Gondar,3328000.0
+Hyundai,Accent,2021,179044,1.0,Petrol,Manual,Excellent,Addis Ababa,2534000.0
+Kia,Cerato,2018,218223,1.8,Petrol,Manual,Excellent,Addis Ababa,2677000.0
+Nissan,Altima,2019,254988,1.2,Petrol,Manual,Good,Jimma,1258000.0
+Ford,Everest,2012,45330,2.0,Petrol,Manual,Excellent,Addis Ababa,5133000.0
+Suzuki,Ciaz,2015,200277,1.0,Diesel,Automatic,Poor,Jimma,1205000.0
+Honda,Civic,2018,83187,1.2,Petrol,Automatic,Good,Hawassa,3074000.0
+Toyota,Vitz,2016,136243,1.8,Diesel,Manual,Fair,Bahir Dar,2133000.0
+Volkswagen,Passat,2019,94449,1.2,Petrol,Manual,Poor,Gondar,1543000.0
+Suzuki,Vitara,2019,86728,2.5,Petrol,Manual,Fair,Addis Ababa,2754000.0
+Honda,City,2011,226089,1.2,Diesel,Manual,Good,Hawassa,2418000.0
+Kia,Sorento,2021,192176,3.0,Petrol,Manual,Good,Addis Ababa,2855000.0
+Mitsubishi,Mirage,2010,204021,4.0,Petrol,Manual,Poor,Dire Dawa,2370000.0
+Honda,HR-V,2021,99830,1.8,Diesel,Manual,Excellent,Dire Dawa,3883000.0
+Nissan,Sunny,2013,36894,1.8,Diesel,Manual,Fair,Shashamane,2714000.0
+Nissan,Sunny,2017,119870,3.5,Diesel,Automatic,Good,Addis Ababa,5310000.0
+Honda,Accord,2014,84600,3.5,Petrol,Automatic,Fair,Gondar,2993000.0
+Hyundai,Tucson,2015,193953,1.2,Diesel,Automatic,Good,Addis Ababa,3372000.0
+Ford,Ranger,2016,298358,2.5,Petrol,Manual,Good,Addis Ababa,2284000.0
+Honda,HR-V,2013,299741,1.2,Petrol,Manual,Excellent,Bahir Dar,1942000.0
+Suzuki,Ertiga,2010,118105,2.5,Petrol,Manual,Good,Gondar,2959000.0
+Volkswagen,Tiguan,2018,75561,1.4,Petrol,Manual,Good,Jimma,2546000.0
+Mitsubishi,Outlander,2017,286400,3.5,Diesel,Automatic,Poor,Addis Ababa,2029000.0
+Volkswagen,Golf,2018,191659,3.5,Diesel,Manual,Good,Addis Ababa,3681000.0
+Nissan,Qashqai,2020,131642,1.6,Petrol,Manual,Fair,Addis Ababa,2764000.0
+Ford,Focus,2011,210905,1.6,Petrol,Automatic,Excellent,Jijiga,2785000.0
+Honda,CR-V,2017,281775,2.0,Diesel,Manual,Excellent,Hawassa,2424000.0
+Volkswagen,Golf,2016,31941,4.0,Diesel,Manual,Excellent,Gondar,4825000.0
+Toyota,Hilux,2022,242995,3.5,Petrol,Manual,Excellent,Addis Ababa,3296000.0
+Toyota,Land Cruiser,2022,3659,1.4,Petrol,Automatic,Good,Gondar,3382000.0
+Kia,Cerato,2016,279360,3.5,Petrol,Automatic,Fair,Jijiga,1576000.0
+Suzuki,Vitara,2023,283076,1.0,Petrol,Automatic,Good,Addis Ababa,1703000.0
+Volkswagen,Tiguan,2014,4782,1.6,Diesel,Automatic,Fair,Dessie,2893000.0
+Nissan,Patrol,2023,216713,1.8,Petrol,Automatic,Good,Dire Dawa,2113000.0
+Ford,Explorer,2015,298397,3.0,Petrol,Automatic,Good,Addis Ababa,2659000.0
+Ford,Everest,2011,247117,3.5,Diesel,Automatic,Excellent,Addis Ababa,4994000.0
+Nissan,Navara,2017,229216,2.5,Petrol,Manual,Excellent,Gondar,2392000.0
+Ford,Ranger,2011,275083,1.5,Petrol,Manual,Excellent,Hawassa,2114000.0
+Mitsubishi,L200,2017,179264,1.6,Petrol,Automatic,Good,Jimma,2504000.0
+Hyundai,Santa Fe,2015,213058,1.0,Diesel,Manual,Good,Addis Ababa,2606000.0
+Mitsubishi,Mirage,2011,140350,3.0,Petrol,Automatic,Good,Shashamane,2933000.0
+Suzuki,Jimny,2011,157879,2.0,Petrol,Manual,Good,Mekelle,2648000.0
+Honda,HR-V,2015,94243,1.4,Petrol,Manual,Good,Mekelle,2916000.0
+Ford,Focus,2018,76313,1.5,Petrol,Manual,Excellent,Jimma,3145000.0
+Kia,Rio,2019,126691,1.4,Petrol,Manual,Poor,Dire Dawa,1422000.0
+Suzuki,Ciaz,2010,182378,1.6,Diesel,Manual,Good,Jijiga,1959000.0
+Toyota,Corolla,2023,111545,4.0,Diesel,Manual,Poor,Jijiga,1744000.0
+Suzuki,Swift,2021,41041,1.0,Petrol,Automatic,Good,Addis Ababa,3866000.0
+Ford,Explorer,2013,237464,1.6,Diesel,Manual,Good,Dessie,2213000.0
+Mitsubishi,ASX,2015,159467,3.5,Diesel,Automatic,Good,Bahir Dar,3703000.0
+Ford,Focus,2011,150267,1.8,Petrol,Manual,Excellent,Addis Ababa,4638000.0
+Nissan,Patrol,2010,251176,3.0,Petrol,Manual,Poor,Jimma,1505000.0
+Mitsubishi,Pajero,2018,48245,1.8,Petrol,Manual,Excellent,Shashamane,3174000.0
+Ford,Ranger,2015,155472,1.4,Petrol,Manual,Good,Bahir Dar,2201000.0
+Volkswagen,Tiguan,2017,183340,1.4,Petrol,Manual,Good,Gondar,1883000.0
+Toyota,Camry,2021,185576,1.0,Petrol,Automatic,Good,Dire Dawa,2391000.0
+Ford,Fiesta,2017,92930,1.8,Petrol,Automatic,Good,Jimma,3048000.0
+Suzuki,Jimny,2022,224748,1.8,Petrol,Manual,Good,Hawassa,1628000.0
+Hyundai,Santa Fe,2010,146509,2.5,Petrol,Manual,Excellent,Mekelle,3633000.0
+Kia,Picanto,2021,74543,2.0,Petrol,Automatic,Good,Hawassa,3168000.0
+Nissan,Patrol,2016,36680,1.6,Diesel,Manual,Excellent,Addis Ababa,5230000.0
+Honda,CR-V,2019,189932,3.0,Diesel,Manual,Good,Addis Ababa,3889000.0
+Suzuki,Vitara,2016,32121,2.5,Petrol,Manual,Good,Jimma,2907000.0
+Toyota,RAV4,2023,198989,3.5,Petrol,Manual,Fair,Addis Ababa,2543000.0
+Kia,Rio,2014,244187,1.0,Petrol,Manual,Fair,Addis Ababa,1875000.0
+Honda,Civic,2017,204957,4.0,Petrol,Automatic,Excellent,Addis Ababa,5044000.0
+Ford,Focus,2020,165215,3.5,Petrol,Automatic,Good,Addis Ababa,4033000.0
+Suzuki,Swift,2017,74300,1.4,Petrol,Manual,Excellent,Dire Dawa,3226000.0
+Ford,Explorer,2020,132001,2.0,Petrol,Automatic,Good,Addis Ababa,3578000.0
+Kia,Cerato,2022,114527,4.0,Petrol,Manual,Good,Addis Ababa,3705000.0
+Nissan,Altima,2010,298489,2.0,Diesel,Automatic,Poor,Addis Ababa,1845000.0
+Honda,City,2017,164135,1.6,Diesel,Manual,Good,Jijiga,2265000.0
+Toyota,Hilux,2020,257841,1.0,Petrol,Automatic,Good,Shashamane,1394000.0
+Ford,Explorer,2011,74710,3.0,Petrol,Automatic,Good,Addis Ababa,4998000.0
+Kia,Sportage,2011,100726,1.2,Petrol,Automatic,Poor,Hawassa,2015000.0
+Honda,HR-V,2023,288136,3.5,Diesel,Manual,Good,Mekelle,2063000.0
+Hyundai,Santa Fe,2012,92776,1.8,Diesel,Manual,Excellent,Shashamane,3511000.0
+Kia,Sportage,2013,248155,1.6,Petrol,Manual,Good,Addis Ababa,2211000.0
+Mitsubishi,ASX,2023,204318,1.0,Petrol,Manual,Good,Dire Dawa,1662000.0
+Volkswagen,Tiguan,2017,269432,1.4,Petrol,Manual,Good,Addis Ababa,1982000.0
+Suzuki,Vitara,2017,271828,1.4,Petrol,Manual,Good,Shashamane,1082000.0
+Volkswagen,Golf,2013,27424,2.5,Diesel,Manual,Good,Addis Ababa,4999000.0
+Ford,Explorer,2017,173302,2.5,Petrol,Automatic,Good,Hawassa,2859000.0
+Honda,City,2010,175861,1.8,Petrol,Manual,Good,Jijiga,2391000.0
+Ford,Focus,2021,146162,1.8,Petrol,Manual,Good,Jijiga,2045000.0
+Honda,Civic,2019,287501,3.5,Petrol,Automatic,Fair,Jijiga,1796000.0
+Hyundai,Elantra,2019,103313,3.0,Petrol,Automatic,Good,Jimma,2944000.0
+Ford,Focus,2011,180626,2.5,Petrol,Automatic,Good,Addis Ababa,3720000.0
+Toyota,Hilux,2018,268688,1.6,Diesel,Manual,Excellent,Addis Ababa,2751000.0
+Nissan,Qashqai,2019,102885,1.6,Petrol,Manual,Fair,Hawassa,2076000.0
+Volkswagen,Polo,2015,287551,3.0,Petrol,Automatic,Fair,Addis Ababa,2657000.0
+Toyota,Camry,2023,237841,2.0,Petrol,Manual,Fair,Shashamane,1229000.0
+Toyota,Camry,2022,262781,3.0,Diesel,Manual,Good,Mekelle,2083000.0
+Kia,Sportage,2019,299623,1.5,Diesel,Automatic,Poor,Shashamane,914000.0
+Suzuki,Vitara,2021,299386,1.8,Diesel,Automatic,Fair,Addis Ababa,1707000.0
+Toyota,Camry,2020,236109,3.5,Petrol,Manual,Fair,Mekelle,1988000.0
+Mitsubishi,Outlander,2016,140334,2.5,Petrol,Manual,Excellent,Hawassa,3360000.0
+Kia,Picanto,2012,93375,1.5,Diesel,Manual,Good,Gondar,2717000.0
+Hyundai,Elantra,2011,9622,2.5,Diesel,Automatic,Good,Hawassa,4336000.0
+Hyundai,Santa Fe,2014,290432,1.8,Petrol,Manual,Good,Mekelle,1749000.0
+Nissan,Qashqai,2014,100050,1.4,Petrol,Manual,Good,Addis Ababa,3730000.0
+Toyota,Vitz,2012,166340,3.0,Petrol,Manual,Good,Dire Dawa,3564000.0
+Suzuki,Jimny,2023,207977,1.2,Petrol,Manual,Excellent,Hawassa,1589000.0
+Hyundai,Accent,2022,269861,1.5,Petrol,Automatic,Good,Addis Ababa,1948000.0
+Toyota,Corolla,2016,200981,1.6,Petrol,Manual,Good,Addis Ababa,3116000.0
+Nissan,Altima,2022,250322,1.5,Petrol,Automatic,Good,Addis Ababa,2270000.0
+Toyota,RAV4,2017,165675,1.2,Petrol,Manual,Fair,Addis Ababa,2322000.0
+Kia,Rio,2011,189469,2.5,Petrol,Manual,Poor,Gondar,1428000.0
+Honda,City,2022,249708,1.0,Petrol,Manual,Fair,Mekelle,1095000.0
+Ford,Fiesta,2023,239282,4.0,Petrol,Automatic,Good,Jijiga,2278000.0
+Nissan,Altima,2021,51119,3.5,Diesel,Manual,Good,Addis Ababa,5166000.0
+Suzuki,Ertiga,2020,294939,1.6,Petrol,Manual,Good,Addis Ababa,1454000.0
+Honda,CR-V,2010,91434,1.4,Petrol,Manual,Good,Gondar,3414000.0
+Toyota,Camry,2022,150933,1.0,Petrol,Manual,Good,Gondar,1828000.0
+Honda,HR-V,2012,257157,1.5,Diesel,Manual,Good,Mekelle,2405000.0
+Hyundai,Elantra,2014,6798,3.5,Petrol,Automatic,Excellent,Addis Ababa,6183000.0
+Mitsubishi,ASX,2019,164936,1.4,Diesel,Automatic,Good,Bahir Dar,2779000.0
+Suzuki,Vitara,2012,7312,1.2,Petrol,Manual,Good,Jijiga,2573000.0
+Suzuki,Ertiga,2013,143262,2.0,Diesel,Automatic,Good,Addis Ababa,3962000.0
+Suzuki,Swift,2016,7466,2.5,Diesel,Manual,Good,Dire Dawa,3939000.0
+Mitsubishi,ASX,2022,22064,4.0,Petrol,Manual,Good,Bahir Dar,3504000.0
+Toyota,Land Cruiser,2023,152748,2.5,Petrol,Automatic,Fair,Dessie,2173000.0
+Nissan,Altima,2020,230765,1.4,Diesel,Manual,Excellent,Shashamane,1823000.0
+Hyundai,Elantra,2015,59090,1.5,Petrol,Manual,Fair,Shashamane,2020000.0
+Hyundai,Elantra,2016,24248,1.4,Petrol,Manual,Excellent,Addis Ababa,4534000.0
+Volkswagen,Tiguan,2014,261057,1.8,Diesel,Automatic,Poor,Addis Ababa,1887000.0
+Mitsubishi,ASX,2021,289541,3.0,Diesel,Manual,Excellent,Gondar,2248000.0
+Volkswagen,Passat,2019,207074,3.5,Petrol,Automatic,Fair,Jijiga,1863000.0
+Nissan,Qashqai,2018,237031,2.0,Diesel,Manual,Fair,Addis Ababa,2058000.0
+Mitsubishi,Outlander,2022,415,3.5,Petrol,Manual,Excellent,Addis Ababa,5874000.0
+Mitsubishi,Outlander,2020,1320,1.0,Diesel,Automatic,Good,Bahir Dar,3611000.0
+Ford,Focus,2023,297909,2.0,Petrol,Manual,Excellent,Addis Ababa,1919000.0
+Hyundai,Tucson,2011,9529,1.6,Petrol,Automatic,Excellent,Addis Ababa,6003000.0
+Ford,Focus,2017,9013,3.5,Diesel,Automatic,Fair,Mekelle,3664000.0
+Ford,Focus,2023,266579,1.4,Petrol,Automatic,Excellent,Addis Ababa,2212000.0
+Nissan,Qashqai,2013,32326,1.4,Diesel,Manual,Fair,Addis Ababa,3843000.0
+Nissan,Qashqai,2021,143992,1.0,Petrol,Automatic,Good,Shashamane,1992000.0
+Kia,Rio,2012,154339,2.5,Petrol,Automatic,Good,Jimma,2919000.0
+Nissan,Navara,2012,117952,1.4,Diesel,Manual,Fair,Jimma,2418000.0
+Toyota,Land Cruiser,2019,82990,3.0,Petrol,Automatic,Fair,Dire Dawa,3585000.0
+Suzuki,Jimny,2017,124581,3.5,Diesel,Automatic,Good,Addis Ababa,3999000.0
+Toyota,Hilux,2016,203014,1.6,Petrol,Automatic,Fair,Dessie,1896000.0
+Volkswagen,Tiguan,2015,27431,1.4,Diesel,Manual,Excellent,Gondar,3735000.0
+Ford,Everest,2013,216643,1.0,Petrol,Manual,Fair,Mekelle,1450000.0
+Nissan,Sunny,2016,33005,3.0,Petrol,Manual,Good,Hawassa,3935000.0
+Suzuki,Jimny,2019,175560,3.0,Petrol,Automatic,Excellent,Addis Ababa,4341000.0
+Hyundai,Accent,2017,91724,2.5,Diesel,Automatic,Excellent,Jimma,4084000.0
+Nissan,Navara,2012,130538,3.0,Diesel,Automatic,Good,Jimma,3402000.0
+Honda,City,2012,49999,3.5,Petrol,Manual,Poor,Jijiga,2091000.0
+Honda,Accord,2016,222686,1.6,Petrol,Automatic,Good,Addis Ababa,3610000.0
+Ford,Explorer,2018,284998,1.2,Diesel,Manual,Good,Jijiga,1325000.0
+Honda,Civic,2012,104919,3.5,Petrol,Manual,Good,Addis Ababa,5474000.0
+Suzuki,Ertiga,2014,130017,1.2,Petrol,Automatic,Poor,Jijiga,1412000.0
+Volkswagen,Touareg,2017,227117,1.8,Petrol,Manual,Fair,Addis Ababa,2157000.0
+Kia,Sorento,2017,280980,1.0,Petrol,Manual,Good,Jijiga,1055000.0
+Hyundai,Tucson,2020,260784,4.0,Petrol,Manual,Good,Jimma,1837000.0
+Hyundai,Creta,2013,80501,1.6,Petrol,Manual,Good,Dire Dawa,3303000.0
+Hyundai,Creta,2021,280309,4.0,Petrol,Manual,Poor,Addis Ababa,1542000.0
+Toyota,Hilux,2022,180672,1.2,Petrol,Automatic,Good,Jijiga,1981000.0
+Mitsubishi,L200,2012,132141,4.0,Petrol,Automatic,Good,Addis Ababa,5596000.0
+Nissan,Altima,2015,7087,2.0,Petrol,Manual,Fair,Addis Ababa,3801000.0
+Volkswagen,Polo,2011,208267,1.4,Diesel,Automatic,Good,Addis Ababa,3983000.0
+Kia,Picanto,2015,212718,1.8,Petrol,Manual,Excellent,Addis Ababa,3025000.0
+Honda,Accord,2016,193652,1.8,Diesel,Manual,Good,Jimma,2254000.0
+Volkswagen,Passat,2020,11628,2.5,Diesel,Manual,Good,Jimma,3670000.0
+Suzuki,Swift,2022,243095,2.5,Petrol,Manual,Excellent,Addis Ababa,2700000.0
+Mitsubishi,L200,2023,283745,1.5,Petrol,Manual,Poor,Addis Ababa,1027000.0
+Hyundai,Accent,2022,289822,1.4,Petrol,Manual,Good,Addis Ababa,1458000.0
+Toyota,Corolla,2015,121691,2.0,Petrol,Manual,Good,Addis Ababa,4201000.0
+Toyota,Camry,2019,289470,1.2,Petrol,Automatic,Poor,Gondar,927000.0
+Suzuki,Swift,2015,176555,2.5,Diesel,Manual,Excellent,Mekelle,3094000.0
+Volkswagen,Golf,2012,64555,1.5,Petrol,Manual,Good,Addis Ababa,4303000.0
+Honda,Accord,2011,41745,3.5,Diesel,Manual,Fair,Addis Ababa,4473000.0
+Nissan,Altima,2013,57728,2.0,Petrol,Manual,Good,Addis Ababa,4510000.0
+Mitsubishi,Outlander,2015,175931,1.5,Diesel,Manual,Fair,Addis Ababa,2947000.0
+Hyundai,Creta,2017,244924,1.5,Petrol,Manual,Good,Shashamane,1279000.0
+Volkswagen,Touareg,2010,102592,3.0,Petrol,Manual,Good,Addis Ababa,4578000.0
+Ford,Everest,2019,141985,2.5,Petrol,Automatic,Fair,Addis Ababa,3018000.0
+Nissan,Sunny,2014,237895,1.5,Petrol,Manual,Poor,Shashamane,1092000.0
+Suzuki,Ciaz,2018,146104,2.0,Petrol,Automatic,Good,Addis Ababa,3099000.0
+Nissan,Sunny,2018,202476,1.6,Diesel,Manual,Fair,Shashamane,1643000.0
+Hyundai,Elantra,2018,283805,2.5,Petrol,Manual,Good,Dessie,1497000.0
+Volkswagen,Touareg,2016,3728,3.0,Petrol,Manual,Good,Shashamane,3374000.0
+Nissan,Altima,2016,199268,3.0,Petrol,Manual,Fair,Gondar,1880000.0
+Toyota,Hilux,2013,109955,1.2,Diesel,Automatic,Good,Addis Ababa,4439000.0
+Honda,City,2019,202301,4.0,Diesel,Manual,Good,Hawassa,3334000.0
+Mitsubishi,ASX,2014,86314,3.0,Petrol,Manual,Fair,Shashamane,2641000.0
+Toyota,Hilux,2021,42129,2.5,Petrol,Manual,Fair,Bahir Dar,2853000.0
+Kia,Rio,2012,88918,1.2,Diesel,Manual,Poor,Addis Ababa,2514000.0
+Kia,Cerato,2018,215691,1.6,Petrol,Manual,Excellent,Mekelle,2296000.0
+Ford,Ranger,2014,209409,1.6,Diesel,Manual,Fair,Dire Dawa,2076000.0
+Hyundai,Elantra,2011,219831,1.0,Petrol,Manual,Good,Bahir Dar,2033000.0
+Suzuki,Jimny,2020,292282,4.0,Diesel,Automatic,Good,Jijiga,1980000.0
+Suzuki,Swift,2014,185128,1.0,Petrol,Manual,Excellent,Bahir Dar,2341000.0
+Nissan,Sunny,2016,264349,1.4,Diesel,Manual,Good,Addis Ababa,2214000.0
+Mitsubishi,Pajero,2017,14620,1.5,Petrol,Manual,Fair,Hawassa,2730000.0
+Suzuki,Ertiga,2013,83086,2.5,Petrol,Manual,Fair,Addis Ababa,3017000.0
+Volkswagen,Touareg,2017,289707,1.0,Diesel,Manual,Good,Addis Ababa,1970000.0
+Ford,Fiesta,2021,262203,1.8,Petrol,Manual,Fair,Dessie,1080000.0
+Kia,Picanto,2013,242521,2.0,Diesel,Automatic,Good,Addis Ababa,3478000.0
+Kia,Picanto,2018,169164,2.5,Petrol,Manual,Excellent,Addis Ababa,3833000.0
+Honda,HR-V,2020,219804,3.0,Diesel,Manual,Poor,Bahir Dar,1657000.0
+Kia,Picanto,2014,202322,1.5,Petrol,Manual,Excellent,Addis Ababa,3040000.0
+Toyota,Corolla,2014,134724,3.5,Petrol,Manual,Excellent,Dire Dawa,4735000.0
+Suzuki,Ciaz,2012,151397,1.2,Petrol,Automatic,Fair,Addis Ababa,2655000.0
+Suzuki,Jimny,2014,291242,3.5,Petrol,Automatic,Good,Addis Ababa,2774000.0
+Nissan,Patrol,2022,141035,1.6,Petrol,Manual,Good,Dire Dawa,2488000.0
+Kia,Sportage,2021,246088,4.0,Diesel,Automatic,Fair,Shashamane,1872000.0
+Toyota,RAV4,2010,21157,1.6,Petrol,Manual,Excellent,Bahir Dar,4217000.0
+Honda,City,2022,217443,4.0,Diesel,Manual,Good,Bahir Dar,3041000.0
+Toyota,Corolla,2012,195346,1.5,Diesel,Manual,Fair,Jimma,1943000.0
+Toyota,Corolla,2018,196334,2.5,Diesel,Manual,Fair,Addis Ababa,3006000.0
+Kia,Sorento,2020,240904,1.6,Diesel,Manual,Poor,Hawassa,1130000.0
+Ford,Ranger,2017,196582,1.0,Diesel,Automatic,Good,Bahir Dar,2104000.0
+Hyundai,Elantra,2014,17985,1.0,Petrol,Automatic,Good,Hawassa,3508000.0
+Hyundai,Elantra,2013,288835,4.0,Petrol,Automatic,Excellent,Addis Ababa,3775000.0
+Mitsubishi,Mirage,2014,81499,1.2,Diesel,Automatic,Good,Dire Dawa,3905000.0
+Mitsubishi,ASX,2021,168534,1.6,Petrol,Manual,Poor,Mekelle,1203000.0
+Ford,Explorer,2018,420,3.0,Petrol,Manual,Good,Addis Ababa,4789000.0
+Nissan,Altima,2013,156561,2.5,Petrol,Manual,Excellent,Bahir Dar,3292000.0
+Ford,Focus,2021,167044,2.0,Petrol,Manual,Excellent,Addis Ababa,3542000.0
+Hyundai,Creta,2011,161947,2.0,Petrol,Manual,Fair,Gondar,2193000.0
+Nissan,Qashqai,2021,290869,1.6,Diesel,Manual,Good,Mekelle,1325000.0
+Kia,Sorento,2023,38655,1.0,Petrol,Automatic,Good,Gondar,2881000.0
+Toyota,RAV4,2023,266631,1.4,Diesel,Manual,Excellent,Addis Ababa,2279000.0
+Nissan,Patrol,2022,180587,1.0,Diesel,Manual,Good,Addis Ababa,2348000.0
+Nissan,Patrol,2014,161961,1.0,Petrol,Automatic,Good,Dire Dawa,2857000.0
+Mitsubishi,Mirage,2014,45420,2.5,Diesel,Manual,Excellent,Dire Dawa,5562000.0
+Hyundai,Accent,2012,148017,3.0,Diesel,Manual,Excellent,Gondar,3520000.0
+Mitsubishi,L200,2016,241337,4.0,Petrol,Manual,Excellent,Addis Ababa,3998000.0
+Hyundai,Accent,2019,296680,1.0,Petrol,Manual,Good,Addis Ababa,1408000.0
+Suzuki,Ertiga,2023,31854,3.0,Petrol,Automatic,Poor,Addis Ababa,2644000.0
+Honda,HR-V,2011,215836,4.0,Petrol,Automatic,Poor,Addis Ababa,2907000.0
+Kia,Rio,2010,196092,3.5,Petrol,Manual,Fair,Addis Ababa,2902000.0
+Kia,Picanto,2021,174141,3.0,Diesel,Automatic,Excellent,Addis Ababa,4189000.0
+Honda,City,2012,287010,4.0,Petrol,Automatic,Good,Addis Ababa,3983000.0
+Volkswagen,Touareg,2014,167858,1.2,Diesel,Automatic,Fair,Dire Dawa,2313000.0
+Volkswagen,Polo,2010,156778,1.5,Petrol,Manual,Excellent,Gondar,3206000.0
+Nissan,Patrol,2020,57602,1.5,Petrol,Automatic,Good,Dire Dawa,3638000.0
+Volkswagen,Tiguan,2021,283049,1.5,Petrol,Manual,Fair,Addis Ababa,1321000.0
+Nissan,Altima,2016,96777,1.6,Diesel,Automatic,Poor,Dire Dawa,2258000.0
+Toyota,Camry,2023,216511,2.0,Diesel,Manual,Good,Addis Ababa,2941000.0
+Kia,Cerato,2022,182957,1.6,Petrol,Manual,Poor,Dire Dawa,1161000.0
+Toyota,Camry,2018,169924,1.5,Petrol,Automatic,Fair,Addis Ababa,3038000.0
+Hyundai,Elantra,2019,77264,1.5,Diesel,Manual,Good,Gondar,2788000.0
+Mitsubishi,Pajero,2013,248585,1.0,Petrol,Automatic,Poor,Addis Ababa,1726000.0
+Volkswagen,Polo,2011,26576,1.6,Petrol,Automatic,Good,Jimma,3215000.0
+Volkswagen,Touareg,2021,151321,1.8,Petrol,Manual,Excellent,Shashamane,2113000.0
+Mitsubishi,L200,2012,22593,1.0,Petrol,Automatic,Excellent,Bahir Dar,4877000.0
+Honda,Civic,2021,43638,2.0,Petrol,Manual,Fair,Addis Ababa,3282000.0
+Toyota,Hilux,2023,214480,1.2,Diesel,Manual,Fair,Addis Ababa,1912000.0
+Ford,Everest,2018,263648,3.5,Petrol,Automatic,Good,Bahir Dar,2485000.0
+Volkswagen,Golf,2020,243589,4.0,Diesel,Automatic,Excellent,Addis Ababa,4667000.0
+Toyota,Camry,2014,63271,3.5,Petrol,Manual,Good,Addis Ababa,5485000.0
+Hyundai,Elantra,2016,244000,1.2,Diesel,Manual,Poor,Addis Ababa,1497000.0
+Honda,Accord,2015,147078,1.0,Petrol,Manual,Excellent,Addis Ababa,3947000.0
+Kia,Sportage,2019,84079,1.2,Diesel,Automatic,Good,Addis Ababa,4059000.0
+Ford,Fiesta,2013,203567,1.0,Petrol,Automatic,Excellent,Jimma,2544000.0
+Hyundai,Tucson,2023,2355,1.8,Petrol,Manual,Good,Dire Dawa,3254000.0
+Kia,Sorento,2020,183455,2.5,Petrol,Automatic,Good,Addis Ababa,3270000.0
+Volkswagen,Golf,2019,283644,1.5,Diesel,Automatic,Good,Jijiga,1708000.0
+Mitsubishi,L200,2010,75535,2.0,Diesel,Manual,Excellent,Bahir Dar,4408000.0
+Toyota,Vitz,2012,123355,4.0,Petrol,Manual,Excellent,Addis Ababa,5484000.0
+Honda,CR-V,2017,45161,3.0,Petrol,Manual,Poor,Mekelle,2478000.0
+Volkswagen,Passat,2021,101494,2.5,Petrol,Manual,Good,Dire Dawa,3390000.0
+Volkswagen,Tiguan,2012,7213,3.5,Petrol,Automatic,Good,Mekelle,4887000.0
+Honda,Civic,2016,246936,3.0,Petrol,Automatic,Good,Addis Ababa,3899000.0
+Nissan,Navara,2018,203074,1.6,Diesel,Manual,Excellent,Dessie,2512000.0
+Hyundai,Accent,2015,212678,3.0,Petrol,Manual,Good,Addis Ababa,3191000.0
+Mitsubishi,L200,2023,210087,1.5,Diesel,Automatic,Good,Hawassa,2191000.0
+Nissan,Patrol,2015,230582,1.0,Petrol,Manual,Good,Dessie,1754000.0
+Kia,Picanto,2016,45099,1.6,Petrol,Manual,Excellent,Shashamane,3198000.0
+Kia,Rio,2018,41430,4.0,Diesel,Automatic,Excellent,Jijiga,4260000.0
+Nissan,Sunny,2021,70408,4.0,Petrol,Automatic,Good,Hawassa,4143000.0
+Mitsubishi,ASX,2010,9940,1.2,Petrol,Manual,Excellent,Bahir Dar,4478000.0
+Volkswagen,Touareg,2018,158337,1.4,Petrol,Manual,Fair,Gondar,1624000.0
+Hyundai,Santa Fe,2012,185321,1.2,Petrol,Automatic,Good,Bahir Dar,2424000.0
+Suzuki,Swift,2011,65125,3.0,Diesel,Automatic,Good,Dire Dawa,4268000.0
+Hyundai,Tucson,2019,106075,1.5,Diesel,Manual,Fair,Dire Dawa,2473000.0
+Hyundai,Accent,2015,209708,1.5,Petrol,Automatic,Good,Dire Dawa,2292000.0
+Kia,Cerato,2015,155346,3.5,Petrol,Automatic,Excellent,Bahir Dar,3501000.0
+Toyota,Hilux,2016,296145,1.8,Petrol,Manual,Excellent,Addis Ababa,2653000.0
+Nissan,Navara,2018,123780,2.0,Diesel,Manual,Good,Addis Ababa,3492000.0
+Ford,Explorer,2018,269999,1.5,Diesel,Manual,Excellent,Hawassa,1894000.0
+Hyundai,Accent,2020,144776,1.8,Petrol,Manual,Good,Shashamane,1857000.0
+Nissan,Patrol,2014,292485,1.8,Diesel,Automatic,Poor,Addis Ababa,1620000.0
+Hyundai,Tucson,2010,292641,2.5,Petrol,Manual,Good,Jimma,1874000.0
+Mitsubishi,Pajero,2014,52082,1.2,Petrol,Automatic,Good,Shashamane,2854000.0
+Honda,Accord,2015,7034,2.5,Petrol,Automatic,Excellent,Jimma,4419000.0
+Ford,Fiesta,2022,141840,1.2,Petrol,Automatic,Good,Bahir Dar,2185000.0
+Volkswagen,Tiguan,2018,51408,1.4,Petrol,Manual,Fair,Dessie,2359000.0
+Volkswagen,Polo,2014,7509,1.2,Diesel,Automatic,Good,Addis Ababa,5242000.0
+Ford,Everest,2020,141320,1.5,Petrol,Manual,Excellent,Dire Dawa,3132000.0
+Ford,Focus,2012,228845,3.0,Diesel,Automatic,Good,Addis Ababa,3667000.0
+Honda,Civic,2023,225449,2.5,Petrol,Automatic,Fair,Dire Dawa,2189000.0
+Suzuki,Ciaz,2013,111414,3.5,Petrol,Manual,Fair,Shashamane,2233000.0
+Kia,Picanto,2011,285135,1.2,Petrol,Manual,Good,Dire Dawa,1682000.0
+Ford,Explorer,2012,133206,2.5,Petrol,Manual,Poor,Bahir Dar,1674000.0
+Ford,Focus,2011,35120,1.6,Petrol,Automatic,Fair,Addis Ababa,4197000.0
+Mitsubishi,ASX,2021,144574,3.0,Petrol,Manual,Fair,Addis Ababa,3056000.0
+Toyota,Corolla,2015,292881,1.8,Diesel,Manual,Excellent,Addis Ababa,3201000.0
+Honda,HR-V,2015,194308,4.0,Diesel,Manual,Fair,Addis Ababa,3412000.0
+Kia,Sorento,2013,41446,1.6,Diesel,Automatic,Good,Dire Dawa,4337000.0
+Hyundai,Accent,2023,238580,2.5,Petrol,Manual,Excellent,Addis Ababa,2549000.0
+Toyota,Vitz,2011,256286,1.5,Petrol,Manual,Good,Shashamane,1707000.0
+Volkswagen,Polo,2012,193899,2.5,Petrol,Manual,Excellent,Dessie,3147000.0
+Honda,Accord,2023,229501,4.0,Diesel,Manual,Good,Bahir Dar,2566000.0
+Kia,Sportage,2012,155024,2.0,Petrol,Manual,Fair,Addis Ababa,2877000.0
+Toyota,Camry,2014,224978,2.5,Diesel,Manual,Good,Addis Ababa,3630000.0
+Ford,Ranger,2020,24425,3.5,Petrol,Automatic,Good,Addis Ababa,4834000.0
+Nissan,Sunny,2021,214304,1.2,Diesel,Automatic,Fair,Addis Ababa,2426000.0
+Hyundai,Creta,2016,285574,2.5,Diesel,Automatic,Fair,Shashamane,1447000.0
+Honda,City,2022,211300,3.0,Diesel,Manual,Good,Addis Ababa,3307000.0
+Hyundai,Tucson,2018,118336,1.2,Petrol,Manual,Good,Jijiga,1990000.0
+Suzuki,Ciaz,2012,73513,1.8,Petrol,Manual,Good,Bahir Dar,2838000.0
+Suzuki,Ciaz,2021,257144,1.4,Diesel,Automatic,Good,Mekelle,1608000.0
+Nissan,Patrol,2011,204381,1.6,Petrol,Automatic,Good,Addis Ababa,3575000.0
+Honda,CR-V,2013,197273,1.8,Petrol,Automatic,Fair,Dire Dawa,2780000.0
+Honda,Civic,2015,75664,1.6,Petrol,Automatic,Fair,Mekelle,2852000.0
+Mitsubishi,Mirage,2015,259004,1.4,Petrol,Manual,Fair,Shashamane,1133000.0
+Mitsubishi,Outlander,2010,102210,3.0,Diesel,Automatic,Excellent,Addis Ababa,6687000.0
+Suzuki,Ciaz,2011,127390,4.0,Petrol,Manual,Excellent,Addis Ababa,5075000.0
+Honda,Civic,2018,46652,3.0,Diesel,Automatic,Poor,Dire Dawa,3068000.0
+Ford,Ranger,2012,150193,1.8,Petrol,Manual,Good,Addis Ababa,3933000.0
+Mitsubishi,ASX,2021,244015,1.0,Diesel,Automatic,Good,Addis Ababa,2362000.0
+Hyundai,Tucson,2022,297214,1.5,Diesel,Manual,Good,Shashamane,1003000.0
+Kia,Cerato,2011,66445,3.5,Petrol,Automatic,Fair,Jimma,3074000.0
+Volkswagen,Tiguan,2019,193585,1.0,Petrol,Automatic,Poor,Dire Dawa,1444000.0
+Nissan,Navara,2011,182469,2.0,Petrol,Manual,Good,Addis Ababa,3542000.0
+Suzuki,Jimny,2020,188791,1.8,Petrol,Automatic,Good,Addis Ababa,2617000.0
+Suzuki,Swift,2014,283215,1.6,Petrol,Manual,Fair,Hawassa,1319000.0
+Ford,Focus,2019,297691,4.0,Diesel,Manual,Good,Dire Dawa,2677000.0
+Ford,Ranger,2010,76788,2.5,Diesel,Automatic,Fair,Bahir Dar,3181000.0
+Hyundai,Accent,2017,13859,3.0,Petrol,Manual,Poor,Addis Ababa,2748000.0
+Volkswagen,Golf,2015,174847,1.5,Petrol,Manual,Fair,Addis Ababa,2639000.0
+Nissan,Patrol,2016,222832,2.5,Diesel,Manual,Excellent,Bahir Dar,2721000.0
+Ford,Ranger,2023,230305,1.0,Petrol,Manual,Excellent,Addis Ababa,2304000.0
+Volkswagen,Golf,2020,106657,3.0,Petrol,Manual,Poor,Bahir Dar,1609000.0
+Hyundai,Creta,2015,233420,2.0,Diesel,Manual,Good,Addis Ababa,2659000.0
+Volkswagen,Tiguan,2011,180537,3.5,Petrol,Manual,Good,Jimma,3082000.0
+Volkswagen,Passat,2015,217838,2.0,Diesel,Automatic,Good,Addis Ababa,3519000.0
+Honda,HR-V,2018,19507,1.6,Petrol,Manual,Good,Jimma,3161000.0
+Volkswagen,Touareg,2020,33512,1.5,Diesel,Automatic,Good,Addis Ababa,4536000.0
+Mitsubishi,L200,2017,243445,1.5,Diesel,Manual,Poor,Addis Ababa,1671000.0
+Volkswagen,Golf,2014,127099,3.0,Petrol,Automatic,Excellent,Addis Ababa,5604000.0
+Kia,Sportage,2016,134868,2.5,Petrol,Manual,Good,Addis Ababa,3895000.0
+Nissan,Patrol,2012,161941,2.0,Petrol,Manual,Fair,Addis Ababa,2670000.0
+Kia,Sorento,2021,45938,3.5,Diesel,Manual,Good,Dessie,3546000.0
+Honda,HR-V,2010,119346,3.5,Petrol,Manual,Excellent,Addis Ababa,5641000.0
+Honda,Civic,2014,205351,2.5,Petrol,Automatic,Good,Dessie,3010000.0
+Toyota,Vitz,2015,59938,1.6,Petrol,Automatic,Fair,Addis Ababa,3861000.0
+Hyundai,Creta,2015,101477,1.2,Petrol,Manual,Fair,Mekelle,2156000.0
+Hyundai,Creta,2016,181828,1.8,Petrol,Automatic,Poor,Hawassa,1376000.0
+Volkswagen,Polo,2019,139374,1.6,Diesel,Manual,Poor,Addis Ababa,1947000.0
+Volkswagen,Polo,2016,140657,1.5,Petrol,Manual,Fair,Addis Ababa,2430000.0
+Mitsubishi,L200,2014,95446,2.0,Diesel,Manual,Good,Addis Ababa,4526000.0
+Suzuki,Vitara,2012,253048,1.2,Petrol,Automatic,Fair,Addis Ababa,1961000.0
+Ford,Explorer,2022,145174,1.8,Petrol,Manual,Fair,Shashamane,1454000.0
+Volkswagen,Polo,2010,114147,1.6,Petrol,Automatic,Good,Addis Ababa,4432000.0
+Ford,Focus,2010,174798,2.5,Diesel,Manual,Good,Addis Ababa,3680000.0
+Toyota,Vitz,2010,25365,1.4,Diesel,Manual,Poor,Addis Ababa,3185000.0
+Nissan,Altima,2010,39435,1.0,Petrol,Manual,Good,Bahir Dar,3070000.0
+Honda,Accord,2013,120992,1.6,Petrol,Manual,Poor,Addis Ababa,2385000.0
+Toyota,Hilux,2014,118849,1.2,Petrol,Manual,Excellent,Mekelle,3548000.0
+Kia,Cerato,2020,130115,4.0,Petrol,Manual,Good,Addis Ababa,4034000.0
+Toyota,Camry,2014,102267,1.8,Diesel,Manual,Poor,Dire Dawa,2170000.0
+Kia,Picanto,2013,143463,4.0,Diesel,Manual,Good,Addis Ababa,4624000.0
+Volkswagen,Touareg,2019,93657,1.2,Diesel,Manual,Good,Shashamane,2450000.0
+Volkswagen,Golf,2010,2257,1.8,Petrol,Automatic,Good,Hawassa,4179000.0
+Volkswagen,Golf,2014,90888,2.5,Petrol,Automatic,Fair,Shashamane,2321000.0
+Suzuki,Ertiga,2016,244307,3.5,Petrol,Automatic,Excellent,Shashamane,2706000.0
+Honda,HR-V,2021,149010,4.0,Diesel,Manual,Excellent,Dessie,3473000.0
+Toyota,Vitz,2013,136343,3.5,Petrol,Automatic,Excellent,Jimma,3873000.0
+Mitsubishi,Outlander,2017,207716,2.5,Petrol,Automatic,Good,Addis Ababa,3645000.0
+Nissan,Patrol,2012,45635,2.0,Petrol,Manual,Good,Mekelle,3475000.0
+Hyundai,Elantra,2013,20828,1.5,Petrol,Automatic,Poor,Mekelle,2411000.0
+Mitsubishi,Mirage,2017,59046,3.5,Petrol,Manual,Excellent,Dire Dawa,4926000.0
+Volkswagen,Polo,2016,74383,1.2,Petrol,Automatic,Good,Addis Ababa,4522000.0
+Kia,Rio,2011,226283,1.2,Petrol,Automatic,Good,Hawassa,2297000.0
+Hyundai,Tucson,2019,107532,2.0,Petrol,Manual,Good,Dire Dawa,3164000.0
+Honda,HR-V,2015,19567,4.0,Diesel,Manual,Good,Dessie,4660000.0
+Hyundai,Santa Fe,2023,183595,2.0,Petrol,Automatic,Fair,Addis Ababa,2292000.0
+Volkswagen,Passat,2023,16915,3.5,Petrol,Manual,Excellent,Addis Ababa,5578000.0
+Volkswagen,Polo,2014,53380,1.4,Petrol,Manual,Excellent,Mekelle,3624000.0
+Honda,Civic,2023,55210,2.5,Petrol,Manual,Poor,Gondar,2096000.0
+Honda,Civic,2016,112024,1.2,Petrol,Automatic,Excellent,Mekelle,3703000.0
+Mitsubishi,L200,2014,12741,1.0,Petrol,Automatic,Excellent,Addis Ababa,5481000.0
+Toyota,Camry,2020,108987,1.5,Petrol,Manual,Good,Addis Ababa,3244000.0
+Hyundai,Creta,2018,116128,2.0,Petrol,Manual,Good,Dire Dawa,2724000.0
+Volkswagen,Golf,2016,44379,4.0,Petrol,Automatic,Good,Dire Dawa,4814000.0
+Hyundai,Santa Fe,2021,243244,3.0,Petrol,Automatic,Good,Dessie,1908000.0
+Hyundai,Accent,2012,179751,1.8,Petrol,Automatic,Fair,Addis Ababa,2823000.0
+Nissan,Sunny,2023,189934,3.5,Petrol,Manual,Good,Jimma,2018000.0
+Mitsubishi,Outlander,2018,43327,2.0,Petrol,Manual,Good,Hawassa,3669000.0
+Kia,Cerato,2014,68446,2.5,Diesel,Automatic,Good,Mekelle,3419000.0
+Volkswagen,Passat,2012,185406,4.0,Diesel,Automatic,Good,Gondar,3571000.0
+Nissan,Navara,2011,17801,2.0,Petrol,Automatic,Good,Bahir Dar,4145000.0
+Mitsubishi,L200,2011,241569,2.5,Petrol,Automatic,Good,Addis Ababa,3988000.0
+Toyota,Camry,2022,104554,1.5,Diesel,Manual,Good,Mekelle,2598000.0
+Hyundai,Elantra,2015,239198,1.8,Petrol,Manual,Good,Dire Dawa,2091000.0
+Toyota,RAV4,2012,261085,3.5,Petrol,Manual,Fair,Addis Ababa,2753000.0
+Kia,Rio,2018,288465,1.4,Petrol,Manual,Good,Dire Dawa,1374000.0
+Nissan,Patrol,2022,282716,1.6,Diesel,Manual,Fair,Mekelle,1143000.0
+Kia,Picanto,2021,278236,4.0,Petrol,Manual,Excellent,Dessie,2026000.0
+Nissan,Patrol,2011,230230,4.0,Petrol,Manual,Excellent,Jimma,3153000.0
+Volkswagen,Tiguan,2014,86700,1.8,Petrol,Manual,Fair,Dire Dawa,2547000.0
+Ford,Everest,2011,52158,1.4,Petrol,Manual,Poor,Addis Ababa,2654000.0
+Mitsubishi,Pajero,2011,126875,1.2,Petrol,Manual,Good,Addis Ababa,3970000.0
+Volkswagen,Polo,2021,110625,2.0,Petrol,Automatic,Poor,Dire Dawa,1877000.0
+Hyundai,Tucson,2016,87193,4.0,Petrol,Manual,Good,Addis Ababa,4619000.0
+Toyota,Land Cruiser,2021,107107,1.5,Petrol,Manual,Excellent,Hawassa,3012000.0
+Mitsubishi,ASX,2011,234408,1.8,Petrol,Automatic,Fair,Dessie,2070000.0
+Toyota,Hilux,2012,224903,1.2,Diesel,Manual,Fair,Gondar,1813000.0
+Volkswagen,Golf,2012,188944,1.8,Petrol,Manual,Fair,Addis Ababa,2614000.0
+Ford,Explorer,2017,22507,1.6,Petrol,Manual,Fair,Addis Ababa,3756000.0
+Kia,Rio,2015,112259,3.0,Petrol,Manual,Good,Addis Ababa,4319000.0
+Suzuki,Ertiga,2014,11721,2.0,Diesel,Manual,Fair,Mekelle,3082000.0
+Toyota,Corolla,2019,142127,1.0,Diesel,Manual,Fair,Addis Ababa,2744000.0
+Honda,Civic,2015,279709,1.2,Petrol,Automatic,Good,Gondar,1733000.0
+Suzuki,Jimny,2016,137366,2.0,Diesel,Manual,Fair,Mekelle,2167000.0
+Volkswagen,Polo,2010,221374,2.0,Diesel,Automatic,Good,Mekelle,2922000.0
+Nissan,Patrol,2019,111689,1.6,Diesel,Automatic,Good,Addis Ababa,4172000.0
+Ford,Explorer,2010,52788,2.5,Petrol,Manual,Poor,Addis Ababa,2929000.0
+Hyundai,Creta,2014,39927,2.0,Petrol,Manual,Poor,Addis Ababa,2608000.0
+Nissan,Qashqai,2020,7882,3.5,Diesel,Manual,Fair,Mekelle,3397000.0
+Hyundai,Elantra,2013,275927,1.4,Petrol,Manual,Good,Gondar,1542000.0
+Ford,Fiesta,2018,102017,1.6,Petrol,Manual,Poor,Dire Dawa,1963000.0
+Volkswagen,Golf,2012,277103,3.0,Diesel,Automatic,Fair,Jijiga,1975000.0
+Toyota,Vitz,2021,248870,1.8,Diesel,Automatic,Good,Gondar,2224000.0
+Mitsubishi,L200,2021,269883,2.5,Petrol,Automatic,Good,Shashamane,1621000.0
+Honda,CR-V,2017,43884,4.0,Petrol,Automatic,Good,Addis Ababa,5846000.0
+Kia,Cerato,2019,187937,3.0,Petrol,Automatic,Good,Addis Ababa,3302000.0
+Toyota,Camry,2016,40883,1.2,Petrol,Manual,Fair,Bahir Dar,2726000.0
+Kia,Sorento,2016,158207,1.0,Petrol,Automatic,Fair,Dire Dawa,2101000.0
+Volkswagen,Polo,2013,182730,3.0,Petrol,Manual,Poor,Mekelle,1766000.0
+Honda,HR-V,2013,145271,2.0,Diesel,Manual,Good,Dire Dawa,3297000.0
+Honda,Civic,2017,152945,1.6,Diesel,Automatic,Good,Mekelle,3196000.0
+Volkswagen,Passat,2020,52784,1.8,Petrol,Manual,Fair,Jijiga,2120000.0
+Suzuki,Jimny,2014,274115,1.4,Petrol,Manual,Good,Addis Ababa,2025000.0
+Ford,Fiesta,2018,9176,1.2,Petrol,Manual,Poor,Mekelle,1771000.0
+Toyota,RAV4,2018,295608,4.0,Diesel,Manual,Good,Addis Ababa,2911000.0
+Mitsubishi,Pajero,2023,217912,1.4,Petrol,Manual,Excellent,Addis Ababa,2728000.0
+Toyota,RAV4,2018,42044,3.5,Diesel,Manual,Fair,Dessie,2840000.0
+Suzuki,Ciaz,2018,150018,1.6,Petrol,Automatic,Good,Jimma,2397000.0
+Nissan,Sunny,2022,156594,3.5,Petrol,Manual,Excellent,Addis Ababa,4086000.0
+Kia,Cerato,2023,20914,1.5,Diesel,Automatic,Fair,Hawassa,2649000.0
+Volkswagen,Tiguan,2013,238142,3.5,Petrol,Manual,Good,Mekelle,2464000.0
+Toyota,Land Cruiser,2017,43937,1.4,Petrol,Manual,Good,Dessie,3107000.0
+Ford,Ranger,2014,37459,1.8,Petrol,Manual,Excellent,Jimma,4034000.0
+Honda,HR-V,2015,109903,4.0,Diesel,Manual,Good,Addis Ababa,5414000.0
+Kia,Rio,2011,291494,4.0,Petrol,Automatic,Good,Bahir Dar,2466000.0
+Suzuki,Ertiga,2019,138449,3.0,Petrol,Manual,Good,Addis Ababa,3553000.0
+Mitsubishi,Outlander,2019,200886,2.0,Petrol,Manual,Fair,Dire Dawa,1873000.0
+Nissan,Sunny,2015,58418,3.5,Petrol,Manual,Excellent,Shashamane,3717000.0
+Volkswagen,Polo,2010,14450,1.4,Petrol,Manual,Excellent,Addis Ababa,5536000.0
+Honda,CR-V,2013,163073,3.0,Diesel,Manual,Fair,Dire Dawa,3026000.0
+Hyundai,Tucson,2023,155812,1.6,Diesel,Manual,Excellent,Addis Ababa,3170000.0
+Mitsubishi,Outlander,2016,13570,1.2,Petrol,Automatic,Good,Addis Ababa,4496000.0
+Toyota,RAV4,2023,284993,2.5,Diesel,Manual,Good,Dessie,1592000.0
+Suzuki,Jimny,2017,187135,4.0,Diesel,Manual,Excellent,Addis Ababa,4110000.0
+Kia,Rio,2011,248433,3.5,Petrol,Manual,Good,Addis Ababa,3311000.0
+Nissan,Navara,2016,237092,1.4,Diesel,Manual,Good,Addis Ababa,2560000.0
+Honda,CR-V,2020,170759,3.5,Diesel,Automatic,Fair,Addis Ababa,3909000.0
+Nissan,Qashqai,2012,292112,1.8,Petrol,Manual,Good,Jimma,1607000.0
+Nissan,Navara,2021,90638,2.0,Petrol,Manual,Good,Addis Ababa,3533000.0
+Mitsubishi,ASX,2023,288309,4.0,Petrol,Manual,Poor,Addis Ababa,1605000.0
+Nissan,Patrol,2011,58308,1.5,Petrol,Automatic,Fair,Hawassa,3099000.0
+Nissan,Qashqai,2010,250894,3.5,Petrol,Automatic,Excellent,Addis Ababa,4992000.0
+Honda,Civic,2015,233151,1.6,Petrol,Automatic,Good,Mekelle,2615000.0
+Volkswagen,Polo,2021,296306,1.8,Petrol,Manual,Excellent,Hawassa,1386000.0
+Ford,Ranger,2017,152935,4.0,Petrol,Automatic,Good,Addis Ababa,4914000.0
+Honda,City,2010,163122,3.5,Petrol,Automatic,Good,Bahir Dar,3567000.0
+Nissan,Altima,2014,240125,3.0,Petrol,Automatic,Good,Addis Ababa,3747000.0
+Kia,Sorento,2014,276207,1.4,Petrol,Manual,Good,Addis Ababa,2178000.0
+Toyota,Camry,2015,2420,1.0,Diesel,Manual,Fair,Shashamane,2685000.0
+Toyota,Land Cruiser,2011,228137,1.0,Petrol,Manual,Excellent,Bahir Dar,2307000.0
+Nissan,Sunny,2014,40213,1.8,Petrol,Manual,Good,Addis Ababa,4551000.0
+Nissan,Qashqai,2010,151714,1.5,Diesel,Manual,Fair,Addis Ababa,3151000.0
+Nissan,Qashqai,2013,26866,1.6,Petrol,Manual,Good,Addis Ababa,4318000.0
+Volkswagen,Polo,2020,171361,1.4,Diesel,Automatic,Good,Dire Dawa,2639000.0
+Ford,Everest,2020,11817,1.4,Petrol,Manual,Poor,Mekelle,1876000.0
+Kia,Sorento,2019,222047,1.2,Diesel,Automatic,Good,Mekelle,1975000.0
+Suzuki,Vitara,2012,157481,1.0,Petrol,Manual,Excellent,Dire Dawa,2892000.0
+Hyundai,Elantra,2017,192535,2.5,Petrol,Automatic,Good,Dire Dawa,2774000.0
+Kia,Sportage,2017,291900,2.0,Petrol,Manual,Excellent,Addis Ababa,2359000.0
+Suzuki,Swift,2014,290477,3.5,Petrol,Manual,Good,Addis Ababa,2592000.0
+Ford,Focus,2014,196370,1.8,Diesel,Manual,Good,Addis Ababa,3214000.0
+Ford,Fiesta,2012,159412,1.8,Petrol,Automatic,Fair,Addis Ababa,3373000.0
+Hyundai,Santa Fe,2013,59151,1.8,Diesel,Manual,Good,Addis Ababa,4096000.0
+Kia,Rio,2015,289022,1.0,Petrol,Manual,Poor,Addis Ababa,985000.0
+Volkswagen,Polo,2017,77355,2.5,Petrol,Manual,Poor,Hawassa,1851000.0
+Kia,Picanto,2011,171754,1.4,Diesel,Manual,Good,Hawassa,2578000.0
+Nissan,Altima,2019,150990,1.0,Diesel,Automatic,Poor,Dessie,1503000.0
+Toyota,Corolla,2010,171503,1.5,Diesel,Manual,Fair,Shashamane,1968000.0
+Honda,Accord,2022,227827,1.0,Petrol,Manual,Good,Addis Ababa,2138000.0
+Honda,CR-V,2022,93481,1.6,Petrol,Manual,Excellent,Bahir Dar,3517000.0
+Toyota,Corolla,2019,99332,2.5,Petrol,Manual,Fair,Addis Ababa,3446000.0
+Volkswagen,Polo,2013,256594,2.5,Diesel,Manual,Excellent,Dire Dawa,3356000.0
+Nissan,Sunny,2023,12366,2.5,Petrol,Automatic,Fair,Gondar,2872000.0
+Honda,HR-V,2016,218735,2.0,Petrol,Automatic,Good,Dessie,2293000.0
+Volkswagen,Touareg,2016,104992,1.5,Petrol,Manual,Fair,Dessie,2143000.0
+Hyundai,Tucson,2017,63056,1.2,Diesel,Manual,Fair,Dire Dawa,2887000.0
+Hyundai,Elantra,2018,189287,1.4,Diesel,Manual,Fair,Addis Ababa,2210000.0
+Kia,Sorento,2022,201961,1.8,Diesel,Automatic,Good,Dire Dawa,2596000.0
+Mitsubishi,ASX,2019,240655,1.8,Petrol,Manual,Good,Addis Ababa,2387000.0
+Nissan,Patrol,2019,267053,1.2,Petrol,Manual,Excellent,Addis Ababa,2118000.0
+Nissan,Altima,2010,5202,4.0,Petrol,Automatic,Good,Addis Ababa,6455000.0
+Nissan,Sunny,2010,97119,3.5,Diesel,Manual,Good,Addis Ababa,4878000.0
+Hyundai,Tucson,2010,295761,3.0,Petrol,Manual,Good,Mekelle,2158000.0
+Volkswagen,Polo,2022,173808,1.6,Petrol,Manual,Good,Bahir Dar,1758000.0
+Honda,Accord,2022,208130,3.5,Petrol,Manual,Good,Jijiga,2413000.0
+Kia,Cerato,2016,143612,2.5,Diesel,Manual,Good,Jijiga,2390000.0
+Kia,Sorento,2016,211045,4.0,Petrol,Manual,Excellent,Mekelle,3010000.0
+Honda,City,2020,97383,1.6,Diesel,Manual,Excellent,Gondar,3841000.0
+Kia,Cerato,2013,94852,3.0,Diesel,Manual,Excellent,Addis Ababa,5809000.0

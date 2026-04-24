@@ -1,0 +1,19 @@
+sqft,bedrooms,age,location,price_birr,subcity,property_type
+150,2,5,1,12500000,Bole,Apartment
+200,3,10,1,22000000,Bole,House
+120,2,15,2,8000000,Kirkos,Apartment
+180,3,8,1,18500000,Kirkos,House
+100,2,20,2,6500000,CMC,Apartment
+160,3,12,2,12000000,CMC,House
+140,2,25,3,5000000,Lafto,Apartment
+170,3,18,3,9000000,Lafto,House
+130,2,7,1,16000000,Old Airport,Apartment
+190,4,5,1,28000000,Old Airport,House
+110,2,30,3,4500000,Ayat,Apartment
+150,3,22,3,7000000,Ayat,House
+125,2,10,2,10000000,Summit,Apartment
+175,3,15,2,15000000,Summit,House
+90,1,8,1,12000000,Bole Japan,Apartment
+220,4,3,1,45000000,Bole Japan,Villa
+105,2,12,2,9000000,Gergi,Apartment
+145,3,20,3,5500000,Gergi,House
